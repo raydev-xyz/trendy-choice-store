@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-28T14:41:19.721Z",
+  "generatedAt": "2026-11-28T15:38:41.080Z",
   "source": "https://trendy.r4ydevbd.workers.dev/products",
   "total": 51,
   "sellable": 51,
@@ -208,19 +208,19 @@
       "slug": "k8-wireless-earbuds",
       "name": "K8 Wireless Earbuds",
       "price": 400,
-      "stock": 145,
+      "stock": 144,
       "inStock": true,
       "variants": [
-        {
-          "color": "Red",
-          "size": null,
-          "stock": 38,
-          "inStock": true
-        },
         {
           "color": "Black",
           "size": null,
           "stock": 106,
+          "inStock": true
+        },
+        {
+          "color": "Red",
+          "size": null,
+          "stock": 37,
           "inStock": true
         }
       ]
@@ -239,7 +239,7 @@
       "slug": "zepter-kitchen-knife-set-6-pcs-original",
       "name": "Zepter Kitchen Knife Set 6 Pcs (original)",
       "price": 850,
-      "stock": 136,
+      "stock": 134,
       "inStock": true,
       "variants": []
     },
