@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-28T15:38:41.080Z",
+  "generatedAt": "2026-11-28T16:40:24.594Z",
   "source": "https://trendy.r4ydevbd.workers.dev/products",
   "total": 51,
   "sellable": 51,
@@ -154,7 +154,7 @@
       "slug": "x9-handhole-game-console-black-hawk",
       "name": "X9 Handhole Game Console black hawk",
       "price": 4500,
-      "stock": 322,
+      "stock": 323,
       "inStock": true,
       "variants": []
     },
@@ -338,13 +338,13 @@
       "slug": "portable-electric-kettle",
       "name": "Portable Electric Kettle",
       "price": 950,
-      "stock": 144,
+      "stock": 143,
       "inStock": true,
       "variants": [
         {
           "color": "blue",
           "size": null,
-          "stock": 46,
+          "stock": 45,
           "inStock": true
         },
         {
