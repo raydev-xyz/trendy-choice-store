@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-28T17:37:45.066Z",
+  "generatedAt": "2026-11-28T18:38:26.001Z",
   "source": "https://trendy.r4ydevbd.workers.dev/products",
   "total": 51,
   "sellable": 51,
@@ -87,9 +87,15 @@
       "slug": "premium-solid-color-pullover-hoodie-for-men-without-print-solid-colour",
       "name": "Premium Solid Color Pullover Hoodie for Men Without Print Solid Colour",
       "price": 800,
-      "stock": 2703,
+      "stock": 2701,
       "inStock": true,
       "variants": [
+        {
+          "color": "Off-White",
+          "size": "XL",
+          "stock": 345,
+          "inStock": true
+        },
         {
           "color": "Jet Black",
           "size": "L",
@@ -117,19 +123,13 @@
         {
           "color": "Jet Black",
           "size": "XL",
-          "stock": 343,
+          "stock": 342,
           "inStock": true
         },
         {
           "color": "Navy Blue",
           "size": "XL",
           "stock": 342,
-          "inStock": true
-        },
-        {
-          "color": "Off-White",
-          "size": "XL",
-          "stock": 346,
           "inStock": true
         },
         {
@@ -329,7 +329,7 @@
       "slug": "solar-interaction-wall-lamp",
       "name": "Solar Interaction Wall Lamp",
       "price": 480,
-      "stock": 102,
+      "stock": 100,
       "inStock": true,
       "variants": []
     },
@@ -338,19 +338,19 @@
       "slug": "portable-electric-kettle",
       "name": "Portable Electric Kettle",
       "price": 950,
-      "stock": 143,
+      "stock": 142,
       "inStock": true,
       "variants": [
+        {
+          "color": "Pink",
+          "size": null,
+          "stock": 49,
+          "inStock": true
+        },
         {
           "color": "blue",
           "size": null,
           "stock": 45,
-          "inStock": true
-        },
-        {
-          "color": "Pink",
-          "size": null,
-          "stock": 50,
           "inStock": true
         },
         {
