@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-28T13:33:01.898Z",
+  "generatedAt": "2026-11-28T14:41:19.721Z",
   "source": "https://trendy.r4ydevbd.workers.dev/products",
   "total": 51,
   "sellable": 51,
@@ -47,7 +47,7 @@
       "slug": "2-in-1-usb-starry-sky-galaxy-projector-night-light-360-flexible-led-projection-lamp-for-bedroom-home-decoration",
       "name": "2-in-1 USB Starry Sky Galaxy Projector Night Light – 360° Flexible LED Projection Lamp for Bedroom & Home Decoration",
       "price": 1500,
-      "stock": 232,
+      "stock": 231,
       "inStock": true,
       "variants": []
     },
@@ -154,7 +154,7 @@
       "slug": "x9-handhole-game-console-black-hawk",
       "name": "X9 Handhole Game Console black hawk",
       "price": 4500,
-      "stock": 323,
+      "stock": 322,
       "inStock": true,
       "variants": []
     },
@@ -448,7 +448,7 @@
       "slug": "m25-two-in-one-split-wireless-dj-speaker",
       "name": "M25 Two-In-One Split Wireless DJ Speaker",
       "price": 1500,
-      "stock": 104,
+      "stock": 103,
       "inStock": true,
       "variants": []
     },
@@ -466,7 +466,7 @@
       "slug": "apple-airpods-black-colour-special-edition-mastercopy",
       "name": "Apple Airpods Black Colour Special Edition MasterCopy",
       "price": 850,
-      "stock": 451,
+      "stock": 450,
       "inStock": true,
       "variants": []
     },
