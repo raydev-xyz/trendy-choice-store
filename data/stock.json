@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-11-29T06:55:43.491Z",
+  "generatedAt": "2026-11-29T08:12:07.594Z",
   "source": "https://trendy.r4ydevbd.workers.dev/products",
-  "total": 51,
-  "sellable": 51,
+  "total": 49,
+  "sellable": 49,
   "outOfStock": 0,
   "products": [
     {
@@ -208,7 +208,7 @@
       "slug": "k8-wireless-earbuds",
       "name": "K8 Wireless Earbuds",
       "price": 400,
-      "stock": 153,
+      "stock": 152,
       "inStock": true,
       "variants": [
         {
@@ -218,15 +218,15 @@
           "inStock": true
         },
         {
-          "color": "Black",
-          "size": null,
-          "stock": 104,
-          "inStock": true
-        },
-        {
           "color": "White",
           "size": null,
           "stock": 12,
+          "inStock": true
+        },
+        {
+          "color": "Black",
+          "size": null,
+          "stock": 103,
           "inStock": true
         }
       ]
@@ -254,7 +254,7 @@
       "slug": "928-type-heavy-duty-stun-gun-with-led-flashlight",
       "name": "928 Type Heavy Duty Stun Gun with LED Flashlight ",
       "price": 850,
-      "stock": 70,
+      "stock": 69,
       "inStock": true,
       "variants": []
     },
@@ -309,15 +309,6 @@
       "name": "OLAX M100 Power Bank WiFi Router ",
       "price": 3400,
       "stock": 87,
-      "inStock": true,
-      "variants": []
-    },
-    {
-      "id": "e3db0798-61a4-4c77-86fb-7198b079c0ba",
-      "slug": "4g-pocket-router-olax-mf982",
-      "name": "4G Pocket Router OLAX MF982",
-      "price": 3100,
-      "stock": 1,
       "inStock": true,
       "variants": []
     },
@@ -477,22 +468,6 @@
       "variants": []
     },
     {
-      "id": "5d0cba61-8242-4058-bc3e-aeca594d6a0a",
-      "slug": "vintage-glasses-men-women",
-      "name": "vintage glasses men & Women",
-      "price": 320,
-      "stock": 1,
-      "inStock": true,
-      "variants": [
-        {
-          "color": "Purple",
-          "size": null,
-          "stock": 50,
-          "inStock": true
-        }
-      ]
-    },
-    {
       "id": "70795826-a1d3-434f-8c86-f345595d8f18",
       "slug": "android-smart-projector-hy300-4k-original",
       "name": "Android Smart Projector HY300 4K (ORIGINAL)",
@@ -524,7 +499,7 @@
       "slug": "wgp-mini-ups-5-9-12v-upgraded-original-10-400mah",
       "name": "wgp Mini UPS 5/9/12V upgraded Original(10,400mAh)",
       "price": 1750,
-      "stock": 72,
+      "stock": 71,
       "inStock": true,
       "variants": []
     },
@@ -612,7 +587,7 @@
       "slug": "5-in-1-gaming-combo-pack",
       "name": "5 in 1 Gaming Combo Pack",
       "price": 1950,
-      "stock": 147,
+      "stock": 146,
       "inStock": true,
       "variants": []
     }
