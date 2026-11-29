@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-11-29T08:12:07.594Z",
+  "generatedAt": "2026-11-29T09:20:03.548Z",
   "source": "https://trendy.r4ydevbd.workers.dev/products",
-  "total": 49,
-  "sellable": 49,
+  "total": 48,
+  "sellable": 48,
   "outOfStock": 0,
   "products": [
     {
@@ -38,7 +38,7 @@
       "slug": "bidya-sagor-intelligence-talking-book-100-educational-contents-rechargeable-interactive-learning-book-for-kids",
       "name": "Bidya Sagor Intelligence Talking Book – 100+ Educational Contents | Rechargeable Interactive Learning Book for Kids",
       "price": 850,
-      "stock": 226,
+      "stock": 225,
       "inStock": true,
       "variants": []
     },
@@ -87,7 +87,7 @@
       "slug": "premium-solid-color-pullover-hoodie-for-men-without-print-solid-colour",
       "name": "Premium Solid Color Pullover Hoodie for Men Without Print Solid Colour",
       "price": 800,
-      "stock": 2701,
+      "stock": 2702,
       "inStock": true,
       "variants": [
         {
@@ -123,7 +123,7 @@
         {
           "color": "Jet Black",
           "size": "XL",
-          "stock": 342,
+          "stock": 343,
           "inStock": true
         },
         {
@@ -212,6 +212,12 @@
       "inStock": true,
       "variants": [
         {
+          "color": "Black",
+          "size": null,
+          "stock": 102,
+          "inStock": true
+        },
+        {
           "color": "Red",
           "size": null,
           "stock": 37,
@@ -221,12 +227,6 @@
           "color": "White",
           "size": null,
           "stock": 12,
-          "inStock": true
-        },
-        {
-          "color": "Black",
-          "size": null,
-          "stock": 103,
           "inStock": true
         }
       ]
@@ -254,7 +254,7 @@
       "slug": "928-type-heavy-duty-stun-gun-with-led-flashlight",
       "name": "928 Type Heavy Duty Stun Gun with LED Flashlight ",
       "price": 850,
-      "stock": 69,
+      "stock": 67,
       "inStock": true,
       "variants": []
     },
@@ -335,7 +335,7 @@
       "slug": "portable-electric-kettle",
       "name": "Portable Electric Kettle",
       "price": 950,
-      "stock": 142,
+      "stock": 141,
       "inStock": true,
       "variants": [
         {
@@ -353,7 +353,7 @@
         {
           "color": "White",
           "size": null,
-          "stock": 48,
+          "stock": 47,
           "inStock": true
         }
       ]
@@ -504,15 +504,6 @@
       "variants": []
     },
     {
-      "id": "c9d7e032-5e9f-4e20-b0b4-7f4cce95861d",
-      "slug": "frb-n27-400-standby-time-wireless-neckband-bluetooth-5-3-earphone-5-voice-changer-mode-tf-card-slot-gaming-music-headset-by-by-exotix",
-      "name": "FRB N27 [ 400 ঘন্টা ] Standby Time Wireless Neckband Bluetooth 5.3 Earphone 5 Voice Changer Mode TF Card Slot - Gaming & Music Headset By By EXOTIX",
-      "price": 800,
-      "stock": 566,
-      "inStock": true,
-      "variants": []
-    },
-    {
       "id": "d39c1449-7e6d-4966-912f-96d4741d37b2",
       "slug": "dual-horn-transparent-mecha-speaker",
       "name": "Dual Horn Transparent Mecha Speaker",
@@ -587,7 +578,7 @@
       "slug": "5-in-1-gaming-combo-pack",
       "name": "5 in 1 Gaming Combo Pack",
       "price": 1950,
-      "stock": 146,
+      "stock": 145,
       "inStock": true,
       "variants": []
     }
