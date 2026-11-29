@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T09:20:03.548Z",
+  "generatedAt": "2026-11-29T10:22:05.242Z",
   "source": "https://trendy.r4ydevbd.workers.dev/products",
   "total": 48,
   "sellable": 48,
@@ -87,7 +87,7 @@
       "slug": "premium-solid-color-pullover-hoodie-for-men-without-print-solid-colour",
       "name": "Premium Solid Color Pullover Hoodie for Men Without Print Solid Colour",
       "price": 800,
-      "stock": 2702,
+      "stock": 2701,
       "inStock": true,
       "variants": [
         {
@@ -123,7 +123,7 @@
         {
           "color": "Jet Black",
           "size": "XL",
-          "stock": 343,
+          "stock": 342,
           "inStock": true
         },
         {
@@ -163,7 +163,7 @@
       "slug": "hoco-ca6-glacier-ai-semiconductor-mobile-cooler",
       "name": "Hoco GA6 Glacier AI Semiconductor Mobile Cooler",
       "price": 1150,
-      "stock": 117,
+      "stock": 116,
       "inStock": true,
       "variants": []
     },
@@ -172,7 +172,7 @@
       "slug": "hoco-m105-sharp-wired-gaming-earphones-with-mic-original-base",
       "name": "Hoco M105 Sharp, wired gaming earphones with mic Original Base",
       "price": 650,
-      "stock": 329,
+      "stock": 328,
       "inStock": true,
       "variants": []
     },
@@ -208,13 +208,13 @@
       "slug": "k8-wireless-earbuds",
       "name": "K8 Wireless Earbuds",
       "price": 400,
-      "stock": 152,
+      "stock": 150,
       "inStock": true,
       "variants": [
         {
           "color": "Black",
           "size": null,
-          "stock": 102,
+          "stock": 100,
           "inStock": true
         },
         {
@@ -254,7 +254,7 @@
       "slug": "928-type-heavy-duty-stun-gun-with-led-flashlight",
       "name": "928 Type Heavy Duty Stun Gun with LED Flashlight ",
       "price": 850,
-      "stock": 67,
+      "stock": 66,
       "inStock": true,
       "variants": []
     },
@@ -335,7 +335,7 @@
       "slug": "portable-electric-kettle",
       "name": "Portable Electric Kettle",
       "price": 950,
-      "stock": 141,
+      "stock": 140,
       "inStock": true,
       "variants": [
         {
@@ -345,15 +345,15 @@
           "inStock": true
         },
         {
-          "color": "blue",
+          "color": "White",
           "size": null,
-          "stock": 45,
+          "stock": 46,
           "inStock": true
         },
         {
-          "color": "White",
+          "color": "blue",
           "size": null,
-          "stock": 47,
+          "stock": 45,
           "inStock": true
         }
       ]
@@ -363,7 +363,7 @@
       "slug": "plextone-rx3-plus-wired-gaming-earphone",
       "name": "Plextone RX3 PLUS  Wired Gaming Earphone",
       "price": 1140,
-      "stock": 134,
+      "stock": 133,
       "inStock": true,
       "variants": []
     },
@@ -578,7 +578,7 @@
       "slug": "5-in-1-gaming-combo-pack",
       "name": "5 in 1 Gaming Combo Pack",
       "price": 1950,
-      "stock": 145,
+      "stock": 144,
       "inStock": true,
       "variants": []
     }
