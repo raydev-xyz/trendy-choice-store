@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T13:35:23.991Z",
+  "generatedAt": "2026-11-29T14:41:27.599Z",
   "source": "https://trendy.r4ydevbd.workers.dev/products",
   "total": 48,
   "sellable": 48,
@@ -208,15 +208,9 @@
       "slug": "k8-wireless-earbuds",
       "name": "K8 Wireless Earbuds",
       "price": 400,
-      "stock": 145,
+      "stock": 142,
       "inStock": true,
       "variants": [
-        {
-          "color": "White",
-          "size": null,
-          "stock": 11,
-          "inStock": true
-        },
         {
           "color": "Red",
           "size": null,
@@ -226,7 +220,13 @@
         {
           "color": "Black",
           "size": null,
-          "stock": 97,
+          "stock": 95,
+          "inStock": true
+        },
+        {
+          "color": "White",
+          "size": null,
+          "stock": 10,
           "inStock": true
         }
       ]
@@ -427,7 +427,7 @@
       "slug": "5m-waterproof-outdoor-usb-5v-rgb-neon-rope-light",
       "name": "5M Waterproof Outdoor USB 5V ARGB Neon Rope Light",
       "price": 1800,
-      "stock": 279,
+      "stock": 278,
       "inStock": true,
       "variants": []
     },
