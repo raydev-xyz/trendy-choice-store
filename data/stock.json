@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T04:31:45.055Z",
+  "generatedAt": "2026-11-29T05:51:09.274Z",
   "source": "https://trendy.r4ydevbd.workers.dev/products",
   "total": 51,
   "sellable": 51,
@@ -10,7 +10,7 @@
       "slug": "venum-premium-3-in-1-combo-hoodie-drop-shoulder-t-shirt-high-neck",
       "name": "VENUM Premium 3-in-1 Combo – Hoodie, Drop Shoulder T-Shirt & High Neck",
       "price": 1800,
-      "stock": 868,
+      "stock": 867,
       "inStock": true,
       "variants": [
         {
@@ -28,7 +28,7 @@
         {
           "color": "Black",
           "size": "M",
-          "stock": 287,
+          "stock": 286,
           "inStock": true
         }
       ]
@@ -208,19 +208,25 @@
       "slug": "k8-wireless-earbuds",
       "name": "K8 Wireless Earbuds",
       "price": 400,
-      "stock": 143,
+      "stock": 153,
       "inStock": true,
       "variants": [
-        {
-          "color": "Black",
-          "size": null,
-          "stock": 105,
-          "inStock": true
-        },
         {
           "color": "Red",
           "size": null,
           "stock": 37,
+          "inStock": true
+        },
+        {
+          "color": "Black",
+          "size": null,
+          "stock": 104,
+          "inStock": true
+        },
+        {
+          "color": "White",
+          "size": null,
+          "stock": 12,
           "inStock": true
         }
       ]
@@ -248,7 +254,7 @@
       "slug": "928-type-heavy-duty-stun-gun-with-led-flashlight",
       "name": "928 Type Heavy Duty Stun Gun with LED Flashlight ",
       "price": 850,
-      "stock": 71,
+      "stock": 70,
       "inStock": true,
       "variants": []
     },
@@ -527,7 +533,7 @@
       "slug": "frb-n27-400-standby-time-wireless-neckband-bluetooth-5-3-earphone-5-voice-changer-mode-tf-card-slot-gaming-music-headset-by-by-exotix",
       "name": "FRB N27 [ 400 ঘন্টা ] Standby Time Wireless Neckband Bluetooth 5.3 Earphone 5 Voice Changer Mode TF Card Slot - Gaming & Music Headset By By EXOTIX",
       "price": 800,
-      "stock": 567,
+      "stock": 566,
       "inStock": true,
       "variants": []
     },
@@ -606,7 +612,7 @@
       "slug": "5-in-1-gaming-combo-pack",
       "name": "5 in 1 Gaming Combo Pack",
       "price": 1950,
-      "stock": 148,
+      "stock": 147,
       "inStock": true,
       "variants": []
     }
