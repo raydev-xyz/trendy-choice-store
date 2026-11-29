@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T10:22:05.242Z",
+  "generatedAt": "2026-11-29T11:19:07.753Z",
   "source": "https://trendy.r4ydevbd.workers.dev/products",
   "total": 48,
   "sellable": 48,
@@ -110,12 +110,6 @@
         },
         {
           "color": "Cofee",
-          "size": "L",
-          "stock": 344,
-          "inStock": true
-        },
-        {
-          "color": "Cofee",
           "size": "XL",
           "stock": 343,
           "inStock": true
@@ -130,6 +124,12 @@
           "color": "Navy Blue",
           "size": "XL",
           "stock": 342,
+          "inStock": true
+        },
+        {
+          "color": "Cofee",
+          "size": "L",
+          "stock": 344,
           "inStock": true
         },
         {
@@ -208,13 +208,13 @@
       "slug": "k8-wireless-earbuds",
       "name": "K8 Wireless Earbuds",
       "price": 400,
-      "stock": 150,
+      "stock": 148,
       "inStock": true,
       "variants": [
         {
-          "color": "Black",
+          "color": "White",
           "size": null,
-          "stock": 100,
+          "stock": 11,
           "inStock": true
         },
         {
@@ -224,9 +224,9 @@
           "inStock": true
         },
         {
-          "color": "White",
+          "color": "Black",
           "size": null,
-          "stock": 12,
+          "stock": 99,
           "inStock": true
         }
       ]
@@ -254,7 +254,7 @@
       "slug": "928-type-heavy-duty-stun-gun-with-led-flashlight",
       "name": "928 Type Heavy Duty Stun Gun with LED Flashlight ",
       "price": 850,
-      "stock": 66,
+      "stock": 64,
       "inStock": true,
       "variants": []
     },
@@ -490,7 +490,7 @@
       "slug": "apple-airpods-pro-2nd-generation",
       "name": "Apple Airpods pro 2nd generation MasterCopy",
       "price": 550,
-      "stock": 80,
+      "stock": 79,
       "inStock": true,
       "variants": []
     },
