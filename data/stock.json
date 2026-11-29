@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T14:41:27.599Z",
+  "generatedAt": "2026-11-29T15:37:06.407Z",
   "source": "https://trendy.r4ydevbd.workers.dev/products",
   "total": 48,
   "sellable": 48,
@@ -578,7 +578,7 @@
       "slug": "5-in-1-gaming-combo-pack",
       "name": "5 in 1 Gaming Combo Pack",
       "price": 1950,
-      "stock": 144,
+      "stock": 142,
       "inStock": true,
       "variants": []
     }
