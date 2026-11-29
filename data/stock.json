@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T11:19:07.753Z",
+  "generatedAt": "2026-11-29T12:16:54.151Z",
   "source": "https://trendy.r4ydevbd.workers.dev/products",
   "total": 48,
   "sellable": 48,
@@ -38,7 +38,7 @@
       "slug": "bidya-sagor-intelligence-talking-book-100-educational-contents-rechargeable-interactive-learning-book-for-kids",
       "name": "Bidya Sagor Intelligence Talking Book – 100+ Educational Contents | Rechargeable Interactive Learning Book for Kids",
       "price": 850,
-      "stock": 225,
+      "stock": 224,
       "inStock": true,
       "variants": []
     },
@@ -208,7 +208,7 @@
       "slug": "k8-wireless-earbuds",
       "name": "K8 Wireless Earbuds",
       "price": 400,
-      "stock": 148,
+      "stock": 146,
       "inStock": true,
       "variants": [
         {
@@ -218,15 +218,15 @@
           "inStock": true
         },
         {
-          "color": "Red",
+          "color": "Black",
           "size": null,
-          "stock": 37,
+          "stock": 98,
           "inStock": true
         },
         {
-          "color": "Black",
+          "color": "Red",
           "size": null,
-          "stock": 99,
+          "stock": 36,
           "inStock": true
         }
       ]
