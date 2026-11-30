@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T18:40:53.824Z",
+  "generatedAt": "2026-11-30T03:35:25.934Z",
   "source": "https://trendy.r4ydevbd.workers.dev/products",
   "total": 48,
   "sellable": 48,
@@ -208,13 +208,13 @@
       "slug": "k8-wireless-earbuds",
       "name": "K8 Wireless Earbuds",
       "price": 400,
-      "stock": 139,
+      "stock": 138,
       "inStock": true,
       "variants": [
         {
           "color": "White",
           "size": null,
-          "stock": 8,
+          "stock": 7,
           "inStock": true
         },
         {
@@ -463,7 +463,7 @@
       "slug": "apple-airpods-black-colour-special-edition-mastercopy",
       "name": "Apple Airpods Black Colour Special Edition MasterCopy",
       "price": 850,
-      "stock": 448,
+      "stock": 447,
       "inStock": true,
       "variants": []
     },
