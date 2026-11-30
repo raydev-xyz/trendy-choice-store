@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-11-30T13:00:36.039Z",
+  "generatedAt": "2026-11-30T14:42:40.106Z",
   "source": "https://trendy.r4ydevbd.workers.dev/products",
-  "total": 45,
-  "sellable": 45,
+  "total": 44,
+  "sellable": 44,
   "outOfStock": 0,
   "products": [
     {
@@ -180,13 +180,13 @@
       "slug": "k8-wireless-earbuds",
       "name": "K8 Wireless Earbuds",
       "price": 400,
-      "stock": 133,
+      "stock": 130,
       "inStock": true,
       "variants": [
         {
           "color": "White",
           "size": null,
-          "stock": 5,
+          "stock": 2,
           "inStock": true
         },
         {
@@ -262,7 +262,7 @@
       "slug": "ven-dens-20000mah-power-bank",
       "name": "VEN-DENS 20000mAh Power Bank",
       "price": 1450,
-      "stock": 2,
+      "stock": 1,
       "inStock": true,
       "variants": []
     },
@@ -426,7 +426,7 @@
       "slug": "j36-ultra-all-in-one-handheld-gaming-console",
       "name": "R36s All-in-One Handheld Gaming Console",
       "price": 3550,
-      "stock": 205,
+      "stock": 204,
       "inStock": true,
       "variants": []
     },
@@ -472,15 +472,6 @@
       "name": "Dual Horn Transparent Mecha Speaker",
       "price": 1150,
       "stock": 99,
-      "inStock": true,
-      "variants": []
-    },
-    {
-      "id": "caffd051-2609-4b4d-8b92-07201e981e0a",
-      "slug": "portable-smart-electric-grape-peeler-machine",
-      "name": "Portable Smart Electric Grape Peeler Machine",
-      "price": 1600,
-      "stock": 200,
       "inStock": true,
       "variants": []
     },
