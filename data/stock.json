@@ -1,38 +1,10 @@
 {
-  "generatedAt": "2026-11-30T05:08:16.497Z",
+  "generatedAt": "2026-11-30T06:47:14.300Z",
   "source": "https://trendy.r4ydevbd.workers.dev/products",
-  "total": 46,
-  "sellable": 46,
+  "total": 45,
+  "sellable": 45,
   "outOfStock": 0,
   "products": [
-    {
-      "id": "daed4a45-7ffa-4a3a-bebc-8433475ca9b0",
-      "slug": "venum-premium-3-in-1-combo-hoodie-drop-shoulder-t-shirt-high-neck",
-      "name": "VENUM Premium 3-in-1 Combo – Hoodie, Drop Shoulder T-Shirt & High Neck",
-      "price": 1800,
-      "stock": 866,
-      "inStock": true,
-      "variants": [
-        {
-          "color": "Black",
-          "size": "L",
-          "stock": 293,
-          "inStock": true
-        },
-        {
-          "color": "Black",
-          "size": "XL",
-          "stock": 288,
-          "inStock": true
-        },
-        {
-          "color": "Black",
-          "size": "M",
-          "stock": 285,
-          "inStock": true
-        }
-      ]
-    },
     {
       "id": "f6052e9f-b676-403b-a9fc-fddc6cd2e610",
       "slug": "bidya-sagor-intelligence-talking-book-100-educational-contents-rechargeable-interactive-learning-book-for-kids",
@@ -335,7 +307,7 @@
       "slug": "portable-electric-kettle",
       "name": "Portable Electric Kettle",
       "price": 950,
-      "stock": 140,
+      "stock": 139,
       "inStock": true,
       "variants": [
         {
@@ -353,7 +325,7 @@
         {
           "color": "blue",
           "size": null,
-          "stock": 45,
+          "stock": 44,
           "inStock": true
         }
       ]
@@ -480,7 +452,7 @@
       "id": "2abd3e46-5020-4a5a-ba59-35f47da4ea1e",
       "slug": "apple-airpods-pro-2nd-generation",
       "name": "Apple Airpods pro 2nd generation MasterCopy",
-      "price": 450,
+      "price": 650,
       "stock": 2,
       "inStock": true,
       "variants": []
