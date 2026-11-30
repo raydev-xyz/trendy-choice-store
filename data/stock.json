@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T06:47:14.300Z",
+  "generatedAt": "2026-11-30T08:36:19.627Z",
   "source": "https://trendy.r4ydevbd.workers.dev/products",
   "total": 45,
   "sellable": 45,
@@ -180,19 +180,19 @@
       "slug": "k8-wireless-earbuds",
       "name": "K8 Wireless Earbuds",
       "price": 400,
-      "stock": 138,
+      "stock": 135,
       "inStock": true,
       "variants": [
         {
           "color": "White",
           "size": null,
-          "stock": 7,
+          "stock": 5,
           "inStock": true
         },
         {
           "color": "Red",
           "size": null,
-          "stock": 36,
+          "stock": 35,
           "inStock": true
         },
         {
@@ -226,7 +226,7 @@
       "slug": "928-type-heavy-duty-stun-gun-with-led-flashlight",
       "name": "928 Type Heavy Duty Stun Gun with LED Flashlight ",
       "price": 850,
-      "stock": 62,
+      "stock": 60,
       "inStock": true,
       "variants": []
     },
@@ -280,7 +280,7 @@
       "slug": "olax-m100-power-bank-wifi-router",
       "name": "OLAX M100 Power Bank WiFi Router ",
       "price": 3400,
-      "stock": 87,
+      "stock": 86,
       "inStock": true,
       "variants": []
     },
@@ -362,7 +362,7 @@
       "slug": "mili-mitag-android-device-compatible-with-google-s-find-my-device",
       "name": "MiLi MiTag Android and iphone Device – Compatible with Google’s Find My Device",
       "price": 1050,
-      "stock": 259,
+      "stock": 258,
       "inStock": true,
       "variants": []
     },
