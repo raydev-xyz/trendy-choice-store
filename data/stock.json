@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-11-30T03:35:25.934Z",
+  "generatedAt": "2026-11-30T05:08:16.497Z",
   "source": "https://trendy.r4ydevbd.workers.dev/products",
-  "total": 48,
-  "sellable": 48,
+  "total": 46,
+  "sellable": 46,
   "outOfStock": 0,
   "products": [
     {
@@ -254,7 +254,7 @@
       "slug": "928-type-heavy-duty-stun-gun-with-led-flashlight",
       "name": "928 Type Heavy Duty Stun Gun with LED Flashlight ",
       "price": 850,
-      "stock": 63,
+      "stock": 62,
       "inStock": true,
       "variants": []
     },
@@ -459,15 +459,6 @@
       "variants": []
     },
     {
-      "id": "55b2a4b4-30f3-451b-b00a-64692c55c904",
-      "slug": "apple-airpods-black-colour-special-edition-mastercopy",
-      "name": "Apple Airpods Black Colour Special Edition MasterCopy",
-      "price": 850,
-      "stock": 447,
-      "inStock": true,
-      "variants": []
-    },
-    {
       "id": "70795826-a1d3-434f-8c86-f345595d8f18",
       "slug": "android-smart-projector-hy300-4k-original",
       "name": "Android Smart Projector HY300 4K (ORIGINAL)",
@@ -489,8 +480,8 @@
       "id": "2abd3e46-5020-4a5a-ba59-35f47da4ea1e",
       "slug": "apple-airpods-pro-2nd-generation",
       "name": "Apple Airpods pro 2nd generation MasterCopy",
-      "price": 550,
-      "stock": 79,
+      "price": 450,
+      "stock": 2,
       "inStock": true,
       "variants": []
     },
@@ -572,15 +563,6 @@
           "inStock": true
         }
       ]
-    },
-    {
-      "id": "bbbacf87-a611-4cd6-9679-b27122548df7",
-      "slug": "5-in-1-gaming-combo-pack",
-      "name": "5 in 1 Gaming Combo Pack",
-      "price": 1950,
-      "stock": 141,
-      "inStock": true,
-      "variants": []
     }
   ]
 }
