@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T10:12:45.266Z",
+  "generatedAt": "2026-11-30T13:00:36.039Z",
   "source": "https://trendy.r4ydevbd.workers.dev/products",
   "total": 45,
   "sellable": 45,
@@ -10,7 +10,7 @@
       "slug": "bidya-sagor-intelligence-talking-book-100-educational-contents-rechargeable-interactive-learning-book-for-kids",
       "name": "Bidya Sagor Intelligence Talking Book – 100+ Educational Contents | Rechargeable Interactive Learning Book for Kids",
       "price": 850,
-      "stock": 222,
+      "stock": 221,
       "inStock": true,
       "variants": []
     },
@@ -144,7 +144,7 @@
       "slug": "hoco-m105-sharp-wired-gaming-earphones-with-mic-original-base",
       "name": "Hoco M105 Sharp, wired gaming earphones with mic Original Base",
       "price": 650,
-      "stock": 327,
+      "stock": 326,
       "inStock": true,
       "variants": []
     },
@@ -180,7 +180,7 @@
       "slug": "k8-wireless-earbuds",
       "name": "K8 Wireless Earbuds",
       "price": 400,
-      "stock": 135,
+      "stock": 133,
       "inStock": true,
       "variants": [
         {
@@ -192,13 +192,13 @@
         {
           "color": "Red",
           "size": null,
-          "stock": 35,
+          "stock": 34,
           "inStock": true
         },
         {
           "color": "Black",
           "size": null,
-          "stock": 94,
+          "stock": 93,
           "inStock": true
         }
       ]
@@ -226,7 +226,7 @@
       "slug": "928-type-heavy-duty-stun-gun-with-led-flashlight",
       "name": "928 Type Heavy Duty Stun Gun with LED Flashlight ",
       "price": 850,
-      "stock": 60,
+      "stock": 59,
       "inStock": true,
       "variants": []
     },
