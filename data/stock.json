@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T14:42:40.106Z",
+  "generatedAt": "2026-11-30T15:55:17.907Z",
   "source": "https://trendy.r4ydevbd.workers.dev/products",
   "total": 44,
   "sellable": 44,
@@ -180,25 +180,25 @@
       "slug": "k8-wireless-earbuds",
       "name": "K8 Wireless Earbuds",
       "price": 400,
-      "stock": 130,
+      "stock": 128,
       "inStock": true,
       "variants": [
         {
+          "color": "Black",
+          "size": null,
+          "stock": 92,
+          "inStock": true
+        },
+        {
           "color": "White",
           "size": null,
-          "stock": 2,
+          "stock": 1,
           "inStock": true
         },
         {
           "color": "Red",
           "size": null,
           "stock": 34,
-          "inStock": true
-        },
-        {
-          "color": "Black",
-          "size": null,
-          "stock": 93,
           "inStock": true
         }
       ]
@@ -453,7 +453,7 @@
       "slug": "apple-airpods-pro-2nd-generation",
       "name": "Apple Airpods pro 2nd generation MasterCopy",
       "price": 650,
-      "stock": 2,
+      "stock": 1,
       "inStock": true,
       "variants": []
     },
