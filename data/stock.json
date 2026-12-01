@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-11-30T19:03:58.762Z",
+  "generatedAt": "2026-12-01T06:05:09.470Z",
   "source": "https://trendy.r4ydevbd.workers.dev/products",
-  "total": 42,
-  "sellable": 42,
+  "total": 43,
+  "sellable": 43,
   "outOfStock": 0,
   "products": [
     {
@@ -180,19 +180,19 @@
       "slug": "k8-wireless-earbuds",
       "name": "K8 Wireless Earbuds",
       "price": 400,
-      "stock": 126,
+      "stock": 123,
       "inStock": true,
       "variants": [
         {
           "color": "White",
           "size": null,
-          "stock": 1,
-          "inStock": true
+          "stock": 0,
+          "inStock": false
         },
         {
           "color": "Black",
           "size": null,
-          "stock": 90,
+          "stock": 88,
           "inStock": true
         },
         {
@@ -454,6 +454,15 @@
       "name": "Dual Horn Transparent Mecha Speaker",
       "price": 1150,
       "stock": 99,
+      "inStock": true,
+      "variants": []
+    },
+    {
+      "id": "30a1042a-a1f7-4b40-b426-e8dd667552f3",
+      "slug": "data-cable-set",
+      "name": "Data Cable Set",
+      "price": 450,
+      "stock": 50,
       "inStock": true,
       "variants": []
     },
