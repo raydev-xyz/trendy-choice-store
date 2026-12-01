@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-01T16:04:12.113Z",
+  "generatedAt": "2026-12-01T18:23:04.818Z",
   "source": "https://trendy.r4ydevbd.workers.dev/products",
   "total": 45,
   "sellable": 45,
@@ -66,7 +66,7 @@
       "slug": "bidya-sagor-intelligence-talking-book-100-educational-contents-rechargeable-interactive-learning-book-for-kids",
       "name": "Bidya Sagor Intelligence Talking Book – 100+ Educational Contents | Rechargeable Interactive Learning Book for Kids",
       "price": 850,
-      "stock": 219,
+      "stock": 218,
       "inStock": true,
       "variants": []
     },
@@ -115,25 +115,13 @@
       "slug": "premium-solid-color-pullover-hoodie-for-men-without-print-solid-colour",
       "name": "Premium Solid Color Pullover Hoodie for Men Without Print Solid Colour",
       "price": 800,
-      "stock": 2699,
+      "stock": 2697,
       "inStock": true,
       "variants": [
         {
           "color": "Off-White",
-          "size": "XL",
-          "stock": 345,
-          "inStock": true
-        },
-        {
-          "color": "Off-White",
           "size": "L",
           "stock": 339,
-          "inStock": true
-        },
-        {
-          "color": "Cofee",
-          "size": "XL",
-          "stock": 343,
           "inStock": true
         },
         {
@@ -149,6 +137,12 @@
           "inStock": true
         },
         {
+          "color": "Off-White",
+          "size": "XL",
+          "stock": 344,
+          "inStock": true
+        },
+        {
           "color": "Jet Black",
           "size": "L",
           "stock": 334,
@@ -158,6 +152,12 @@
           "color": "Cofee",
           "size": "L",
           "stock": 343,
+          "inStock": true
+        },
+        {
+          "color": "Cofee",
+          "size": "XL",
+          "stock": 342,
           "inStock": true
         },
         {
@@ -200,7 +200,7 @@
       "slug": "hoco-m105-sharp-wired-gaming-earphones-with-mic-original-base",
       "name": "Hoco M105 Sharp, wired gaming earphones with mic Original Base",
       "price": 650,
-      "stock": 324,
+      "stock": 322,
       "inStock": true,
       "variants": []
     },
@@ -336,7 +336,7 @@
       "slug": "unique-design-strong-quality-camping-lamp-light",
       "name": "Unique Design Strong quality Camping lamp light",
       "price": 800,
-      "stock": 142,
+      "stock": 141,
       "inStock": true,
       "variants": []
     },
@@ -382,7 +382,7 @@
       "slug": "plextone-rx3-plus-wired-gaming-earphone",
       "name": "Plextone RX3 PLUS  Wired Gaming Earphone",
       "price": 1140,
-      "stock": 126,
+      "stock": 124,
       "inStock": true,
       "variants": []
     },
