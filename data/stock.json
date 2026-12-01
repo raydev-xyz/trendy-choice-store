@@ -1,10 +1,66 @@
 {
-  "generatedAt": "2026-12-01T06:05:09.470Z",
+  "generatedAt": "2026-12-01T09:00:32.349Z",
   "source": "https://trendy.r4ydevbd.workers.dev/products",
-  "total": 43,
-  "sellable": 43,
+  "total": 47,
+  "sellable": 47,
   "outOfStock": 0,
   "products": [
+    {
+      "id": "9ec0f95c-cf01-49d6-b2d8-519ac40a5067",
+      "slug": "venum-premium-hoodie-drop-shoulder-combo",
+      "name": "VENUM Premium – Hoodie &  Drop Shoulder combo ",
+      "price": 950,
+      "stock": 400,
+      "inStock": true,
+      "variants": [
+        {
+          "color": "Off-White",
+          "size": "L",
+          "stock": 200,
+          "inStock": true
+        },
+        {
+          "color": "Off-White",
+          "size": "XL",
+          "stock": 200,
+          "inStock": true
+        }
+      ]
+    },
+    {
+      "id": "f780764e-31e8-4a2a-b43d-5dbb36e0e4e3",
+      "slug": "high-neck",
+      "name": "High neck Black and Off-White",
+      "price": 570,
+      "stock": 800,
+      "inStock": true,
+      "variants": [
+        {
+          "color": "Black",
+          "size": "L",
+          "stock": 200,
+          "inStock": true
+        },
+        {
+          "color": "Off-White",
+          "size": "L",
+          "stock": 200,
+          "inStock": true
+        },
+        {
+          "color": "Black",
+          "size": "M",
+          "stock": 200,
+          "inStock": true
+        },
+        {
+          "color": "Off-White",
+          "size": "M",
+          "stock": 200,
+          "inStock": true
+        }
+      ]
+    },
     {
       "id": "f6052e9f-b676-403b-a9fc-fddc6cd2e610",
       "slug": "bidya-sagor-intelligence-talking-book-100-educational-contents-rechargeable-interactive-learning-book-for-kids",
@@ -180,7 +236,7 @@
       "slug": "k8-wireless-earbuds",
       "name": "K8 Wireless Earbuds",
       "price": 400,
-      "stock": 123,
+      "stock": 117,
       "inStock": true,
       "variants": [
         {
@@ -192,13 +248,13 @@
         {
           "color": "Black",
           "size": null,
-          "stock": 88,
+          "stock": 84,
           "inStock": true
         },
         {
           "color": "Red",
           "size": null,
-          "stock": 34,
+          "stock": 32,
           "inStock": true
         }
       ]
@@ -226,7 +282,7 @@
       "slug": "928-type-heavy-duty-stun-gun-with-led-flashlight",
       "name": "928 Type Heavy Duty Stun Gun with LED Flashlight ",
       "price": 850,
-      "stock": 59,
+      "stock": 58,
       "inStock": true,
       "variants": []
     },
@@ -298,7 +354,7 @@
       "slug": "portable-electric-kettle",
       "name": "Portable Electric Kettle",
       "price": 950,
-      "stock": 138,
+      "stock": 137,
       "inStock": true,
       "variants": [
         {
@@ -316,7 +372,7 @@
         {
           "color": "blue",
           "size": null,
-          "stock": 43,
+          "stock": 42,
           "inStock": true
         }
       ]
@@ -440,6 +496,15 @@
       "variants": []
     },
     {
+      "id": "2abd3e46-5020-4a5a-ba59-35f47da4ea1e",
+      "slug": "apple-airpods-pro-2nd-generation",
+      "name": "Apple Airpods pro 2nd generation MasterCopy",
+      "price": 650,
+      "stock": 1,
+      "inStock": true,
+      "variants": []
+    },
+    {
       "id": "68651b37-8f20-422c-b93d-e39a87156be2",
       "slug": "wgp-mini-ups-5-9-12v-upgraded-original-10-400mah",
       "name": "wgp Mini UPS 5/9/12V upgraded Original(10,400mAh)",
@@ -517,6 +582,15 @@
           "inStock": true
         }
       ]
+    },
+    {
+      "id": "bbbacf87-a611-4cd6-9679-b27122548df7",
+      "slug": "5-in-1-gaming-combo-pack",
+      "name": "5 in 1 Gaming Combo Pack",
+      "price": 1950,
+      "stock": 2,
+      "inStock": true,
+      "variants": []
     }
   ]
 }
