@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-01T13:56:37.933Z",
+  "generatedAt": "2026-12-01T16:04:12.113Z",
   "source": "https://trendy.r4ydevbd.workers.dev/products",
-  "total": 46,
-  "sellable": 46,
+  "total": 45,
+  "sellable": 45,
   "outOfStock": 0,
   "products": [
     {
@@ -115,19 +115,13 @@
       "slug": "premium-solid-color-pullover-hoodie-for-men-without-print-solid-colour",
       "name": "Premium Solid Color Pullover Hoodie for Men Without Print Solid Colour",
       "price": 800,
-      "stock": 2701,
+      "stock": 2699,
       "inStock": true,
       "variants": [
         {
           "color": "Off-White",
           "size": "XL",
           "stock": 345,
-          "inStock": true
-        },
-        {
-          "color": "Jet Black",
-          "size": "L",
-          "stock": 335,
           "inStock": true
         },
         {
@@ -155,9 +149,15 @@
           "inStock": true
         },
         {
+          "color": "Jet Black",
+          "size": "L",
+          "stock": 334,
+          "inStock": true
+        },
+        {
           "color": "Cofee",
           "size": "L",
-          "stock": 344,
+          "stock": 343,
           "inStock": true
         },
         {
@@ -236,9 +236,15 @@
       "slug": "k8-wireless-earbuds",
       "name": "K8 Wireless Earbuds",
       "price": 400,
-      "stock": 112,
+      "stock": 109,
       "inStock": true,
       "variants": [
+        {
+          "color": "Black",
+          "size": null,
+          "stock": 79,
+          "inStock": true
+        },
         {
           "color": "White",
           "size": null,
@@ -248,13 +254,7 @@
         {
           "color": "Red",
           "size": null,
-          "stock": 30,
-          "inStock": true
-        },
-        {
-          "color": "Black",
-          "size": null,
-          "stock": 81,
+          "stock": 29,
           "inStock": true
         }
       ]
@@ -318,7 +318,7 @@
       "slug": "ven-dens-10000mah-power-bank",
       "name": "VEN-DENS 10000mAh Power Bank",
       "price": 800,
-      "stock": 5,
+      "stock": 4,
       "inStock": true,
       "variants": []
     },
@@ -382,7 +382,7 @@
       "slug": "plextone-rx3-plus-wired-gaming-earphone",
       "name": "Plextone RX3 PLUS  Wired Gaming Earphone",
       "price": 1140,
-      "stock": 128,
+      "stock": 126,
       "inStock": true,
       "variants": []
     },
@@ -573,15 +573,6 @@
           "inStock": true
         }
       ]
-    },
-    {
-      "id": "bbbacf87-a611-4cd6-9679-b27122548df7",
-      "slug": "5-in-1-gaming-combo-pack",
-      "name": "5 in 1 Gaming Combo Pack",
-      "price": 1950,
-      "stock": 1,
-      "inStock": true,
-      "variants": []
     }
   ]
 }
