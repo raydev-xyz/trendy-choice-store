@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-01T09:00:32.349Z",
+  "generatedAt": "2026-12-01T11:41:47.915Z",
   "source": "https://trendy.r4ydevbd.workers.dev/products",
   "total": 47,
   "sellable": 47,
@@ -10,18 +10,18 @@
       "slug": "venum-premium-hoodie-drop-shoulder-combo",
       "name": "VENUM Premium – Hoodie &  Drop Shoulder combo ",
       "price": 950,
-      "stock": 400,
+      "stock": 399,
       "inStock": true,
       "variants": [
         {
           "color": "Off-White",
-          "size": "L",
-          "stock": 200,
+          "size": "XL",
+          "stock": 199,
           "inStock": true
         },
         {
           "color": "Off-White",
-          "size": "XL",
+          "size": "L",
           "stock": 200,
           "inStock": true
         }
@@ -75,7 +75,7 @@
       "slug": "2-in-1-usb-starry-sky-galaxy-projector-night-light-360-flexible-led-projection-lamp-for-bedroom-home-decoration",
       "name": "2-in-1 USB Starry Sky Galaxy Projector Night Light – 360° Flexible LED Projection Lamp for Bedroom & Home Decoration",
       "price": 1500,
-      "stock": 228,
+      "stock": 227,
       "inStock": true,
       "variants": []
     },
@@ -236,7 +236,7 @@
       "slug": "k8-wireless-earbuds",
       "name": "K8 Wireless Earbuds",
       "price": 400,
-      "stock": 117,
+      "stock": 115,
       "inStock": true,
       "variants": [
         {
@@ -246,15 +246,15 @@
           "inStock": false
         },
         {
-          "color": "Black",
+          "color": "Red",
           "size": null,
-          "stock": 84,
+          "stock": 31,
           "inStock": true
         },
         {
-          "color": "Red",
+          "color": "Black",
           "size": null,
-          "stock": 32,
+          "stock": 83,
           "inStock": true
         }
       ]
@@ -382,7 +382,7 @@
       "slug": "plextone-rx3-plus-wired-gaming-earphone",
       "name": "Plextone RX3 PLUS  Wired Gaming Earphone",
       "price": 1140,
-      "stock": 129,
+      "stock": 128,
       "inStock": true,
       "variants": []
     },
@@ -391,7 +391,7 @@
       "slug": "siren-alarm-lock-for-security",
       "name": "Siren Alarm Lock For Security",
       "price": 700,
-      "stock": 91,
+      "stock": 90,
       "inStock": true,
       "variants": []
     },
