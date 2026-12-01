@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-01T11:41:47.915Z",
+  "generatedAt": "2026-12-01T13:56:37.933Z",
   "source": "https://trendy.r4ydevbd.workers.dev/products",
-  "total": 47,
-  "sellable": 47,
+  "total": 46,
+  "sellable": 46,
   "outOfStock": 0,
   "products": [
     {
@@ -10,7 +10,7 @@
       "slug": "venum-premium-hoodie-drop-shoulder-combo",
       "name": "VENUM Premium – Hoodie &  Drop Shoulder combo ",
       "price": 950,
-      "stock": 399,
+      "stock": 398,
       "inStock": true,
       "variants": [
         {
@@ -22,7 +22,7 @@
         {
           "color": "Off-White",
           "size": "L",
-          "stock": 200,
+          "stock": 199,
           "inStock": true
         }
       ]
@@ -37,25 +37,25 @@
       "variants": [
         {
           "color": "Black",
-          "size": "L",
+          "size": "XL",
           "stock": 200,
           "inStock": true
         },
         {
           "color": "Off-White",
-          "size": "L",
+          "size": "XL",
           "stock": 200,
           "inStock": true
         },
         {
           "color": "Black",
-          "size": "M",
+          "size": "L",
           "stock": 200,
           "inStock": true
         },
         {
           "color": "Off-White",
-          "size": "M",
+          "size": "L",
           "stock": 200,
           "inStock": true
         }
@@ -66,7 +66,7 @@
       "slug": "bidya-sagor-intelligence-talking-book-100-educational-contents-rechargeable-interactive-learning-book-for-kids",
       "name": "Bidya Sagor Intelligence Talking Book – 100+ Educational Contents | Rechargeable Interactive Learning Book for Kids",
       "price": 850,
-      "stock": 221,
+      "stock": 219,
       "inStock": true,
       "variants": []
     },
@@ -236,7 +236,7 @@
       "slug": "k8-wireless-earbuds",
       "name": "K8 Wireless Earbuds",
       "price": 400,
-      "stock": 115,
+      "stock": 112,
       "inStock": true,
       "variants": [
         {
@@ -248,13 +248,13 @@
         {
           "color": "Red",
           "size": null,
-          "stock": 31,
+          "stock": 30,
           "inStock": true
         },
         {
           "color": "Black",
           "size": null,
-          "stock": 83,
+          "stock": 81,
           "inStock": true
         }
       ]
@@ -496,15 +496,6 @@
       "variants": []
     },
     {
-      "id": "2abd3e46-5020-4a5a-ba59-35f47da4ea1e",
-      "slug": "apple-airpods-pro-2nd-generation",
-      "name": "Apple Airpods pro 2nd generation MasterCopy",
-      "price": 650,
-      "stock": 1,
-      "inStock": true,
-      "variants": []
-    },
-    {
       "id": "68651b37-8f20-422c-b93d-e39a87156be2",
       "slug": "wgp-mini-ups-5-9-12v-upgraded-original-10-400mah",
       "name": "wgp Mini UPS 5/9/12V upgraded Original(10,400mAh)",
@@ -588,7 +579,7 @@
       "slug": "5-in-1-gaming-combo-pack",
       "name": "5 in 1 Gaming Combo Pack",
       "price": 1950,
-      "stock": 2,
+      "stock": 1,
       "inStock": true,
       "variants": []
     }
