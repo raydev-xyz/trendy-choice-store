@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-01T18:23:04.818Z",
+  "generatedAt": "2026-12-01T20:34:53.753Z",
   "source": "https://trendy.r4ydevbd.workers.dev/products",
   "total": 45,
   "sellable": 45,
@@ -354,7 +354,7 @@
       "slug": "portable-electric-kettle",
       "name": "Portable Electric Kettle",
       "price": 950,
-      "stock": 137,
+      "stock": 136,
       "inStock": true,
       "variants": [
         {
@@ -372,7 +372,7 @@
         {
           "color": "blue",
           "size": null,
-          "stock": 42,
+          "stock": 41,
           "inStock": true
         }
       ]
@@ -382,7 +382,7 @@
       "slug": "plextone-rx3-plus-wired-gaming-earphone",
       "name": "Plextone RX3 PLUS  Wired Gaming Earphone",
       "price": 1140,
-      "stock": 124,
+      "stock": 123,
       "inStock": true,
       "variants": []
     },
