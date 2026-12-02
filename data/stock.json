@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-02T12:57:47.761Z",
+  "generatedAt": "2026-12-02T15:15:47.662Z",
   "source": "https://trendy.r4ydevbd.workers.dev/products",
-  "total": 46,
-  "sellable": 46,
+  "total": 45,
+  "sellable": 45,
   "outOfStock": 0,
   "products": [
     {
@@ -32,9 +32,15 @@
       "slug": "high-neck",
       "name": "High neck Black and Off-White",
       "price": 570,
-      "stock": 800,
+      "stock": 799,
       "inStock": true,
       "variants": [
+        {
+          "color": "Black",
+          "size": "L",
+          "stock": 199,
+          "inStock": true
+        },
         {
           "color": "Black",
           "size": "XL",
@@ -44,12 +50,6 @@
         {
           "color": "Off-White",
           "size": "XL",
-          "stock": 200,
-          "inStock": true
-        },
-        {
-          "color": "Black",
-          "size": "L",
           "stock": 200,
           "inStock": true
         },
@@ -75,7 +75,7 @@
       "slug": "2-in-1-usb-starry-sky-galaxy-projector-night-light-360-flexible-led-projection-lamp-for-bedroom-home-decoration",
       "name": "2-in-1 USB Starry Sky Galaxy Projector Night Light – 360° Flexible LED Projection Lamp for Bedroom & Home Decoration",
       "price": 1500,
-      "stock": 226,
+      "stock": 225,
       "inStock": true,
       "variants": []
     },
@@ -200,7 +200,7 @@
       "slug": "hoco-m105-sharp-wired-gaming-earphones-with-mic-original-base",
       "name": "Hoco M105 Sharp, wired gaming earphones with mic Original Base",
       "price": 650,
-      "stock": 318,
+      "stock": 316,
       "inStock": true,
       "variants": []
     },
@@ -236,7 +236,7 @@
       "slug": "k8-wireless-earbuds",
       "name": "K8 Wireless Earbuds",
       "price": 400,
-      "stock": 86,
+      "stock": 82,
       "inStock": true,
       "variants": [
         {
@@ -248,13 +248,13 @@
         {
           "color": "Red",
           "size": null,
-          "stock": 21,
+          "stock": 20,
           "inStock": true
         },
         {
           "color": "Black",
           "size": null,
-          "stock": 64,
+          "stock": 61,
           "inStock": true
         }
       ]
@@ -567,15 +567,6 @@
           "inStock": true
         }
       ]
-    },
-    {
-      "id": "bbbacf87-a611-4cd6-9679-b27122548df7",
-      "slug": "5-in-1-gaming-combo-pack",
-      "name": "5 in 1 Gaming Combo Pack",
-      "price": 1950,
-      "stock": 1,
-      "inStock": true,
-      "variants": []
     }
   ]
 }
