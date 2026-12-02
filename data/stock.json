@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-02T17:26:19.000Z",
+  "generatedAt": "2026-12-02T19:22:36.339Z",
   "source": "https://trendy.r4ydevbd.workers.dev/products",
   "total": 45,
   "sellable": 45,
@@ -84,7 +84,7 @@
       "slug": "xg88-pro-wireless-bluetooth-smart-sunglasses-with-hands-free-calling-music-playback",
       "name": "XG88 Pro Wireless Bluetooth Smart Sunglasses with Hands-Free Calling & Music Playback",
       "price": 850,
-      "stock": 191,
+      "stock": 190,
       "inStock": true,
       "variants": []
     },
@@ -236,7 +236,7 @@
       "slug": "k8-wireless-earbuds",
       "name": "K8 Wireless Earbuds",
       "price": 400,
-      "stock": 79,
+      "stock": 78,
       "inStock": true,
       "variants": [
         {
@@ -246,15 +246,15 @@
           "inStock": false
         },
         {
-          "color": "Red",
+          "color": "Black",
           "size": null,
-          "stock": 20,
+          "stock": 57,
           "inStock": true
         },
         {
-          "color": "Black",
+          "color": "Red",
           "size": null,
-          "stock": 58,
+          "stock": 20,
           "inStock": true
         }
       ]
