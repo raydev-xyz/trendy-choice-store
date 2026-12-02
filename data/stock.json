@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-02T05:39:16.372Z",
+  "generatedAt": "2026-12-02T08:08:45.379Z",
   "source": "https://trendy.r4ydevbd.workers.dev/products",
   "total": 46,
   "sellable": 46,
@@ -10,19 +10,19 @@
       "slug": "venum-premium-hoodie-drop-shoulder-combo",
       "name": "VENUM Premium – Hoodie &  Drop Shoulder combo ",
       "price": 950,
-      "stock": 397,
+      "stock": 396,
       "inStock": true,
       "variants": [
         {
           "color": "Off-White",
-          "size": "XL",
+          "size": "L",
           "stock": 198,
           "inStock": true
         },
         {
           "color": "Off-White",
-          "size": "L",
-          "stock": 199,
+          "size": "XL",
+          "stock": 198,
           "inStock": true
         }
       ]
@@ -75,7 +75,7 @@
       "slug": "2-in-1-usb-starry-sky-galaxy-projector-night-light-360-flexible-led-projection-lamp-for-bedroom-home-decoration",
       "name": "2-in-1 USB Starry Sky Galaxy Projector Night Light – 360° Flexible LED Projection Lamp for Bedroom & Home Decoration",
       "price": 1500,
-      "stock": 227,
+      "stock": 226,
       "inStock": true,
       "variants": []
     },
@@ -115,13 +115,19 @@
       "slug": "premium-solid-color-pullover-hoodie-for-men-without-print-solid-colour",
       "name": "Premium Solid Color Pullover Hoodie for Men Without Print Solid Colour",
       "price": 800,
-      "stock": 2697,
+      "stock": 2696,
       "inStock": true,
       "variants": [
         {
           "color": "Off-White",
           "size": "L",
           "stock": 339,
+          "inStock": true
+        },
+        {
+          "color": "Navy Blue",
+          "size": "L",
+          "stock": 336,
           "inStock": true
         },
         {
@@ -159,12 +165,6 @@
           "size": "XL",
           "stock": 342,
           "inStock": true
-        },
-        {
-          "color": "Navy Blue",
-          "size": "L",
-          "stock": 337,
-          "inStock": true
         }
       ]
     },
@@ -200,7 +200,7 @@
       "slug": "hoco-m105-sharp-wired-gaming-earphones-with-mic-original-base",
       "name": "Hoco M105 Sharp, wired gaming earphones with mic Original Base",
       "price": 650,
-      "stock": 320,
+      "stock": 319,
       "inStock": true,
       "variants": []
     },
@@ -227,7 +227,7 @@
       "slug": "10m-argb-neon-rope-light-app-remote-control-original",
       "name": "10M ARGB Neon Rope Light – App & Remote Control(original)",
       "price": 2950,
-      "stock": 123,
+      "stock": 122,
       "inStock": true,
       "variants": []
     },
@@ -236,13 +236,13 @@
       "slug": "k8-wireless-earbuds",
       "name": "K8 Wireless Earbuds",
       "price": 400,
-      "stock": 100,
+      "stock": 96,
       "inStock": true,
       "variants": [
         {
           "color": "Red",
           "size": null,
-          "stock": 28,
+          "stock": 24,
           "inStock": true
         },
         {
@@ -309,7 +309,7 @@
       "slug": "ven-dens-vd-pb062-power-bank-30000mah",
       "name": "Ven-Dens VD-PB062 Power Bank – 30000mAh",
       "price": 1900,
-      "stock": 302,
+      "stock": 301,
       "inStock": true,
       "variants": []
     },
@@ -354,19 +354,19 @@
       "slug": "portable-electric-kettle",
       "name": "Portable Electric Kettle",
       "price": 950,
-      "stock": 90,
+      "stock": 89,
       "inStock": true,
       "variants": [
+        {
+          "color": "blue",
+          "size": null,
+          "stock": 40,
+          "inStock": true
+        },
         {
           "color": "Pink",
           "size": null,
           "stock": 49,
-          "inStock": true
-        },
-        {
-          "color": "blue",
-          "size": null,
-          "stock": 41,
           "inStock": true
         }
       ]
@@ -376,7 +376,7 @@
       "slug": "plextone-rx3-plus-wired-gaming-earphone",
       "name": "Plextone RX3 PLUS  Wired Gaming Earphone",
       "price": 1140,
-      "stock": 121,
+      "stock": 118,
       "inStock": true,
       "variants": []
     },
@@ -385,7 +385,7 @@
       "slug": "siren-alarm-lock-for-security",
       "name": "Siren Alarm Lock For Security",
       "price": 700,
-      "stock": 89,
+      "stock": 88,
       "inStock": true,
       "variants": []
     },
@@ -440,7 +440,7 @@
       "slug": "5m-waterproof-outdoor-usb-5v-rgb-neon-rope-light",
       "name": "5M Waterproof Outdoor USB 5V ARGB Neon Rope Light",
       "price": 1800,
-      "stock": 278,
+      "stock": 277,
       "inStock": true,
       "variants": []
     },
@@ -512,7 +512,7 @@
       "slug": "data-cable-set",
       "name": "Data Cable Set",
       "price": 450,
-      "stock": 50,
+      "stock": 49,
       "inStock": true,
       "variants": []
     },
