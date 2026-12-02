@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-02T10:55:16.258Z",
+  "generatedAt": "2026-12-02T12:57:47.761Z",
   "source": "https://trendy.r4ydevbd.workers.dev/products",
   "total": 46,
   "sellable": 46,
@@ -236,7 +236,7 @@
       "slug": "k8-wireless-earbuds",
       "name": "K8 Wireless Earbuds",
       "price": 400,
-      "stock": 90,
+      "stock": 86,
       "inStock": true,
       "variants": [
         {
@@ -248,13 +248,13 @@
         {
           "color": "Red",
           "size": null,
-          "stock": 23,
+          "stock": 21,
           "inStock": true
         },
         {
           "color": "Black",
           "size": null,
-          "stock": 66,
+          "stock": 64,
           "inStock": true
         }
       ]
@@ -282,7 +282,7 @@
       "slug": "928-type-heavy-duty-stun-gun-with-led-flashlight",
       "name": "928 Type Heavy Duty Stun Gun with LED Flashlight ",
       "price": 850,
-      "stock": 57,
+      "stock": 56,
       "inStock": true,
       "variants": []
     },
@@ -376,7 +376,7 @@
       "slug": "plextone-rx3-plus-wired-gaming-earphone",
       "name": "Plextone RX3 PLUS  Wired Gaming Earphone",
       "price": 1140,
-      "stock": 117,
+      "stock": 116,
       "inStock": true,
       "variants": []
     },
@@ -440,7 +440,7 @@
       "slug": "5m-waterproof-outdoor-usb-5v-rgb-neon-rope-light",
       "name": "5M Waterproof Outdoor USB 5V ARGB Neon Rope Light",
       "price": 1800,
-      "stock": 276,
+      "stock": 275,
       "inStock": true,
       "variants": []
     },
@@ -458,7 +458,7 @@
       "slug": "m25-two-in-one-split-wireless-dj-speaker",
       "name": "M25 Two-In-One Split Wireless DJ Speaker",
       "price": 1500,
-      "stock": 103,
+      "stock": 102,
       "inStock": true,
       "variants": []
     },
