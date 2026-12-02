@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-02T03:14:45.238Z",
+  "generatedAt": "2026-12-02T05:39:16.372Z",
   "source": "https://trendy.r4ydevbd.workers.dev/products",
-  "total": 45,
-  "sellable": 45,
+  "total": 46,
+  "sellable": 46,
   "outOfStock": 0,
   "products": [
     {
@@ -10,13 +10,13 @@
       "slug": "venum-premium-hoodie-drop-shoulder-combo",
       "name": "VENUM Premium – Hoodie &  Drop Shoulder combo ",
       "price": 950,
-      "stock": 398,
+      "stock": 397,
       "inStock": true,
       "variants": [
         {
           "color": "Off-White",
           "size": "XL",
-          "stock": 199,
+          "stock": 198,
           "inStock": true
         },
         {
@@ -66,7 +66,7 @@
       "slug": "bidya-sagor-intelligence-talking-book-100-educational-contents-rechargeable-interactive-learning-book-for-kids",
       "name": "Bidya Sagor Intelligence Talking Book – 100+ Educational Contents | Rechargeable Interactive Learning Book for Kids",
       "price": 850,
-      "stock": 218,
+      "stock": 217,
       "inStock": true,
       "variants": []
     },
@@ -200,7 +200,7 @@
       "slug": "hoco-m105-sharp-wired-gaming-earphones-with-mic-original-base",
       "name": "Hoco M105 Sharp, wired gaming earphones with mic Original Base",
       "price": 650,
-      "stock": 321,
+      "stock": 320,
       "inStock": true,
       "variants": []
     },
@@ -236,9 +236,15 @@
       "slug": "k8-wireless-earbuds",
       "name": "K8 Wireless Earbuds",
       "price": 400,
-      "stock": 106,
+      "stock": 100,
       "inStock": true,
       "variants": [
+        {
+          "color": "Red",
+          "size": null,
+          "stock": 28,
+          "inStock": true
+        },
         {
           "color": "White",
           "size": null,
@@ -248,13 +254,7 @@
         {
           "color": "Black",
           "size": null,
-          "stock": 76,
-          "inStock": true
-        },
-        {
-          "color": "Red",
-          "size": null,
-          "stock": 29,
+          "stock": 71,
           "inStock": true
         }
       ]
@@ -309,7 +309,7 @@
       "slug": "ven-dens-vd-pb062-power-bank-30000mah",
       "name": "Ven-Dens VD-PB062 Power Bank – 30000mAh",
       "price": 1900,
-      "stock": 303,
+      "stock": 302,
       "inStock": true,
       "variants": []
     },
@@ -354,19 +354,13 @@
       "slug": "portable-electric-kettle",
       "name": "Portable Electric Kettle",
       "price": 950,
-      "stock": 136,
+      "stock": 90,
       "inStock": true,
       "variants": [
         {
           "color": "Pink",
           "size": null,
           "stock": 49,
-          "inStock": true
-        },
-        {
-          "color": "White",
-          "size": null,
-          "stock": 46,
           "inStock": true
         },
         {
@@ -382,7 +376,7 @@
       "slug": "plextone-rx3-plus-wired-gaming-earphone",
       "name": "Plextone RX3 PLUS  Wired Gaming Earphone",
       "price": 1140,
-      "stock": 123,
+      "stock": 121,
       "inStock": true,
       "variants": []
     },
@@ -391,7 +385,7 @@
       "slug": "siren-alarm-lock-for-security",
       "name": "Siren Alarm Lock For Security",
       "price": 700,
-      "stock": 90,
+      "stock": 89,
       "inStock": true,
       "variants": []
     },
@@ -573,6 +567,15 @@
           "inStock": true
         }
       ]
+    },
+    {
+      "id": "bbbacf87-a611-4cd6-9679-b27122548df7",
+      "slug": "5-in-1-gaming-combo-pack",
+      "name": "5 in 1 Gaming Combo Pack",
+      "price": 1950,
+      "stock": 1,
+      "inStock": true,
+      "variants": []
     }
   ]
 }
