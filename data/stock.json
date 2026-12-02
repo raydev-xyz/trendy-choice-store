@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-02T08:08:45.379Z",
+  "generatedAt": "2026-12-02T10:55:16.258Z",
   "source": "https://trendy.r4ydevbd.workers.dev/products",
   "total": 46,
   "sellable": 46,
@@ -200,7 +200,7 @@
       "slug": "hoco-m105-sharp-wired-gaming-earphones-with-mic-original-base",
       "name": "Hoco M105 Sharp, wired gaming earphones with mic Original Base",
       "price": 650,
-      "stock": 319,
+      "stock": 318,
       "inStock": true,
       "variants": []
     },
@@ -218,7 +218,7 @@
       "slug": "p6-retro-game-console-with-620-classic-games-tv-support",
       "name": "P6 Retro Game Console with 620 Classic Games & TV Support",
       "price": 2500,
-      "stock": 149,
+      "stock": 148,
       "inStock": true,
       "variants": []
     },
@@ -236,15 +236,9 @@
       "slug": "k8-wireless-earbuds",
       "name": "K8 Wireless Earbuds",
       "price": 400,
-      "stock": 96,
+      "stock": 90,
       "inStock": true,
       "variants": [
-        {
-          "color": "Red",
-          "size": null,
-          "stock": 24,
-          "inStock": true
-        },
         {
           "color": "White",
           "size": null,
@@ -252,9 +246,15 @@
           "inStock": false
         },
         {
+          "color": "Red",
+          "size": null,
+          "stock": 23,
+          "inStock": true
+        },
+        {
           "color": "Black",
           "size": null,
-          "stock": 71,
+          "stock": 66,
           "inStock": true
         }
       ]
@@ -282,7 +282,7 @@
       "slug": "928-type-heavy-duty-stun-gun-with-led-flashlight",
       "name": "928 Type Heavy Duty Stun Gun with LED Flashlight ",
       "price": 850,
-      "stock": 58,
+      "stock": 57,
       "inStock": true,
       "variants": []
     },
@@ -376,7 +376,7 @@
       "slug": "plextone-rx3-plus-wired-gaming-earphone",
       "name": "Plextone RX3 PLUS  Wired Gaming Earphone",
       "price": 1140,
-      "stock": 118,
+      "stock": 117,
       "inStock": true,
       "variants": []
     },
@@ -440,7 +440,7 @@
       "slug": "5m-waterproof-outdoor-usb-5v-rgb-neon-rope-light",
       "name": "5M Waterproof Outdoor USB 5V ARGB Neon Rope Light",
       "price": 1800,
-      "stock": 277,
+      "stock": 276,
       "inStock": true,
       "variants": []
     },
