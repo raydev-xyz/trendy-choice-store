@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-03T12:11:31.753Z",
+  "generatedAt": "2026-12-03T14:52:14.162Z",
   "source": "https://trendy.r4ydevbd.workers.dev/products",
-  "total": 46,
-  "sellable": 46,
+  "total": 47,
+  "sellable": 47,
   "outOfStock": 0,
   "products": [
     {
@@ -10,15 +10,9 @@
       "slug": "venum-premium-hoodie-drop-shoulder-combo",
       "name": "VENUM Premium – Hoodie &  Drop Shoulder combo ",
       "price": 950,
-      "stock": 398,
+      "stock": 396,
       "inStock": true,
       "variants": [
-        {
-          "color": "Off-White",
-          "size": "XL",
-          "stock": 198,
-          "inStock": true
-        },
         {
           "color": "Off-White",
           "size": "M",
@@ -27,8 +21,14 @@
         },
         {
           "color": "Off-White",
+          "size": "XL",
+          "stock": 197,
+          "inStock": true
+        },
+        {
+          "color": "Off-White",
           "size": "L",
-          "stock": 196,
+          "stock": 195,
           "inStock": true
         }
       ]
@@ -38,7 +38,7 @@
       "slug": "high-neck",
       "name": "High neck Black and Off-White",
       "price": 570,
-      "stock": 798,
+      "stock": 797,
       "inStock": true,
       "variants": [
         {
@@ -48,15 +48,15 @@
           "inStock": true
         },
         {
-          "color": "Black",
-          "size": "XL",
-          "stock": 199,
-          "inStock": true
-        },
-        {
           "color": "Off-White",
           "size": "XL",
           "stock": 200,
+          "inStock": true
+        },
+        {
+          "color": "Black",
+          "size": "XL",
+          "stock": 198,
           "inStock": true
         },
         {
@@ -81,7 +81,7 @@
       "slug": "2-in-1-usb-starry-sky-galaxy-projector-night-light-360-flexible-led-projection-lamp-for-bedroom-home-decoration",
       "name": "2-in-1 USB Starry Sky Galaxy Projector Night Light – 360° Flexible LED Projection Lamp for Bedroom & Home Decoration",
       "price": 1500,
-      "stock": 225,
+      "stock": 224,
       "inStock": true,
       "variants": []
     },
@@ -121,7 +121,7 @@
       "slug": "premium-solid-color-pullover-hoodie-for-men-without-print-solid-colour",
       "name": "Premium Solid Color Pullover Hoodie for Men Without Print Solid Colour",
       "price": 800,
-      "stock": 2696,
+      "stock": 2694,
       "inStock": true,
       "variants": [
         {
@@ -155,12 +155,6 @@
           "inStock": true
         },
         {
-          "color": "Jet Black",
-          "size": "L",
-          "stock": 334,
-          "inStock": true
-        },
-        {
           "color": "Cofee",
           "size": "L",
           "stock": 343,
@@ -170,6 +164,12 @@
           "color": "Cofee",
           "size": "XL",
           "stock": 342,
+          "inStock": true
+        },
+        {
+          "color": "Jet Black",
+          "size": "L",
+          "stock": 332,
           "inStock": true
         }
       ]
@@ -206,7 +206,7 @@
       "slug": "hoco-m105-sharp-wired-gaming-earphones-with-mic-original-base",
       "name": "Hoco M105 Sharp, wired gaming earphones with mic Original Base",
       "price": 650,
-      "stock": 311,
+      "stock": 310,
       "inStock": true,
       "variants": []
     },
@@ -242,31 +242,31 @@
       "slug": "k8-wireless-earbuds",
       "name": "K8 Wireless Earbuds",
       "price": 400,
-      "stock": 90,
+      "stock": 83,
       "inStock": true,
       "variants": [
         {
-          "color": "Black",
-          "size": null,
-          "stock": 47,
-          "inStock": true
-        },
-        {
           "color": "Red",
           "size": null,
-          "stock": 14,
-          "inStock": true
-        },
-        {
-          "color": "White",
-          "size": null,
-          "stock": 4,
+          "stock": 12,
           "inStock": true
         },
         {
           "color": "Yellow",
           "size": null,
-          "stock": 25,
+          "stock": 23,
+          "inStock": true
+        },
+        {
+          "color": "Black",
+          "size": null,
+          "stock": 44,
+          "inStock": true
+        },
+        {
+          "color": "White",
+          "size": null,
+          "stock": 2,
           "inStock": true
         }
       ]
@@ -330,7 +330,7 @@
       "slug": "ven-dens-10000mah-power-bank",
       "name": "VEN-DENS 10000mAh Power Bank",
       "price": 800,
-      "stock": 2,
+      "stock": 1,
       "inStock": true,
       "variants": []
     },
@@ -366,7 +366,7 @@
       "slug": "portable-electric-kettle",
       "name": "Portable Electric Kettle",
       "price": 950,
-      "stock": 89,
+      "stock": 90,
       "inStock": true,
       "variants": [
         {
@@ -388,7 +388,7 @@
       "slug": "plextone-rx3-plus-wired-gaming-earphone",
       "name": "Plextone RX3 PLUS  Wired Gaming Earphone",
       "price": 1140,
-      "stock": 112,
+      "stock": 110,
       "inStock": true,
       "variants": []
     },
@@ -528,7 +528,7 @@
       "slug": "wgp-mini-ups-5-9-12v-upgraded-original-10-400mah",
       "name": "wgp Mini UPS 5/9/12V upgraded Original(10,400mAh)",
       "price": 1750,
-      "stock": 69,
+      "stock": 68,
       "inStock": true,
       "variants": []
     },
@@ -537,7 +537,7 @@
       "slug": "dual-horn-transparent-mecha-speaker",
       "name": "Dual Horn Transparent Mecha Speaker",
       "price": 1150,
-      "stock": 99,
+      "stock": 98,
       "inStock": true,
       "variants": []
     },
@@ -601,6 +601,15 @@
           "inStock": true
         }
       ]
+    },
+    {
+      "id": "bbbacf87-a611-4cd6-9679-b27122548df7",
+      "slug": "5-in-1-gaming-combo-pack",
+      "name": "5 in 1 Gaming Combo Pack",
+      "price": 1950,
+      "stock": 3,
+      "inStock": true,
+      "variants": []
     }
   ]
 }
