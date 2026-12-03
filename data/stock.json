@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03T18:50:35.637Z",
+  "generatedAt": "2026-12-03T20:57:58.516Z",
   "source": "https://trendy.r4ydevbd.workers.dev/products",
   "total": 47,
   "sellable": 47,
@@ -38,7 +38,7 @@
       "slug": "high-neck",
       "name": "High neck Black and Off-White",
       "price": 570,
-      "stock": 797,
+      "stock": 796,
       "inStock": true,
       "variants": [
         {
@@ -62,7 +62,7 @@
         {
           "color": "Black",
           "size": "L",
-          "stock": 199,
+          "stock": 198,
           "inStock": true
         }
       ]
