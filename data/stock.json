@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03T09:39:54.707Z",
+  "generatedAt": "2026-12-03T12:11:31.753Z",
   "source": "https://trendy.r4ydevbd.workers.dev/products",
   "total": 46,
   "sellable": 46,
@@ -10,7 +10,7 @@
       "slug": "venum-premium-hoodie-drop-shoulder-combo",
       "name": "VENUM Premium – Hoodie &  Drop Shoulder combo ",
       "price": 950,
-      "stock": 395,
+      "stock": 398,
       "inStock": true,
       "variants": [
         {
@@ -21,8 +21,14 @@
         },
         {
           "color": "Off-White",
+          "size": "M",
+          "stock": 4,
+          "inStock": true
+        },
+        {
+          "color": "Off-White",
           "size": "L",
-          "stock": 197,
+          "stock": 196,
           "inStock": true
         }
       ]
@@ -236,25 +242,31 @@
       "slug": "k8-wireless-earbuds",
       "name": "K8 Wireless Earbuds",
       "price": 400,
-      "stock": 63,
+      "stock": 90,
       "inStock": true,
       "variants": [
-        {
-          "color": "White",
-          "size": null,
-          "stock": 0,
-          "inStock": false
-        },
-        {
-          "color": "Red",
-          "size": null,
-          "stock": 15,
-          "inStock": true
-        },
         {
           "color": "Black",
           "size": null,
           "stock": 47,
+          "inStock": true
+        },
+        {
+          "color": "Red",
+          "size": null,
+          "stock": 14,
+          "inStock": true
+        },
+        {
+          "color": "White",
+          "size": null,
+          "stock": 4,
+          "inStock": true
+        },
+        {
+          "color": "Yellow",
+          "size": null,
+          "stock": 25,
           "inStock": true
         }
       ]
@@ -309,7 +321,7 @@
       "slug": "ven-dens-vd-pb062-power-bank-30000mah",
       "name": "Ven-Dens VD-PB062 Power Bank – 30000mAh",
       "price": 1900,
-      "stock": 301,
+      "stock": 300,
       "inStock": true,
       "variants": []
     },
@@ -318,7 +330,7 @@
       "slug": "ven-dens-10000mah-power-bank",
       "name": "VEN-DENS 10000mAh Power Bank",
       "price": 800,
-      "stock": 3,
+      "stock": 2,
       "inStock": true,
       "variants": []
     },
