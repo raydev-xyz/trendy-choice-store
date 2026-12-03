@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03T14:52:14.162Z",
+  "generatedAt": "2026-12-03T16:54:54.889Z",
   "source": "https://trendy.r4ydevbd.workers.dev/products",
   "total": 47,
   "sellable": 47,
@@ -10,7 +10,7 @@
       "slug": "venum-premium-hoodie-drop-shoulder-combo",
       "name": "VENUM Premium – Hoodie &  Drop Shoulder combo ",
       "price": 950,
-      "stock": 396,
+      "stock": 394,
       "inStock": true,
       "variants": [
         {
@@ -28,7 +28,7 @@
         {
           "color": "Off-White",
           "size": "L",
-          "stock": 195,
+          "stock": 193,
           "inStock": true
         }
       ]
@@ -41,12 +41,6 @@
       "stock": 797,
       "inStock": true,
       "variants": [
-        {
-          "color": "Black",
-          "size": "L",
-          "stock": 199,
-          "inStock": true
-        },
         {
           "color": "Off-White",
           "size": "XL",
@@ -63,6 +57,12 @@
           "color": "Off-White",
           "size": "L",
           "stock": 200,
+          "inStock": true
+        },
+        {
+          "color": "Black",
+          "size": "L",
+          "stock": 199,
           "inStock": true
         }
       ]
@@ -206,7 +206,7 @@
       "slug": "hoco-m105-sharp-wired-gaming-earphones-with-mic-original-base",
       "name": "Hoco M105 Sharp, wired gaming earphones with mic Original Base",
       "price": 650,
-      "stock": 310,
+      "stock": 309,
       "inStock": true,
       "variants": []
     },
