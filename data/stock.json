@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03T06:57:17.730Z",
+  "generatedAt": "2026-12-03T09:39:54.707Z",
   "source": "https://trendy.r4ydevbd.workers.dev/products",
   "total": 46,
   "sellable": 46,
@@ -10,19 +10,19 @@
       "slug": "venum-premium-hoodie-drop-shoulder-combo",
       "name": "VENUM Premium – Hoodie &  Drop Shoulder combo ",
       "price": 950,
-      "stock": 396,
+      "stock": 395,
       "inStock": true,
       "variants": [
         {
           "color": "Off-White",
-          "size": "L",
+          "size": "XL",
           "stock": 198,
           "inStock": true
         },
         {
           "color": "Off-White",
-          "size": "XL",
-          "stock": 198,
+          "size": "L",
+          "stock": 197,
           "inStock": true
         }
       ]
@@ -75,7 +75,7 @@
       "slug": "2-in-1-usb-starry-sky-galaxy-projector-night-light-360-flexible-led-projection-lamp-for-bedroom-home-decoration",
       "name": "2-in-1 USB Starry Sky Galaxy Projector Night Light – 360° Flexible LED Projection Lamp for Bedroom & Home Decoration",
       "price": 1500,
-      "stock": 226,
+      "stock": 225,
       "inStock": true,
       "variants": []
     },
@@ -200,7 +200,7 @@
       "slug": "hoco-m105-sharp-wired-gaming-earphones-with-mic-original-base",
       "name": "Hoco M105 Sharp, wired gaming earphones with mic Original Base",
       "price": 650,
-      "stock": 313,
+      "stock": 311,
       "inStock": true,
       "variants": []
     },
@@ -236,7 +236,7 @@
       "slug": "k8-wireless-earbuds",
       "name": "K8 Wireless Earbuds",
       "price": 400,
-      "stock": 67,
+      "stock": 63,
       "inStock": true,
       "variants": [
         {
@@ -246,15 +246,15 @@
           "inStock": false
         },
         {
-          "color": "Black",
+          "color": "Red",
           "size": null,
-          "stock": 50,
+          "stock": 15,
           "inStock": true
         },
         {
-          "color": "Red",
+          "color": "Black",
           "size": null,
-          "stock": 16,
+          "stock": 47,
           "inStock": true
         }
       ]
@@ -282,7 +282,7 @@
       "slug": "928-type-heavy-duty-stun-gun-with-led-flashlight",
       "name": "928 Type Heavy Duty Stun Gun with LED Flashlight ",
       "price": 850,
-      "stock": 56,
+      "stock": 54,
       "inStock": true,
       "variants": []
     },
@@ -376,7 +376,7 @@
       "slug": "plextone-rx3-plus-wired-gaming-earphone",
       "name": "Plextone RX3 PLUS  Wired Gaming Earphone",
       "price": 1140,
-      "stock": 114,
+      "stock": 112,
       "inStock": true,
       "variants": []
     },
@@ -446,7 +446,7 @@
       "slug": "5m-waterproof-outdoor-usb-5v-rgb-neon-rope-light",
       "name": "5M Waterproof Outdoor USB 5V ARGB Neon Rope Light",
       "price": 1800,
-      "stock": 274,
+      "stock": 273,
       "inStock": true,
       "variants": []
     },
@@ -516,7 +516,7 @@
       "slug": "wgp-mini-ups-5-9-12v-upgraded-original-10-400mah",
       "name": "wgp Mini UPS 5/9/12V upgraded Original(10,400mAh)",
       "price": 1750,
-      "stock": 70,
+      "stock": 69,
       "inStock": true,
       "variants": []
     },
