@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03T16:54:54.889Z",
+  "generatedAt": "2026-12-03T18:50:35.637Z",
   "source": "https://trendy.r4ydevbd.workers.dev/products",
   "total": 47,
   "sellable": 47,
@@ -90,7 +90,7 @@
       "slug": "xg88-pro-wireless-bluetooth-smart-sunglasses-with-hands-free-calling-music-playback",
       "name": "XG88 Pro Wireless Bluetooth Smart Sunglasses with Hands-Free Calling & Music Playback",
       "price": 850,
-      "stock": 190,
+      "stock": 188,
       "inStock": true,
       "variants": []
     },
@@ -242,9 +242,15 @@
       "slug": "k8-wireless-earbuds",
       "name": "K8 Wireless Earbuds",
       "price": 400,
-      "stock": 83,
+      "stock": 82,
       "inStock": true,
       "variants": [
+        {
+          "color": "White",
+          "size": null,
+          "stock": 1,
+          "inStock": true
+        },
         {
           "color": "Red",
           "size": null,
@@ -261,12 +267,6 @@
           "color": "Black",
           "size": null,
           "stock": 44,
-          "inStock": true
-        },
-        {
-          "color": "White",
-          "size": null,
-          "stock": 2,
           "inStock": true
         }
       ]
@@ -388,7 +388,7 @@
       "slug": "plextone-rx3-plus-wired-gaming-earphone",
       "name": "Plextone RX3 PLUS  Wired Gaming Earphone",
       "price": 1140,
-      "stock": 110,
+      "stock": 109,
       "inStock": true,
       "variants": []
     },
@@ -607,7 +607,7 @@
       "slug": "5-in-1-gaming-combo-pack",
       "name": "5 in 1 Gaming Combo Pack",
       "price": 1950,
-      "stock": 3,
+      "stock": 2,
       "inStock": true,
       "variants": []
     }
