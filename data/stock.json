@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T12:34:00.799Z",
+  "generatedAt": "2026-12-04T14:09:15.243Z",
   "source": "https://trendy.r4ydevbd.workers.dev/products",
   "total": 45,
   "sellable": 45,
@@ -10,9 +10,15 @@
       "slug": "venum-premium-hoodie-drop-shoulder-combo",
       "name": "VENUM Premium – Hoodie &  Drop Shoulder combo ",
       "price": 950,
-      "stock": 393,
+      "stock": 392,
       "inStock": true,
       "variants": [
+        {
+          "color": "Off-White",
+          "size": "L",
+          "stock": 192,
+          "inStock": true
+        },
         {
           "color": "Off-White",
           "size": "M",
@@ -23,12 +29,6 @@
           "color": "Off-White",
           "size": "XL",
           "stock": 196,
-          "inStock": true
-        },
-        {
-          "color": "Off-White",
-          "size": "L",
-          "stock": 193,
           "inStock": true
         }
       ]
@@ -72,7 +72,7 @@
       "slug": "bidya-sagor-intelligence-talking-book-100-educational-contents-rechargeable-interactive-learning-book-for-kids",
       "name": "Bidya Sagor Intelligence Talking Book – 100+ Educational Contents | Rechargeable Interactive Learning Book for Kids",
       "price": 850,
-      "stock": 216,
+      "stock": 215,
       "inStock": true,
       "variants": []
     },
@@ -242,7 +242,7 @@
       "slug": "k8-wireless-earbuds",
       "name": "K8 Wireless Earbuds",
       "price": 400,
-      "stock": 64,
+      "stock": 62,
       "inStock": true,
       "variants": [
         {
@@ -254,13 +254,13 @@
         {
           "color": "Yellow",
           "size": null,
-          "stock": 19,
+          "stock": 18,
           "inStock": true
         },
         {
           "color": "Black",
           "size": null,
-          "stock": 36,
+          "stock": 35,
           "inStock": true
         },
         {
