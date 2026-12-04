@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T10:00:29.040Z",
+  "generatedAt": "2026-12-04T11:26:56.090Z",
   "source": "https://trendy.r4ydevbd.workers.dev/products",
   "total": 45,
   "sellable": 45,
@@ -206,7 +206,7 @@
       "slug": "hoco-m105-sharp-wired-gaming-earphones-with-mic-original-base",
       "name": "Hoco M105 Sharp, wired gaming earphones with mic Original Base",
       "price": 650,
-      "stock": 307,
+      "stock": 306,
       "inStock": true,
       "variants": []
     },
@@ -242,19 +242,19 @@
       "slug": "k8-wireless-earbuds",
       "name": "K8 Wireless Earbuds",
       "price": 400,
-      "stock": 70,
+      "stock": 67,
       "inStock": true,
       "variants": [
         {
-          "color": "Black",
+          "color": "Red",
           "size": null,
-          "stock": 40,
+          "stock": 7,
           "inStock": true
         },
         {
-          "color": "Red",
+          "color": "Black",
           "size": null,
-          "stock": 8,
+          "stock": 38,
           "inStock": true
         },
         {
