@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T11:26:56.090Z",
+  "generatedAt": "2026-12-04T12:34:00.799Z",
   "source": "https://trendy.r4ydevbd.workers.dev/products",
   "total": 45,
   "sellable": 45,
@@ -242,7 +242,7 @@
       "slug": "k8-wireless-earbuds",
       "name": "K8 Wireless Earbuds",
       "price": 400,
-      "stock": 67,
+      "stock": 64,
       "inStock": true,
       "variants": [
         {
@@ -252,15 +252,15 @@
           "inStock": true
         },
         {
-          "color": "Black",
+          "color": "Yellow",
           "size": null,
-          "stock": 38,
+          "stock": 19,
           "inStock": true
         },
         {
-          "color": "Yellow",
+          "color": "Black",
           "size": null,
-          "stock": 20,
+          "stock": 36,
           "inStock": true
         },
         {
@@ -294,7 +294,7 @@
       "slug": "928-type-heavy-duty-stun-gun-with-led-flashlight",
       "name": "928 Type Heavy Duty Stun Gun with LED Flashlight ",
       "price": 850,
-      "stock": 53,
+      "stock": 51,
       "inStock": true,
       "variants": []
     },
