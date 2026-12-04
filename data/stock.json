@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T15:33:36.739Z",
+  "generatedAt": "2026-12-04T16:53:26.886Z",
   "source": "https://trendy.r4ydevbd.workers.dev/products",
   "total": 45,
   "sellable": 45,
@@ -81,7 +81,7 @@
       "slug": "2-in-1-usb-starry-sky-galaxy-projector-night-light-360-flexible-led-projection-lamp-for-bedroom-home-decoration",
       "name": "2-in-1 USB Starry Sky Galaxy Projector Night Light – 360° Flexible LED Projection Lamp for Bedroom & Home Decoration",
       "price": 1500,
-      "stock": 224,
+      "stock": 221,
       "inStock": true,
       "variants": []
     },
@@ -121,7 +121,7 @@
       "slug": "premium-solid-color-pullover-hoodie-for-men-without-print-solid-colour",
       "name": "Premium Solid Color Pullover Hoodie for Men Without Print Solid Colour",
       "price": 800,
-      "stock": 2693,
+      "stock": 2692,
       "inStock": true,
       "variants": [
         {
@@ -149,6 +149,12 @@
           "inStock": true
         },
         {
+          "color": "Cofee",
+          "size": "XL",
+          "stock": 340,
+          "inStock": true
+        },
+        {
           "color": "Off-White",
           "size": "XL",
           "stock": 344,
@@ -164,12 +170,6 @@
           "color": "Jet Black",
           "size": "L",
           "stock": 332,
-          "inStock": true
-        },
-        {
-          "color": "Cofee",
-          "size": "XL",
-          "stock": 341,
           "inStock": true
         }
       ]
