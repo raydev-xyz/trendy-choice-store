@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T14:09:15.243Z",
+  "generatedAt": "2026-12-04T15:33:36.739Z",
   "source": "https://trendy.r4ydevbd.workers.dev/products",
   "total": 45,
   "sellable": 45,
@@ -206,7 +206,7 @@
       "slug": "hoco-m105-sharp-wired-gaming-earphones-with-mic-original-base",
       "name": "Hoco M105 Sharp, wired gaming earphones with mic Original Base",
       "price": 650,
-      "stock": 306,
+      "stock": 305,
       "inStock": true,
       "variants": []
     },
@@ -242,25 +242,25 @@
       "slug": "k8-wireless-earbuds",
       "name": "K8 Wireless Earbuds",
       "price": 400,
-      "stock": 62,
+      "stock": 60,
       "inStock": true,
       "variants": [
         {
+          "color": "Black",
+          "size": null,
+          "stock": 33,
+          "inStock": true
+        },
+        {
           "color": "Red",
           "size": null,
-          "stock": 7,
+          "stock": 8,
           "inStock": true
         },
         {
           "color": "Yellow",
           "size": null,
-          "stock": 18,
-          "inStock": true
-        },
-        {
-          "color": "Black",
-          "size": null,
-          "stock": 35,
+          "stock": 17,
           "inStock": true
         },
         {
@@ -379,7 +379,7 @@
       "slug": "plextone-rx3-plus-wired-gaming-earphone",
       "name": "Plextone RX3 PLUS  Wired Gaming Earphone",
       "price": 1140,
-      "stock": 108,
+      "stock": 107,
       "inStock": true,
       "variants": []
     },
