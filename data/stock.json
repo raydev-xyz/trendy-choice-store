@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T07:03:48.906Z",
+  "generatedAt": "2026-12-04T08:46:25.298Z",
   "source": "https://trendy.r4ydevbd.workers.dev/products",
   "total": 45,
   "sellable": 45,
@@ -38,7 +38,7 @@
       "slug": "high-neck",
       "name": "High neck Black and Off-White",
       "price": 570,
-      "stock": 796,
+      "stock": 795,
       "inStock": true,
       "variants": [
         {
@@ -62,7 +62,7 @@
         {
           "color": "Black",
           "size": "L",
-          "stock": 198,
+          "stock": 197,
           "inStock": true
         }
       ]
@@ -121,7 +121,7 @@
       "slug": "premium-solid-color-pullover-hoodie-for-men-without-print-solid-colour",
       "name": "Premium Solid Color Pullover Hoodie for Men Without Print Solid Colour",
       "price": 800,
-      "stock": 2694,
+      "stock": 2693,
       "inStock": true,
       "variants": [
         {
@@ -161,15 +161,15 @@
           "inStock": true
         },
         {
-          "color": "Cofee",
-          "size": "XL",
-          "stock": 342,
-          "inStock": true
-        },
-        {
           "color": "Jet Black",
           "size": "L",
           "stock": 332,
+          "inStock": true
+        },
+        {
+          "color": "Cofee",
+          "size": "XL",
+          "stock": 341,
           "inStock": true
         }
       ]
@@ -197,7 +197,7 @@
       "slug": "hoco-ca6-glacier-ai-semiconductor-mobile-cooler",
       "name": "Hoco GA6 Glacier AI Semiconductor Mobile Cooler",
       "price": 1150,
-      "stock": 116,
+      "stock": 115,
       "inStock": true,
       "variants": []
     },
@@ -206,7 +206,7 @@
       "slug": "hoco-m105-sharp-wired-gaming-earphones-with-mic-original-base",
       "name": "Hoco M105 Sharp, wired gaming earphones with mic Original Base",
       "price": 650,
-      "stock": 308,
+      "stock": 307,
       "inStock": true,
       "variants": []
     },
@@ -242,7 +242,7 @@
       "slug": "k8-wireless-earbuds",
       "name": "K8 Wireless Earbuds",
       "price": 400,
-      "stock": 76,
+      "stock": 75,
       "inStock": true,
       "variants": [
         {
@@ -266,7 +266,7 @@
         {
           "color": "Yellow",
           "size": null,
-          "stock": 22,
+          "stock": 21,
           "inStock": true
         }
       ]
@@ -321,7 +321,7 @@
       "slug": "ven-dens-vd-pb062-power-bank-30000mah",
       "name": "Ven-Dens VD-PB062 Power Bank – 30000mAh",
       "price": 1900,
-      "stock": 300,
+      "stock": 299,
       "inStock": true,
       "variants": []
     },
@@ -449,7 +449,7 @@
       "slug": "5m-waterproof-outdoor-usb-5v-rgb-neon-rope-light",
       "name": "5M Waterproof Outdoor USB 5V ARGB Neon Rope Light",
       "price": 1800,
-      "stock": 272,
+      "stock": 271,
       "inStock": true,
       "variants": []
     },
