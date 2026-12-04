@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T08:46:25.298Z",
+  "generatedAt": "2026-12-04T10:00:29.040Z",
   "source": "https://trendy.r4ydevbd.workers.dev/products",
   "total": 45,
   "sellable": 45,
@@ -90,7 +90,7 @@
       "slug": "xg88-pro-wireless-bluetooth-smart-sunglasses-with-hands-free-calling-music-playback",
       "name": "XG88 Pro Wireless Bluetooth Smart Sunglasses with Hands-Free Calling & Music Playback",
       "price": 850,
-      "stock": 188,
+      "stock": 187,
       "inStock": true,
       "variants": []
     },
@@ -242,32 +242,32 @@
       "slug": "k8-wireless-earbuds",
       "name": "K8 Wireless Earbuds",
       "price": 400,
-      "stock": 75,
+      "stock": 70,
       "inStock": true,
       "variants": [
         {
-          "color": "White",
+          "color": "Black",
           "size": null,
-          "stock": 1,
+          "stock": 40,
           "inStock": true
         },
         {
           "color": "Red",
           "size": null,
-          "stock": 10,
-          "inStock": true
-        },
-        {
-          "color": "Black",
-          "size": null,
-          "stock": 41,
+          "stock": 8,
           "inStock": true
         },
         {
           "color": "Yellow",
           "size": null,
-          "stock": 21,
+          "stock": 20,
           "inStock": true
+        },
+        {
+          "color": "White",
+          "size": null,
+          "stock": 0,
+          "inStock": false
         }
       ]
     },
@@ -321,7 +321,7 @@
       "slug": "ven-dens-vd-pb062-power-bank-30000mah",
       "name": "Ven-Dens VD-PB062 Power Bank – 30000mAh",
       "price": 1900,
-      "stock": 299,
+      "stock": 298,
       "inStock": true,
       "variants": []
     },
@@ -467,7 +467,7 @@
       "slug": "m25-two-in-one-split-wireless-dj-speaker",
       "name": "M25 Two-In-One Split Wireless DJ Speaker",
       "price": 1500,
-      "stock": 102,
+      "stock": 101,
       "inStock": true,
       "variants": []
     },
