@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T14:43:07.687Z",
+  "generatedAt": "2026-12-05T15:39:15.449Z",
   "source": "https://trendy.r4ydevbd.workers.dev/products",
   "total": 46,
   "sellable": 46,
@@ -72,7 +72,7 @@
       "slug": "bidya-sagor-intelligence-talking-book-100-educational-contents-rechargeable-interactive-learning-book-for-kids",
       "name": "Bidya Sagor Intelligence Talking Book – 100+ Educational Contents | Rechargeable Interactive Learning Book for Kids",
       "price": 850,
-      "stock": 212,
+      "stock": 211,
       "inStock": true,
       "variants": []
     },
@@ -188,7 +188,7 @@
       "slug": "x9-handhole-game-console-black-hawk",
       "name": "X9 Handhole Game Console black hawk",
       "price": 4500,
-      "stock": 323,
+      "stock": 322,
       "inStock": true,
       "variants": []
     },
@@ -546,7 +546,7 @@
       "slug": "ultra-s9-android-smart-watch",
       "name": "Ultra S9 Android Smart Watch",
       "price": 4300,
-      "stock": 191,
+      "stock": 190,
       "inStock": true,
       "variants": []
     },
