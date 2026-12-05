@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-05T05:54:13.996Z",
+  "generatedAt": "2026-12-05T06:58:57.135Z",
   "source": "https://trendy.r4ydevbd.workers.dev/products",
-  "total": 45,
-  "sellable": 45,
+  "total": 46,
+  "sellable": 46,
   "outOfStock": 0,
   "products": [
     {
@@ -242,32 +242,32 @@
       "slug": "k8-wireless-earbuds",
       "name": "K8 Wireless Earbuds",
       "price": 400,
-      "stock": 45,
+      "stock": 120,
       "inStock": true,
       "variants": [
         {
-          "color": "Red",
-          "size": null,
-          "stock": 7,
-          "inStock": true
-        },
-        {
-          "color": "Yellow",
-          "size": null,
-          "stock": 15,
-          "inStock": true
-        },
-        {
           "color": "Black",
           "size": null,
-          "stock": 21,
+          "stock": 55,
           "inStock": true
         },
         {
           "color": "White",
           "size": null,
-          "stock": 0,
-          "inStock": false
+          "stock": 4,
+          "inStock": true
+        },
+        {
+          "color": "Red",
+          "size": null,
+          "stock": 33,
+          "inStock": true
+        },
+        {
+          "color": "Yellow",
+          "size": null,
+          "stock": 28,
+          "inStock": true
         }
       ]
     },
@@ -592,6 +592,15 @@
           "inStock": true
         }
       ]
+    },
+    {
+      "id": "bbbacf87-a611-4cd6-9679-b27122548df7",
+      "slug": "5-in-1-gaming-combo-pack",
+      "name": "5 in 1 Gaming Combo Pack",
+      "price": 1950,
+      "stock": 3,
+      "inStock": true,
+      "variants": []
     }
   ]
 }
