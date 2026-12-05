@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T09:24:00.823Z",
+  "generatedAt": "2026-12-05T10:25:58.690Z",
   "source": "https://trendy.r4ydevbd.workers.dev/products",
   "total": 46,
   "sellable": 46,
@@ -10,7 +10,7 @@
       "slug": "venum-premium-hoodie-drop-shoulder-combo",
       "name": "VENUM Premium – Hoodie &  Drop Shoulder combo ",
       "price": 950,
-      "stock": 391,
+      "stock": 392,
       "inStock": true,
       "variants": [
         {
@@ -121,7 +121,7 @@
       "slug": "premium-solid-color-pullover-hoodie-for-men-without-print-solid-colour",
       "name": "Premium Solid Color Pullover Hoodie for Men Without Print Solid Colour",
       "price": 800,
-      "stock": 2691,
+      "stock": 2692,
       "inStock": true,
       "variants": [
         {
@@ -169,7 +169,7 @@
         {
           "color": "Jet Black",
           "size": "L",
-          "stock": 332,
+          "stock": 333,
           "inStock": true
         }
       ]
@@ -206,7 +206,7 @@
       "slug": "hoco-m105-sharp-wired-gaming-earphones-with-mic-original-base",
       "name": "Hoco M105 Sharp, wired gaming earphones with mic Original Base",
       "price": 650,
-      "stock": 304,
+      "stock": 303,
       "inStock": true,
       "variants": []
     },
@@ -233,7 +233,7 @@
       "slug": "10m-argb-neon-rope-light-app-remote-control-original",
       "name": "10M ARGB Neon Rope Light – App & Remote Control(original)",
       "price": 2950,
-      "stock": 121,
+      "stock": 120,
       "inStock": true,
       "variants": []
     },
@@ -242,7 +242,7 @@
       "slug": "k8-wireless-earbuds",
       "name": "K8 Wireless Earbuds",
       "price": 400,
-      "stock": 119,
+      "stock": 117,
       "inStock": true,
       "variants": [
         {
@@ -252,21 +252,21 @@
           "inStock": true
         },
         {
-          "color": "Black",
+          "color": "Red",
           "size": null,
-          "stock": 55,
+          "stock": 32,
           "inStock": true
         },
         {
-          "color": "Red",
+          "color": "Black",
           "size": null,
-          "stock": 33,
+          "stock": 54,
           "inStock": true
         },
         {
           "color": "Yellow",
           "size": null,
-          "stock": 28,
+          "stock": 27,
           "inStock": true
         }
       ]
@@ -379,7 +379,7 @@
       "slug": "plextone-rx3-plus-wired-gaming-earphone",
       "name": "Plextone RX3 PLUS  Wired Gaming Earphone",
       "price": 1140,
-      "stock": 106,
+      "stock": 105,
       "inStock": true,
       "variants": []
     },
