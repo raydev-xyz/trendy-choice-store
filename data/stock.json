@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T17:42:06.746Z",
+  "generatedAt": "2026-12-05T18:43:14.731Z",
   "source": "https://trendy.r4ydevbd.workers.dev/products",
   "total": 46,
   "sellable": 46,
@@ -72,7 +72,7 @@
       "slug": "bidya-sagor-intelligence-talking-book-100-educational-contents-rechargeable-interactive-learning-book-for-kids",
       "name": "Bidya Sagor Intelligence Talking Book – 100+ Educational Contents | Rechargeable Interactive Learning Book for Kids",
       "price": 850,
-      "stock": 211,
+      "stock": 210,
       "inStock": true,
       "variants": []
     },
@@ -206,7 +206,7 @@
       "slug": "hoco-m105-sharp-wired-gaming-earphones-with-mic-original-base",
       "name": "Hoco M105 Sharp, wired gaming earphones with mic Original Base",
       "price": 650,
-      "stock": 301,
+      "stock": 300,
       "inStock": true,
       "variants": []
     },
@@ -242,13 +242,19 @@
       "slug": "k8-wireless-earbuds",
       "name": "K8 Wireless Earbuds",
       "price": 400,
-      "stock": 114,
+      "stock": 113,
       "inStock": true,
       "variants": [
         {
           "color": "White",
           "size": null,
           "stock": 3,
+          "inStock": true
+        },
+        {
+          "color": "Yellow",
+          "size": null,
+          "stock": 25,
           "inStock": true
         },
         {
@@ -261,12 +267,6 @@
           "color": "Black",
           "size": null,
           "stock": 52,
-          "inStock": true
-        },
-        {
-          "color": "Yellow",
-          "size": null,
-          "stock": 26,
           "inStock": true
         }
       ]
