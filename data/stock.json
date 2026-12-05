@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T13:39:53.843Z",
+  "generatedAt": "2026-12-05T14:43:07.687Z",
   "source": "https://trendy.r4ydevbd.workers.dev/products",
   "total": 46,
   "sellable": 46,
@@ -99,19 +99,19 @@
       "slug": "black-paisley-hoodie-dropsoulder-combo",
       "name": "Paisley Hoodie & Dropsoulder Combo",
       "price": 1200,
-      "stock": 1000,
+      "stock": 999,
       "inStock": true,
       "variants": [
         {
           "color": "Black",
-          "size": "L",
+          "size": "XL",
           "stock": 500,
           "inStock": true
         },
         {
           "color": "Black",
-          "size": "XL",
-          "stock": 500,
+          "size": "L",
+          "stock": 499,
           "inStock": true
         }
       ]
@@ -379,7 +379,7 @@
       "slug": "plextone-rx3-plus-wired-gaming-earphone",
       "name": "Plextone RX3 PLUS  Wired Gaming Earphone",
       "price": 1140,
-      "stock": 104,
+      "stock": 103,
       "inStock": true,
       "variants": []
     },
@@ -415,19 +415,13 @@
       "slug": "3d-led-digital-clock",
       "name": "3D LED Digital Clock",
       "price": 800,
-      "stock": 124,
+      "stock": 123,
       "inStock": true,
       "variants": [
         {
           "color": "orange",
           "size": null,
           "stock": 44,
-          "inStock": true
-        },
-        {
-          "color": "blue",
-          "size": null,
-          "stock": 39,
           "inStock": true
         },
         {
@@ -441,6 +435,12 @@
           "size": null,
           "stock": 2,
           "inStock": true
+        },
+        {
+          "color": "blue",
+          "size": null,
+          "stock": 38,
+          "inStock": true
         }
       ]
     },
@@ -449,7 +449,7 @@
       "slug": "5m-waterproof-outdoor-usb-5v-rgb-neon-rope-light",
       "name": "5M Waterproof Outdoor USB 5V ARGB Neon Rope Light",
       "price": 1800,
-      "stock": 271,
+      "stock": 270,
       "inStock": true,
       "variants": []
     },
