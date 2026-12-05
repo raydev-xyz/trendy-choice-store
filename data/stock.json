@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T08:19:11.463Z",
+  "generatedAt": "2026-12-05T09:24:00.823Z",
   "source": "https://trendy.r4ydevbd.workers.dev/products",
   "total": 46,
   "sellable": 46,
@@ -206,7 +206,7 @@
       "slug": "hoco-m105-sharp-wired-gaming-earphones-with-mic-original-base",
       "name": "Hoco M105 Sharp, wired gaming earphones with mic Original Base",
       "price": 650,
-      "stock": 305,
+      "stock": 304,
       "inStock": true,
       "variants": []
     },
@@ -233,7 +233,7 @@
       "slug": "10m-argb-neon-rope-light-app-remote-control-original",
       "name": "10M ARGB Neon Rope Light – App & Remote Control(original)",
       "price": 2950,
-      "stock": 122,
+      "stock": 121,
       "inStock": true,
       "variants": []
     },
@@ -242,19 +242,19 @@
       "slug": "k8-wireless-earbuds",
       "name": "K8 Wireless Earbuds",
       "price": 400,
-      "stock": 120,
+      "stock": 119,
       "inStock": true,
       "variants": [
+        {
+          "color": "White",
+          "size": null,
+          "stock": 3,
+          "inStock": true
+        },
         {
           "color": "Black",
           "size": null,
           "stock": 55,
-          "inStock": true
-        },
-        {
-          "color": "White",
-          "size": null,
-          "stock": 4,
           "inStock": true
         },
         {
@@ -406,7 +406,7 @@
       "slug": "mili-mitag-android-device-compatible-with-google-s-find-my-device",
       "name": "MiLi MiTag Android and iphone Device – Compatible with Google’s Find My Device",
       "price": 1050,
-      "stock": 258,
+      "stock": 257,
       "inStock": true,
       "variants": []
     },
