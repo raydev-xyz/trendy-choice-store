@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T19:49:29.590Z",
+  "generatedAt": "2026-12-05T22:39:51.810Z",
   "source": "https://trendy.r4ydevbd.workers.dev/products",
   "total": 46,
   "sellable": 46,
@@ -357,7 +357,7 @@
       "slug": "portable-electric-kettle",
       "name": "Portable Electric Kettle",
       "price": 950,
-      "stock": 90,
+      "stock": 89,
       "inStock": true,
       "variants": [
         {
