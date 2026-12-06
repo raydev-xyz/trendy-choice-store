@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T03:24:51.488Z",
+  "generatedAt": "2026-12-06T04:32:26.874Z",
   "source": "https://trendy.r4ydevbd.workers.dev/products",
   "total": 46,
   "sellable": 46,
@@ -242,7 +242,7 @@
       "slug": "k8-wireless-earbuds",
       "name": "K8 Wireless Earbuds",
       "price": 400,
-      "stock": 113,
+      "stock": 111,
       "inStock": true,
       "variants": [
         {
@@ -258,15 +258,15 @@
           "inStock": true
         },
         {
-          "color": "Red",
+          "color": "Black",
           "size": null,
-          "stock": 32,
+          "stock": 51,
           "inStock": true
         },
         {
-          "color": "Black",
+          "color": "Red",
           "size": null,
-          "stock": 52,
+          "stock": 31,
           "inStock": true
         }
       ]
@@ -415,7 +415,7 @@
       "slug": "3d-led-digital-clock",
       "name": "3D LED Digital Clock",
       "price": 800,
-      "stock": 123,
+      "stock": 122,
       "inStock": true,
       "variants": [
         {
@@ -439,7 +439,7 @@
         {
           "color": "blue",
           "size": null,
-          "stock": 38,
+          "stock": 37,
           "inStock": true
         }
       ]
