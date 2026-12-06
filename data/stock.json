@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-06T08:15:35.553Z",
+  "generatedAt": "2026-12-06T09:20:31.415Z",
   "source": "https://trendy.r4ydevbd.workers.dev/products",
-  "total": 46,
-  "sellable": 46,
+  "total": 45,
+  "sellable": 45,
   "outOfStock": 0,
   "products": [
     {
@@ -72,7 +72,7 @@
       "slug": "bidya-sagor-intelligence-talking-book-100-educational-contents-rechargeable-interactive-learning-book-for-kids",
       "name": "Bidya Sagor Intelligence Talking Book – 100+ Educational Contents | Rechargeable Interactive Learning Book for Kids",
       "price": 850,
-      "stock": 208,
+      "stock": 206,
       "inStock": true,
       "variants": []
     },
@@ -90,7 +90,7 @@
       "slug": "xg88-pro-wireless-bluetooth-smart-sunglasses-with-hands-free-calling-music-playback",
       "name": "XG88 Pro Wireless Bluetooth Smart Sunglasses with Hands-Free Calling & Music Playback",
       "price": 850,
-      "stock": 187,
+      "stock": 186,
       "inStock": true,
       "variants": []
     },
@@ -242,9 +242,15 @@
       "slug": "k8-wireless-earbuds",
       "name": "K8 Wireless Earbuds",
       "price": 400,
-      "stock": 108,
+      "stock": 103,
       "inStock": true,
       "variants": [
+        {
+          "color": "White",
+          "size": null,
+          "stock": 1,
+          "inStock": true
+        },
         {
           "color": "Yellow",
           "size": null,
@@ -252,21 +258,15 @@
           "inStock": true
         },
         {
-          "color": "White",
+          "color": "Red",
           "size": null,
-          "stock": 2,
+          "stock": 29,
           "inStock": true
         },
         {
           "color": "Black",
           "size": null,
-          "stock": 51,
-          "inStock": true
-        },
-        {
-          "color": "Red",
-          "size": null,
-          "stock": 30,
+          "stock": 48,
           "inStock": true
         }
       ]
@@ -592,15 +592,6 @@
           "inStock": true
         }
       ]
-    },
-    {
-      "id": "bbbacf87-a611-4cd6-9679-b27122548df7",
-      "slug": "5-in-1-gaming-combo-pack",
-      "name": "5 in 1 Gaming Combo Pack",
-      "price": 1950,
-      "stock": 2,
-      "inStock": true,
-      "variants": []
     }
   ]
 }
