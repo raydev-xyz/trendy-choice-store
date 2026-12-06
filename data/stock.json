@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T06:57:29.204Z",
+  "generatedAt": "2026-12-06T08:15:35.553Z",
   "source": "https://trendy.r4ydevbd.workers.dev/products",
   "total": 46,
   "sellable": 46,
@@ -242,19 +242,19 @@
       "slug": "k8-wireless-earbuds",
       "name": "K8 Wireless Earbuds",
       "price": 400,
-      "stock": 109,
+      "stock": 108,
       "inStock": true,
       "variants": [
-        {
-          "color": "White",
-          "size": null,
-          "stock": 3,
-          "inStock": true
-        },
         {
           "color": "Yellow",
           "size": null,
           "stock": 24,
+          "inStock": true
+        },
+        {
+          "color": "White",
+          "size": null,
+          "stock": 2,
           "inStock": true
         },
         {
@@ -379,7 +379,7 @@
       "slug": "plextone-rx3-plus-wired-gaming-earphone",
       "name": "Plextone RX3 PLUS  Wired Gaming Earphone",
       "price": 1140,
-      "stock": 103,
+      "stock": 100,
       "inStock": true,
       "variants": []
     },
@@ -388,7 +388,7 @@
       "slug": "siren-alarm-lock-for-security",
       "name": "Siren Alarm Lock For Security",
       "price": 700,
-      "stock": 88,
+      "stock": 85,
       "inStock": true,
       "variants": []
     },
