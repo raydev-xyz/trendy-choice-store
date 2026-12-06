@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T14:42:21.926Z",
+  "generatedAt": "2026-12-06T15:38:46.407Z",
   "source": "https://trendy.r4ydevbd.workers.dev/products",
   "total": 45,
   "sellable": 45,
@@ -38,9 +38,15 @@
       "slug": "high-neck",
       "name": "High neck Black and Off-White",
       "price": 570,
-      "stock": 795,
+      "stock": 793,
       "inStock": true,
       "variants": [
+        {
+          "color": "Black",
+          "size": "L",
+          "stock": 196,
+          "inStock": true
+        },
         {
           "color": "Off-White",
           "size": "XL",
@@ -56,13 +62,7 @@
         {
           "color": "Off-White",
           "size": "L",
-          "stock": 200,
-          "inStock": true
-        },
-        {
-          "color": "Black",
-          "size": "L",
-          "stock": 197,
+          "stock": 199,
           "inStock": true
         }
       ]
@@ -121,15 +121,9 @@
       "slug": "premium-solid-color-pullover-hoodie-for-men-without-print-solid-colour",
       "name": "Premium Solid Color Pullover Hoodie for Men Without Print Solid Colour",
       "price": 800,
-      "stock": 2688,
+      "stock": 2687,
       "inStock": true,
       "variants": [
-        {
-          "color": "Off-White",
-          "size": "L",
-          "stock": 339,
-          "inStock": true
-        },
         {
           "color": "Cofee",
           "size": "L",
@@ -171,6 +165,12 @@
           "size": "XL",
           "stock": 341,
           "inStock": true
+        },
+        {
+          "color": "Off-White",
+          "size": "L",
+          "stock": 338,
+          "inStock": true
         }
       ]
     },
@@ -206,7 +206,7 @@
       "slug": "hoco-m105-sharp-wired-gaming-earphones-with-mic-original-base",
       "name": "Hoco M105 Sharp, wired gaming earphones with mic Original Base",
       "price": 650,
-      "stock": 300,
+      "stock": 299,
       "inStock": true,
       "variants": []
     },
@@ -242,13 +242,19 @@
       "slug": "k8-wireless-earbuds",
       "name": "K8 Wireless Earbuds",
       "price": 400,
-      "stock": 89,
+      "stock": 88,
       "inStock": true,
       "variants": [
         {
           "color": "Black",
           "size": null,
-          "stock": 41,
+          "stock": 40,
+          "inStock": true
+        },
+        {
+          "color": "Yellow",
+          "size": null,
+          "stock": 19,
           "inStock": true
         },
         {
@@ -261,12 +267,6 @@
           "color": "Red",
           "size": null,
           "stock": 28,
-          "inStock": true
-        },
-        {
-          "color": "Yellow",
-          "size": null,
-          "stock": 19,
           "inStock": true
         }
       ]
@@ -312,7 +312,7 @@
       "slug": "a59-plus-watch-combo",
       "name": "A59 Plus Watch Combo",
       "price": 1500,
-      "stock": 96,
+      "stock": 95,
       "inStock": true,
       "variants": []
     },
@@ -415,7 +415,7 @@
       "slug": "3d-led-digital-clock",
       "name": "3D LED Digital Clock",
       "price": 800,
-      "stock": 122,
+      "stock": 121,
       "inStock": true,
       "variants": [
         {
@@ -439,7 +439,7 @@
         {
           "color": "blue",
           "size": null,
-          "stock": 37,
+          "stock": 36,
           "inStock": true
         }
       ]
