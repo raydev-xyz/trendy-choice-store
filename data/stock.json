@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T13:33:15.951Z",
+  "generatedAt": "2026-12-06T14:42:21.926Z",
   "source": "https://trendy.r4ydevbd.workers.dev/products",
   "total": 45,
   "sellable": 45,
@@ -179,7 +179,7 @@
       "slug": "ven-dens-vd-pb030-10000mah-wireless-power-bank-with-magsafe",
       "name": "VEN-DENS VD-PB030 10000mAh Wireless Power Bank with Magsafe",
       "price": 1900,
-      "stock": 178,
+      "stock": 177,
       "inStock": true,
       "variants": []
     },
@@ -242,19 +242,13 @@
       "slug": "k8-wireless-earbuds",
       "name": "K8 Wireless Earbuds",
       "price": 400,
-      "stock": 94,
+      "stock": 89,
       "inStock": true,
       "variants": [
         {
-          "color": "Yellow",
-          "size": null,
-          "stock": 21,
-          "inStock": true
-        },
-        {
           "color": "Black",
           "size": null,
-          "stock": 44,
+          "stock": 41,
           "inStock": true
         },
         {
@@ -267,6 +261,12 @@
           "color": "Red",
           "size": null,
           "stock": 28,
+          "inStock": true
+        },
+        {
+          "color": "Yellow",
+          "size": null,
+          "stock": 19,
           "inStock": true
         }
       ]
@@ -357,7 +357,7 @@
       "slug": "portable-electric-kettle",
       "name": "Portable Electric Kettle",
       "price": 950,
-      "stock": 89,
+      "stock": 88,
       "inStock": true,
       "variants": [
         {
@@ -369,7 +369,7 @@
         {
           "color": "Pink",
           "size": null,
-          "stock": 49,
+          "stock": 48,
           "inStock": true
         }
       ]
@@ -449,7 +449,7 @@
       "slug": "5m-waterproof-outdoor-usb-5v-rgb-neon-rope-light",
       "name": "5M Waterproof Outdoor USB 5V ARGB Neon Rope Light",
       "price": 1800,
-      "stock": 267,
+      "stock": 266,
       "inStock": true,
       "variants": []
     },
