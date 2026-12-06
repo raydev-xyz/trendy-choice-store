@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T09:20:31.415Z",
+  "generatedAt": "2026-12-06T10:22:51.797Z",
   "source": "https://trendy.r4ydevbd.workers.dev/products",
   "total": 45,
   "sellable": 45,
@@ -10,7 +10,7 @@
       "slug": "venum-premium-hoodie-drop-shoulder-combo",
       "name": "VENUM Premium – Hoodie &  Drop Shoulder combo ",
       "price": 950,
-      "stock": 389,
+      "stock": 390,
       "inStock": true,
       "variants": [
         {
@@ -72,7 +72,7 @@
       "slug": "bidya-sagor-intelligence-talking-book-100-educational-contents-rechargeable-interactive-learning-book-for-kids",
       "name": "Bidya Sagor Intelligence Talking Book – 100+ Educational Contents | Rechargeable Interactive Learning Book for Kids",
       "price": 850,
-      "stock": 206,
+      "stock": 201,
       "inStock": true,
       "variants": []
     },
@@ -121,13 +121,19 @@
       "slug": "premium-solid-color-pullover-hoodie-for-men-without-print-solid-colour",
       "name": "Premium Solid Color Pullover Hoodie for Men Without Print Solid Colour",
       "price": 800,
-      "stock": 2689,
+      "stock": 2688,
       "inStock": true,
       "variants": [
         {
           "color": "Off-White",
           "size": "L",
           "stock": 339,
+          "inStock": true
+        },
+        {
+          "color": "Cofee",
+          "size": "L",
+          "stock": 342,
           "inStock": true
         },
         {
@@ -146,12 +152,6 @@
           "color": "Off-White",
           "size": "XL",
           "stock": 344,
-          "inStock": true
-        },
-        {
-          "color": "Cofee",
-          "size": "L",
-          "stock": 343,
           "inStock": true
         },
         {
@@ -179,7 +179,7 @@
       "slug": "ven-dens-vd-pb030-10000mah-wireless-power-bank-with-magsafe",
       "name": "VEN-DENS VD-PB030 10000mAh Wireless Power Bank with Magsafe",
       "price": 1900,
-      "stock": 179,
+      "stock": 178,
       "inStock": true,
       "variants": []
     },
@@ -242,20 +242,20 @@
       "slug": "k8-wireless-earbuds",
       "name": "K8 Wireless Earbuds",
       "price": 400,
-      "stock": 103,
+      "stock": 101,
       "inStock": true,
       "variants": [
         {
-          "color": "White",
+          "color": "Yellow",
           "size": null,
-          "stock": 1,
+          "stock": 23,
           "inStock": true
         },
         {
-          "color": "Yellow",
+          "color": "White",
           "size": null,
-          "stock": 24,
-          "inStock": true
+          "stock": 0,
+          "inStock": false
         },
         {
           "color": "Red",
