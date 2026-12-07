@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T16:59:28.442Z",
+  "generatedAt": "2026-12-07T18:02:11.105Z",
   "source": "https://trendy.r4ydevbd.workers.dev/products",
   "total": 45,
   "sellable": 45,
@@ -81,7 +81,7 @@
       "slug": "2-in-1-usb-starry-sky-galaxy-projector-night-light-360-flexible-led-projection-lamp-for-bedroom-home-decoration",
       "name": "2-in-1 USB Starry Sky Galaxy Projector Night Light – 360° Flexible LED Projection Lamp for Bedroom & Home Decoration",
       "price": 1500,
-      "stock": 219,
+      "stock": 218,
       "inStock": true,
       "variants": []
     },
@@ -242,19 +242,13 @@
       "slug": "k8-wireless-earbuds",
       "name": "K8 Wireless Earbuds",
       "price": 400,
-      "stock": 39,
+      "stock": 36,
       "inStock": true,
       "variants": [
         {
           "color": "Yellow",
           "size": null,
-          "stock": 8,
-          "inStock": true
-        },
-        {
-          "color": "Black",
-          "size": null,
-          "stock": 17,
+          "stock": 7,
           "inStock": true
         },
         {
@@ -262,6 +256,12 @@
           "size": null,
           "stock": 0,
           "inStock": false
+        },
+        {
+          "color": "Black",
+          "size": null,
+          "stock": 15,
+          "inStock": true
         },
         {
           "color": "Red",
@@ -449,7 +449,7 @@
       "slug": "5m-waterproof-outdoor-usb-5v-rgb-neon-rope-light",
       "name": "5M Waterproof Outdoor USB 5V ARGB Neon Rope Light",
       "price": 1800,
-      "stock": 264,
+      "stock": 263,
       "inStock": true,
       "variants": []
     },
