@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T10:08:26.338Z",
+  "generatedAt": "2026-12-07T11:31:31.127Z",
   "source": "https://trendy.r4ydevbd.workers.dev/products",
   "total": 45,
   "sellable": 45,
@@ -242,15 +242,9 @@
       "slug": "k8-wireless-earbuds",
       "name": "K8 Wireless Earbuds",
       "price": 400,
-      "stock": 69,
+      "stock": 64,
       "inStock": true,
       "variants": [
-        {
-          "color": "Black",
-          "size": null,
-          "stock": 29,
-          "inStock": true
-        },
         {
           "color": "Red",
           "size": null,
@@ -264,9 +258,15 @@
           "inStock": false
         },
         {
+          "color": "Black",
+          "size": null,
+          "stock": 25,
+          "inStock": true
+        },
+        {
           "color": "Yellow",
           "size": null,
-          "stock": 13,
+          "stock": 12,
           "inStock": true
         }
       ]
