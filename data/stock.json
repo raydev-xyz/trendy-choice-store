@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T05:10:26.124Z",
+  "generatedAt": "2026-12-07T06:48:25.227Z",
   "source": "https://trendy.r4ydevbd.workers.dev/products",
   "total": 45,
   "sellable": 45,
@@ -72,7 +72,7 @@
       "slug": "bidya-sagor-intelligence-talking-book-100-educational-contents-rechargeable-interactive-learning-book-for-kids",
       "name": "Bidya Sagor Intelligence Talking Book – 100+ Educational Contents | Rechargeable Interactive Learning Book for Kids",
       "price": 850,
-      "stock": 199,
+      "stock": 198,
       "inStock": true,
       "variants": []
     },
@@ -179,7 +179,7 @@
       "slug": "ven-dens-vd-pb030-10000mah-wireless-power-bank-with-magsafe",
       "name": "VEN-DENS VD-PB030 10000mAh Wireless Power Bank with Magsafe",
       "price": 1900,
-      "stock": 177,
+      "stock": 176,
       "inStock": true,
       "variants": []
     },
@@ -242,19 +242,13 @@
       "slug": "k8-wireless-earbuds",
       "name": "K8 Wireless Earbuds",
       "price": 400,
-      "stock": 74,
+      "stock": 75,
       "inStock": true,
       "variants": [
         {
           "color": "Red",
           "size": null,
           "stock": 26,
-          "inStock": true
-        },
-        {
-          "color": "Yellow",
-          "size": null,
-          "stock": 13,
           "inStock": true
         },
         {
@@ -267,6 +261,12 @@
           "color": "Black",
           "size": null,
           "stock": 34,
+          "inStock": true
+        },
+        {
+          "color": "Yellow",
+          "size": null,
+          "stock": 14,
           "inStock": true
         }
       ]
@@ -379,7 +379,7 @@
       "slug": "plextone-rx3-plus-wired-gaming-earphone",
       "name": "Plextone RX3 PLUS  Wired Gaming Earphone",
       "price": 1140,
-      "stock": 97,
+      "stock": 96,
       "inStock": true,
       "variants": []
     },
