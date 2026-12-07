@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T06:48:25.227Z",
+  "generatedAt": "2026-12-07T08:35:05.158Z",
   "source": "https://trendy.r4ydevbd.workers.dev/products",
   "total": 45,
   "sellable": 45,
@@ -81,7 +81,7 @@
       "slug": "2-in-1-usb-starry-sky-galaxy-projector-night-light-360-flexible-led-projection-lamp-for-bedroom-home-decoration",
       "name": "2-in-1 USB Starry Sky Galaxy Projector Night Light – 360° Flexible LED Projection Lamp for Bedroom & Home Decoration",
       "price": 1500,
-      "stock": 220,
+      "stock": 219,
       "inStock": true,
       "variants": []
     },
@@ -121,7 +121,7 @@
       "slug": "premium-solid-color-pullover-hoodie-for-men-without-print-solid-colour",
       "name": "Premium Solid Color Pullover Hoodie for Men Without Print Solid Colour",
       "price": 800,
-      "stock": 2687,
+      "stock": 2686,
       "inStock": true,
       "variants": [
         {
@@ -149,12 +149,6 @@
           "inStock": true
         },
         {
-          "color": "Navy Blue",
-          "size": "L",
-          "stock": 335,
-          "inStock": true
-        },
-        {
           "color": "Jet Black",
           "size": "L",
           "stock": 331,
@@ -170,6 +164,12 @@
           "color": "Off-White",
           "size": "L",
           "stock": 338,
+          "inStock": true
+        },
+        {
+          "color": "Navy Blue",
+          "size": "L",
+          "stock": 334,
           "inStock": true
         }
       ]
@@ -242,9 +242,15 @@
       "slug": "k8-wireless-earbuds",
       "name": "K8 Wireless Earbuds",
       "price": 400,
-      "stock": 75,
+      "stock": 71,
       "inStock": true,
       "variants": [
+        {
+          "color": "Black",
+          "size": null,
+          "stock": 31,
+          "inStock": true
+        },
         {
           "color": "Red",
           "size": null,
@@ -258,15 +264,9 @@
           "inStock": false
         },
         {
-          "color": "Black",
-          "size": null,
-          "stock": 34,
-          "inStock": true
-        },
-        {
           "color": "Yellow",
           "size": null,
-          "stock": 14,
+          "stock": 13,
           "inStock": true
         }
       ]
@@ -449,7 +449,7 @@
       "slug": "5m-waterproof-outdoor-usb-5v-rgb-neon-rope-light",
       "name": "5M Waterproof Outdoor USB 5V ARGB Neon Rope Light",
       "price": 1800,
-      "stock": 265,
+      "stock": 264,
       "inStock": true,
       "variants": []
     },
