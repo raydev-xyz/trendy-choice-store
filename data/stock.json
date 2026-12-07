@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T11:31:31.127Z",
+  "generatedAt": "2026-12-07T13:00:20.282Z",
   "source": "https://trendy.r4ydevbd.workers.dev/products",
   "total": 45,
   "sellable": 45,
@@ -10,13 +10,13 @@
       "slug": "venum-premium-hoodie-drop-shoulder-combo",
       "name": "VENUM Premium – Hoodie &  Drop Shoulder combo ",
       "price": 950,
-      "stock": 389,
+      "stock": 388,
       "inStock": true,
       "variants": [
         {
           "color": "Off-White",
           "size": "XL",
-          "stock": 195,
+          "stock": 194,
           "inStock": true
         },
         {
@@ -242,7 +242,7 @@
       "slug": "k8-wireless-earbuds",
       "name": "K8 Wireless Earbuds",
       "price": 400,
-      "stock": 64,
+      "stock": 50,
       "inStock": true,
       "variants": [
         {
@@ -258,15 +258,15 @@
           "inStock": false
         },
         {
-          "color": "Black",
-          "size": null,
-          "stock": 25,
-          "inStock": true
-        },
-        {
           "color": "Yellow",
           "size": null,
           "stock": 12,
+          "inStock": true
+        },
+        {
+          "color": "Black",
+          "size": null,
+          "stock": 23,
           "inStock": true
         }
       ]
