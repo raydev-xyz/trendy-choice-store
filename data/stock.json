@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T08:35:05.158Z",
+  "generatedAt": "2026-12-07T10:08:26.338Z",
   "source": "https://trendy.r4ydevbd.workers.dev/products",
   "total": 45,
   "sellable": 45,
@@ -10,19 +10,19 @@
       "slug": "venum-premium-hoodie-drop-shoulder-combo",
       "name": "VENUM Premium – Hoodie &  Drop Shoulder combo ",
       "price": 950,
-      "stock": 390,
+      "stock": 389,
       "inStock": true,
       "variants": [
         {
           "color": "Off-White",
-          "size": "M",
-          "stock": 3,
+          "size": "XL",
+          "stock": 195,
           "inStock": true
         },
         {
           "color": "Off-White",
-          "size": "XL",
-          "stock": 195,
+          "size": "M",
+          "stock": 2,
           "inStock": true
         },
         {
@@ -99,7 +99,7 @@
       "slug": "black-paisley-hoodie-dropsoulder-combo",
       "name": "Paisley Hoodie & Dropsoulder Combo",
       "price": 1200,
-      "stock": 999,
+      "stock": 998,
       "inStock": true,
       "variants": [
         {
@@ -111,7 +111,7 @@
         {
           "color": "Black",
           "size": "L",
-          "stock": 499,
+          "stock": 498,
           "inStock": true
         }
       ]
@@ -121,7 +121,7 @@
       "slug": "premium-solid-color-pullover-hoodie-for-men-without-print-solid-colour",
       "name": "Premium Solid Color Pullover Hoodie for Men Without Print Solid Colour",
       "price": 800,
-      "stock": 2686,
+      "stock": 2685,
       "inStock": true,
       "variants": [
         {
@@ -157,7 +157,7 @@
         {
           "color": "Jet Black",
           "size": "XL",
-          "stock": 341,
+          "stock": 340,
           "inStock": true
         },
         {
@@ -206,7 +206,7 @@
       "slug": "hoco-m105-sharp-wired-gaming-earphones-with-mic-original-base",
       "name": "Hoco M105 Sharp, wired gaming earphones with mic Original Base",
       "price": 650,
-      "stock": 299,
+      "stock": 298,
       "inStock": true,
       "variants": []
     },
@@ -242,13 +242,13 @@
       "slug": "k8-wireless-earbuds",
       "name": "K8 Wireless Earbuds",
       "price": 400,
-      "stock": 71,
+      "stock": 69,
       "inStock": true,
       "variants": [
         {
           "color": "Black",
           "size": null,
-          "stock": 31,
+          "stock": 29,
           "inStock": true
         },
         {
@@ -449,7 +449,7 @@
       "slug": "5m-waterproof-outdoor-usb-5v-rgb-neon-rope-light",
       "name": "5M Waterproof Outdoor USB 5V ARGB Neon Rope Light",
       "price": 1800,
-      "stock": 264,
+      "stock": 265,
       "inStock": true,
       "variants": []
     },
