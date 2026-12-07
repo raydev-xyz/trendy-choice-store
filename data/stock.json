@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T15:57:34.412Z",
+  "generatedAt": "2026-12-07T16:59:28.442Z",
   "source": "https://trendy.r4ydevbd.workers.dev/products",
   "total": 45,
   "sellable": 45,
@@ -206,7 +206,7 @@
       "slug": "hoco-m105-sharp-wired-gaming-earphones-with-mic-original-base",
       "name": "Hoco M105 Sharp, wired gaming earphones with mic Original Base",
       "price": 650,
-      "stock": 297,
+      "stock": 296,
       "inStock": true,
       "variants": []
     },
@@ -242,13 +242,19 @@
       "slug": "k8-wireless-earbuds",
       "name": "K8 Wireless Earbuds",
       "price": 400,
-      "stock": 44,
+      "stock": 39,
       "inStock": true,
       "variants": [
         {
+          "color": "Yellow",
+          "size": null,
+          "stock": 8,
+          "inStock": true
+        },
+        {
           "color": "Black",
           "size": null,
-          "stock": 20,
+          "stock": 17,
           "inStock": true
         },
         {
@@ -256,12 +262,6 @@
           "size": null,
           "stock": 0,
           "inStock": false
-        },
-        {
-          "color": "Yellow",
-          "size": null,
-          "stock": 10,
-          "inStock": true
         },
         {
           "color": "Red",
@@ -449,7 +449,7 @@
       "slug": "5m-waterproof-outdoor-usb-5v-rgb-neon-rope-light",
       "name": "5M Waterproof Outdoor USB 5V ARGB Neon Rope Light",
       "price": 1800,
-      "stock": 265,
+      "stock": 264,
       "inStock": true,
       "variants": []
     },
