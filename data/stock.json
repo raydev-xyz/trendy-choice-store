@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T13:00:20.282Z",
+  "generatedAt": "2026-12-07T14:41:46.648Z",
   "source": "https://trendy.r4ydevbd.workers.dev/products",
   "total": 45,
   "sellable": 45,
@@ -10,7 +10,7 @@
       "slug": "venum-premium-hoodie-drop-shoulder-combo",
       "name": "VENUM Premium – Hoodie &  Drop Shoulder combo ",
       "price": 950,
-      "stock": 388,
+      "stock": 387,
       "inStock": true,
       "variants": [
         {
@@ -21,14 +21,14 @@
         },
         {
           "color": "Off-White",
-          "size": "M",
-          "stock": 2,
+          "size": "L",
+          "stock": 190,
           "inStock": true
         },
         {
           "color": "Off-White",
-          "size": "L",
-          "stock": 190,
+          "size": "M",
+          "stock": 1,
           "inStock": true
         }
       ]
@@ -38,15 +38,9 @@
       "slug": "high-neck",
       "name": "High neck Black and Off-White",
       "price": 570,
-      "stock": 793,
+      "stock": 792,
       "inStock": true,
       "variants": [
-        {
-          "color": "Black",
-          "size": "L",
-          "stock": 196,
-          "inStock": true
-        },
         {
           "color": "Off-White",
           "size": "XL",
@@ -57,6 +51,12 @@
           "color": "Black",
           "size": "XL",
           "stock": 198,
+          "inStock": true
+        },
+        {
+          "color": "Black",
+          "size": "L",
+          "stock": 195,
           "inStock": true
         },
         {
@@ -90,7 +90,7 @@
       "slug": "xg88-pro-wireless-bluetooth-smart-sunglasses-with-hands-free-calling-music-playback",
       "name": "XG88 Pro Wireless Bluetooth Smart Sunglasses with Hands-Free Calling & Music Playback",
       "price": 850,
-      "stock": 186,
+      "stock": 185,
       "inStock": true,
       "variants": []
     },
@@ -206,7 +206,7 @@
       "slug": "hoco-m105-sharp-wired-gaming-earphones-with-mic-original-base",
       "name": "Hoco M105 Sharp, wired gaming earphones with mic Original Base",
       "price": 650,
-      "stock": 298,
+      "stock": 297,
       "inStock": true,
       "variants": []
     },
@@ -242,9 +242,15 @@
       "slug": "k8-wireless-earbuds",
       "name": "K8 Wireless Earbuds",
       "price": 400,
-      "stock": 50,
+      "stock": 45,
       "inStock": true,
       "variants": [
+        {
+          "color": "Black",
+          "size": null,
+          "stock": 20,
+          "inStock": true
+        },
         {
           "color": "Red",
           "size": null,
@@ -260,13 +266,7 @@
         {
           "color": "Yellow",
           "size": null,
-          "stock": 12,
-          "inStock": true
-        },
-        {
-          "color": "Black",
-          "size": null,
-          "stock": 23,
+          "stock": 10,
           "inStock": true
         }
       ]
@@ -379,7 +379,7 @@
       "slug": "plextone-rx3-plus-wired-gaming-earphone",
       "name": "Plextone RX3 PLUS  Wired Gaming Earphone",
       "price": 1140,
-      "stock": 96,
+      "stock": 91,
       "inStock": true,
       "variants": []
     },
@@ -415,7 +415,7 @@
       "slug": "3d-led-digital-clock",
       "name": "3D LED Digital Clock",
       "price": 800,
-      "stock": 121,
+      "stock": 120,
       "inStock": true,
       "variants": [
         {
@@ -431,15 +431,15 @@
           "inStock": true
         },
         {
-          "color": "Green",
-          "size": null,
-          "stock": 2,
-          "inStock": true
-        },
-        {
           "color": "blue",
           "size": null,
           "stock": 36,
+          "inStock": true
+        },
+        {
+          "color": "Green",
+          "size": null,
+          "stock": 1,
           "inStock": true
         }
       ]
@@ -501,7 +501,7 @@
       "slug": "android-smart-projector-hy300-4k-original",
       "name": "Android Smart Projector HY300 4K (ORIGINAL)",
       "price": 4950,
-      "stock": 195,
+      "stock": 194,
       "inStock": true,
       "variants": []
     },
