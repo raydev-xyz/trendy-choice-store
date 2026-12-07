@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T03:32:26.441Z",
+  "generatedAt": "2026-12-07T05:10:26.124Z",
   "source": "https://trendy.r4ydevbd.workers.dev/products",
   "total": 45,
   "sellable": 45,
@@ -242,7 +242,7 @@
       "slug": "k8-wireless-earbuds",
       "name": "K8 Wireless Earbuds",
       "price": 400,
-      "stock": 77,
+      "stock": 74,
       "inStock": true,
       "variants": [
         {
@@ -266,7 +266,7 @@
         {
           "color": "Black",
           "size": null,
-          "stock": 37,
+          "stock": 34,
           "inStock": true
         }
       ]
@@ -379,7 +379,7 @@
       "slug": "plextone-rx3-plus-wired-gaming-earphone",
       "name": "Plextone RX3 PLUS  Wired Gaming Earphone",
       "price": 1140,
-      "stock": 98,
+      "stock": 97,
       "inStock": true,
       "variants": []
     },
