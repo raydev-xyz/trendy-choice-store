@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T14:12:00.889Z",
+  "generatedAt": "2026-12-08T15:31:52.116Z",
   "source": "https://trendy.r4ydevbd.workers.dev/products",
   "total": 46,
   "sellable": 46,
@@ -81,7 +81,7 @@
       "slug": "2-in-1-usb-starry-sky-galaxy-projector-night-light-360-flexible-led-projection-lamp-for-bedroom-home-decoration",
       "name": "2-in-1 USB Starry Sky Galaxy Projector Night Light – 360° Flexible LED Projection Lamp for Bedroom & Home Decoration",
       "price": 1500,
-      "stock": 217,
+      "stock": 216,
       "inStock": true,
       "variants": []
     },
@@ -242,15 +242,9 @@
       "slug": "k8-wireless-earbuds",
       "name": "K8 Wireless Earbuds",
       "price": 400,
-      "stock": 29,
+      "stock": 26,
       "inStock": true,
       "variants": [
-        {
-          "color": "Black",
-          "size": null,
-          "stock": 5,
-          "inStock": true
-        },
         {
           "color": "Red",
           "size": null,
@@ -260,7 +254,13 @@
         {
           "color": "White",
           "size": null,
-          "stock": 1,
+          "stock": 0,
+          "inStock": false
+        },
+        {
+          "color": "Black",
+          "size": null,
+          "stock": 3,
           "inStock": true
         }
       ]
@@ -364,7 +364,7 @@
       "slug": "plextone-rx3-plus-wired-gaming-earphone",
       "name": "Plextone RX3 PLUS  Wired Gaming Earphone",
       "price": 1140,
-      "stock": 88,
+      "stock": 87,
       "inStock": true,
       "variants": []
     },
@@ -504,7 +504,7 @@
       "slug": "apple-airpods-pro-2nd-generation",
       "name": "Apple Airpods pro 2nd generation MasterCopy",
       "price": 650,
-      "stock": 4,
+      "stock": 3,
       "inStock": true,
       "variants": []
     },
