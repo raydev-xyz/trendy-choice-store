@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T15:31:52.116Z",
+  "generatedAt": "2026-12-08T17:00:10.525Z",
   "source": "https://trendy.r4ydevbd.workers.dev/products",
   "total": 46,
   "sellable": 46,
@@ -121,9 +121,15 @@
       "slug": "premium-solid-color-pullover-hoodie-for-men-without-print-solid-colour",
       "name": "Premium Solid Color Pullover Hoodie for Men Without Print Solid Colour",
       "price": 800,
-      "stock": 2684,
+      "stock": 2683,
       "inStock": true,
       "variants": [
+        {
+          "color": "Cofee",
+          "size": "XL",
+          "stock": 339,
+          "inStock": true
+        },
         {
           "color": "Cofee",
           "size": "L",
@@ -134,12 +140,6 @@
           "color": "Navy Blue",
           "size": "XL",
           "stock": 342,
-          "inStock": true
-        },
-        {
-          "color": "Cofee",
-          "size": "XL",
-          "stock": 340,
           "inStock": true
         },
         {
@@ -242,13 +242,13 @@
       "slug": "k8-wireless-earbuds",
       "name": "K8 Wireless Earbuds",
       "price": 400,
-      "stock": 26,
+      "stock": 24,
       "inStock": true,
       "variants": [
         {
           "color": "Red",
           "size": null,
-          "stock": 23,
+          "stock": 22,
           "inStock": true
         },
         {
@@ -260,7 +260,7 @@
         {
           "color": "Black",
           "size": null,
-          "stock": 3,
+          "stock": 2,
           "inStock": true
         }
       ]
@@ -364,7 +364,7 @@
       "slug": "plextone-rx3-plus-wired-gaming-earphone",
       "name": "Plextone RX3 PLUS  Wired Gaming Earphone",
       "price": 1140,
-      "stock": 87,
+      "stock": 85,
       "inStock": true,
       "variants": []
     },
