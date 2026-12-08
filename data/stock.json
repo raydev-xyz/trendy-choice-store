@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-08T06:00:04.876Z",
+  "generatedAt": "2026-12-08T07:18:12.199Z",
   "source": "https://trendy.r4ydevbd.workers.dev/products",
-  "total": 45,
-  "sellable": 45,
+  "total": 46,
+  "sellable": 46,
   "outOfStock": 0,
   "products": [
     {
@@ -206,7 +206,7 @@
       "slug": "hoco-m105-sharp-wired-gaming-earphones-with-mic-original-base",
       "name": "Hoco M105 Sharp, wired gaming earphones with mic Original Base",
       "price": 650,
-      "stock": 293,
+      "stock": 291,
       "inStock": true,
       "variants": []
     },
@@ -242,26 +242,20 @@
       "slug": "k8-wireless-earbuds",
       "name": "K8 Wireless Earbuds",
       "price": 400,
-      "stock": 24,
+      "stock": 31,
       "inStock": true,
       "variants": [
+        {
+          "color": "Red",
+          "size": null,
+          "stock": 24,
+          "inStock": true
+        },
         {
           "color": "White",
           "size": null,
           "stock": 0,
           "inStock": false
-        },
-        {
-          "color": "Red",
-          "size": null,
-          "stock": 25,
-          "inStock": true
-        },
-        {
-          "color": "Yellow",
-          "size": null,
-          "stock": 3,
-          "inStock": true
         },
         {
           "color": "Black",
@@ -331,15 +325,6 @@
       "name": "OLAX M100 Power Bank WiFi Router ",
       "price": 3400,
       "stock": 86,
-      "inStock": true,
-      "variants": []
-    },
-    {
-      "id": "12bb2a8f-b8d3-4697-bf5f-c8d04230661c",
-      "slug": "unique-design-strong-quality-camping-lamp-light",
-      "name": "Unique Design Strong quality Camping lamp light",
-      "price": 800,
-      "stock": 141,
       "inStock": true,
       "variants": []
     },
@@ -449,7 +434,7 @@
       "slug": "5m-waterproof-outdoor-usb-5v-rgb-neon-rope-light",
       "name": "5M Waterproof Outdoor USB 5V ARGB Neon Rope Light",
       "price": 1800,
-      "stock": 263,
+      "stock": 262,
       "inStock": true,
       "variants": []
     },
@@ -477,6 +462,15 @@
       "name": "R36s All-in-One Handheld Gaming Console",
       "price": 3550,
       "stock": 205,
+      "inStock": true,
+      "variants": []
+    },
+    {
+      "id": "55b2a4b4-30f3-451b-b00a-64692c55c904",
+      "slug": "apple-airpods-black-colour-special-edition-mastercopy",
+      "name": "Apple Airpods Black Colour Special Edition MasterCopy",
+      "price": 850,
+      "stock": 5,
       "inStock": true,
       "variants": []
     },
@@ -511,6 +505,15 @@
       "name": "Mobile Phone Waterproof Box Bathroom Shower Phone Placement Box",
       "price": 550,
       "stock": 62,
+      "inStock": true,
+      "variants": []
+    },
+    {
+      "id": "2abd3e46-5020-4a5a-ba59-35f47da4ea1e",
+      "slug": "apple-airpods-pro-2nd-generation",
+      "name": "Apple Airpods pro 2nd generation MasterCopy",
+      "price": 650,
+      "stock": 4,
       "inStock": true,
       "variants": []
     },
