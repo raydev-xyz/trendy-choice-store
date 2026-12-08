@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T10:01:39.105Z",
+  "generatedAt": "2026-12-08T11:27:30.123Z",
   "source": "https://trendy.r4ydevbd.workers.dev/products",
   "total": 46,
   "sellable": 46,
@@ -10,7 +10,7 @@
       "slug": "venum-premium-hoodie-drop-shoulder-combo",
       "name": "VENUM Premium – Hoodie &  Drop Shoulder combo ",
       "price": 950,
-      "stock": 386,
+      "stock": 385,
       "inStock": true,
       "variants": [
         {
@@ -22,7 +22,7 @@
         {
           "color": "Off-White",
           "size": "L",
-          "stock": 189,
+          "stock": 188,
           "inStock": true
         },
         {
@@ -364,7 +364,7 @@
       "slug": "plextone-rx3-plus-wired-gaming-earphone",
       "name": "Plextone RX3 PLUS  Wired Gaming Earphone",
       "price": 1140,
-      "stock": 90,
+      "stock": 89,
       "inStock": true,
       "variants": []
     },
@@ -470,7 +470,7 @@
       "slug": "apple-airpods-black-colour-special-edition-mastercopy",
       "name": "Apple Airpods Black Colour Special Edition MasterCopy",
       "price": 850,
-      "stock": 5,
+      "stock": 2,
       "inStock": true,
       "variants": []
     },
@@ -504,7 +504,7 @@
       "slug": "mobile-phone-waterproof-box-bathroom-shower-phone-placement-box",
       "name": "Mobile Phone Waterproof Box Bathroom Shower Phone Placement Box",
       "price": 550,
-      "stock": 62,
+      "stock": 61,
       "inStock": true,
       "variants": []
     },
