@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T21:50:48.496Z",
+  "generatedAt": "2026-12-08T02:19:56.970Z",
   "source": "https://trendy.r4ydevbd.workers.dev/products",
   "total": 45,
   "sellable": 45,
@@ -81,7 +81,7 @@
       "slug": "2-in-1-usb-starry-sky-galaxy-projector-night-light-360-flexible-led-projection-lamp-for-bedroom-home-decoration",
       "name": "2-in-1 USB Starry Sky Galaxy Projector Night Light – 360° Flexible LED Projection Lamp for Bedroom & Home Decoration",
       "price": 1500,
-      "stock": 218,
+      "stock": 217,
       "inStock": true,
       "variants": []
     },
@@ -206,7 +206,7 @@
       "slug": "hoco-m105-sharp-wired-gaming-earphones-with-mic-original-base",
       "name": "Hoco M105 Sharp, wired gaming earphones with mic Original Base",
       "price": 650,
-      "stock": 296,
+      "stock": 294,
       "inStock": true,
       "variants": []
     },
@@ -379,7 +379,7 @@
       "slug": "plextone-rx3-plus-wired-gaming-earphone",
       "name": "Plextone RX3 PLUS  Wired Gaming Earphone",
       "price": 1140,
-      "stock": 91,
+      "stock": 90,
       "inStock": true,
       "variants": []
     },
