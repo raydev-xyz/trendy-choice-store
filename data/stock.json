@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T08:44:02.794Z",
+  "generatedAt": "2026-12-08T10:01:39.105Z",
   "source": "https://trendy.r4ydevbd.workers.dev/products",
   "total": 46,
   "sellable": 46,
@@ -197,7 +197,7 @@
       "slug": "hoco-ca6-glacier-ai-semiconductor-mobile-cooler",
       "name": "Hoco GA6 Glacier AI Semiconductor Mobile Cooler",
       "price": 1150,
-      "stock": 114,
+      "stock": 113,
       "inStock": true,
       "variants": []
     },
@@ -246,15 +246,15 @@
       "inStock": true,
       "variants": [
         {
-          "color": "Red",
-          "size": null,
-          "stock": 24,
-          "inStock": true
-        },
-        {
           "color": "Black",
           "size": null,
           "stock": 4,
+          "inStock": true
+        },
+        {
+          "color": "Red",
+          "size": null,
+          "stock": 24,
           "inStock": true
         },
         {
@@ -315,7 +315,7 @@
       "slug": "ven-dens-vd-pb062-power-bank-30000mah",
       "name": "Ven-Dens VD-PB062 Power Bank – 30000mAh",
       "price": 1900,
-      "stock": 298,
+      "stock": 297,
       "inStock": true,
       "variants": []
     },
