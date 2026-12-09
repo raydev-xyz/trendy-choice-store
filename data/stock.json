@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T20:54:48.702Z",
+  "generatedAt": "2026-12-09T04:18:32.736Z",
   "source": "https://trendy.r4ydevbd.workers.dev/products",
   "total": 46,
   "sellable": 46,
@@ -38,9 +38,15 @@
       "slug": "high-neck",
       "name": "High neck Black and Off-White",
       "price": 570,
-      "stock": 791,
+      "stock": 792,
       "inStock": true,
       "variants": [
+        {
+          "color": "Black",
+          "size": "L",
+          "stock": 195,
+          "inStock": true
+        },
         {
           "color": "Off-White",
           "size": "XL",
@@ -51,12 +57,6 @@
           "color": "Black",
           "size": "XL",
           "stock": 198,
-          "inStock": true
-        },
-        {
-          "color": "Black",
-          "size": "L",
-          "stock": 194,
           "inStock": true
         },
         {
@@ -315,7 +315,7 @@
       "slug": "ven-dens-vd-pb062-power-bank-30000mah",
       "name": "Ven-Dens VD-PB062 Power Bank – 30000mAh",
       "price": 1900,
-      "stock": 297,
+      "stock": 296,
       "inStock": true,
       "variants": []
     },
@@ -342,7 +342,7 @@
       "slug": "portable-electric-kettle",
       "name": "Portable Electric Kettle",
       "price": 950,
-      "stock": 87,
+      "stock": 86,
       "inStock": true,
       "variants": [
         {
@@ -354,7 +354,7 @@
         {
           "color": "blue",
           "size": null,
-          "stock": 39,
+          "stock": 38,
           "inStock": true
         }
       ]
@@ -364,7 +364,7 @@
       "slug": "plextone-rx3-plus-wired-gaming-earphone",
       "name": "Plextone RX3 PLUS  Wired Gaming Earphone",
       "price": 1140,
-      "stock": 84,
+      "stock": 82,
       "inStock": true,
       "variants": []
     },
@@ -434,7 +434,7 @@
       "slug": "5m-waterproof-outdoor-usb-5v-rgb-neon-rope-light",
       "name": "5M Waterproof Outdoor USB 5V ARGB Neon Rope Light",
       "price": 1800,
-      "stock": 261,
+      "stock": 260,
       "inStock": true,
       "variants": []
     },
