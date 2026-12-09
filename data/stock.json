@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09T04:18:32.736Z",
+  "generatedAt": "2026-12-09T06:04:51.961Z",
   "source": "https://trendy.r4ydevbd.workers.dev/products",
   "total": 46,
   "sellable": 46,
@@ -121,27 +121,9 @@
       "slug": "premium-solid-color-pullover-hoodie-for-men-without-print-solid-colour",
       "name": "Premium Solid Color Pullover Hoodie for Men Without Print Solid Colour",
       "price": 800,
-      "stock": 2683,
+      "stock": 1698,
       "inStock": true,
       "variants": [
-        {
-          "color": "Cofee",
-          "size": "XL",
-          "stock": 339,
-          "inStock": true
-        },
-        {
-          "color": "Cofee",
-          "size": "L",
-          "stock": 341,
-          "inStock": true
-        },
-        {
-          "color": "Navy Blue",
-          "size": "XL",
-          "stock": 342,
-          "inStock": true
-        },
         {
           "color": "Off-White",
           "size": "XL",
@@ -149,9 +131,9 @@
           "inStock": true
         },
         {
-          "color": "Jet Black",
-          "size": "L",
-          "stock": 331,
+          "color": "Navy Blue",
+          "size": "XL",
+          "stock": 342,
           "inStock": true
         },
         {
@@ -242,25 +224,13 @@
       "slug": "k8-wireless-earbuds",
       "name": "K8 Wireless Earbuds",
       "price": 400,
-      "stock": 21,
+      "stock": 18,
       "inStock": true,
       "variants": [
         {
-          "color": "Black",
-          "size": null,
-          "stock": 0,
-          "inStock": false
-        },
-        {
-          "color": "White",
-          "size": null,
-          "stock": 0,
-          "inStock": false
-        },
-        {
           "color": "Red",
           "size": null,
-          "stock": 21,
+          "stock": 18,
           "inStock": true
         }
       ]
@@ -306,7 +276,7 @@
       "slug": "a59-plus-watch-combo",
       "name": "A59 Plus Watch Combo",
       "price": 1500,
-      "stock": 94,
+      "stock": 93,
       "inStock": true,
       "variants": []
     },
@@ -364,7 +334,7 @@
       "slug": "plextone-rx3-plus-wired-gaming-earphone",
       "name": "Plextone RX3 PLUS  Wired Gaming Earphone",
       "price": 1140,
-      "stock": 82,
+      "stock": 81,
       "inStock": true,
       "variants": []
     },
@@ -434,7 +404,7 @@
       "slug": "5m-waterproof-outdoor-usb-5v-rgb-neon-rope-light",
       "name": "5M Waterproof Outdoor USB 5V ARGB Neon Rope Light",
       "price": 1800,
-      "stock": 260,
+      "stock": 259,
       "inStock": true,
       "variants": []
     },
