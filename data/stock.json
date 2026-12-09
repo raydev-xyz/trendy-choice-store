@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-09T17:56:18.252Z",
+  "generatedAt": "2026-12-09T20:09:23.700Z",
   "source": "https://trendy.r4ydevbd.workers.dev/products",
-  "total": 44,
-  "sellable": 44,
+  "total": 43,
+  "sellable": 43,
   "outOfStock": 0,
   "products": [
     {
@@ -450,15 +450,6 @@
       "name": "Mobile Phone Waterproof Box Bathroom Shower Phone Placement Box",
       "price": 550,
       "stock": 61,
-      "inStock": true,
-      "variants": []
-    },
-    {
-      "id": "2abd3e46-5020-4a5a-ba59-35f47da4ea1e",
-      "slug": "apple-airpods-pro-2nd-generation",
-      "name": "Apple Airpods pro 2nd generation MasterCopy",
-      "price": 650,
-      "stock": 3,
       "inStock": true,
       "variants": []
     },
