@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09T06:04:51.961Z",
+  "generatedAt": "2026-12-09T08:29:36.040Z",
   "source": "https://trendy.r4ydevbd.workers.dev/products",
   "total": 46,
   "sellable": 46,
@@ -10,19 +10,19 @@
       "slug": "venum-premium-hoodie-drop-shoulder-combo",
       "name": "VENUM Premium – Hoodie &  Drop Shoulder combo ",
       "price": 950,
-      "stock": 382,
+      "stock": 381,
       "inStock": true,
       "variants": [
         {
           "color": "Off-White",
-          "size": "L",
-          "stock": 187,
+          "size": "XL",
+          "stock": 192,
           "inStock": true
         },
         {
           "color": "Off-White",
-          "size": "XL",
-          "stock": 193,
+          "size": "L",
+          "stock": 187,
           "inStock": true
         },
         {
@@ -99,19 +99,19 @@
       "slug": "black-paisley-hoodie-dropsoulder-combo",
       "name": "Paisley Hoodie & Dropsoulder Combo",
       "price": 1200,
-      "stock": 998,
+      "stock": 997,
       "inStock": true,
       "variants": [
         {
           "color": "Black",
-          "size": "XL",
-          "stock": 500,
+          "size": "L",
+          "stock": 497,
           "inStock": true
         },
         {
           "color": "Black",
-          "size": "L",
-          "stock": 498,
+          "size": "XL",
+          "stock": 500,
           "inStock": true
         }
       ]
@@ -188,7 +188,7 @@
       "slug": "hoco-m105-sharp-wired-gaming-earphones-with-mic-original-base",
       "name": "Hoco M105 Sharp, wired gaming earphones with mic Original Base",
       "price": 650,
-      "stock": 292,
+      "stock": 289,
       "inStock": true,
       "variants": []
     },
@@ -215,7 +215,7 @@
       "slug": "10m-argb-neon-rope-light-app-remote-control-original",
       "name": "10M ARGB Neon Rope Light – App & Remote Control(original)",
       "price": 2950,
-      "stock": 119,
+      "stock": 118,
       "inStock": true,
       "variants": []
     },
@@ -224,13 +224,13 @@
       "slug": "k8-wireless-earbuds",
       "name": "K8 Wireless Earbuds",
       "price": 400,
-      "stock": 18,
+      "stock": 10,
       "inStock": true,
       "variants": [
         {
           "color": "Red",
           "size": null,
-          "stock": 18,
+          "stock": 10,
           "inStock": true
         }
       ]
@@ -258,7 +258,7 @@
       "slug": "928-type-heavy-duty-stun-gun-with-led-flashlight",
       "name": "928 Type Heavy Duty Stun Gun with LED Flashlight ",
       "price": 850,
-      "stock": 50,
+      "stock": 47,
       "inStock": true,
       "variants": []
     },
@@ -285,7 +285,7 @@
       "slug": "ven-dens-vd-pb062-power-bank-30000mah",
       "name": "Ven-Dens VD-PB062 Power Bank – 30000mAh",
       "price": 1900,
-      "stock": 296,
+      "stock": 295,
       "inStock": true,
       "variants": []
     },
@@ -334,7 +334,7 @@
       "slug": "plextone-rx3-plus-wired-gaming-earphone",
       "name": "Plextone RX3 PLUS  Wired Gaming Earphone",
       "price": 1140,
-      "stock": 81,
+      "stock": 73,
       "inStock": true,
       "variants": []
     },
@@ -404,7 +404,7 @@
       "slug": "5m-waterproof-outdoor-usb-5v-rgb-neon-rope-light",
       "name": "5M Waterproof Outdoor USB 5V ARGB Neon Rope Light",
       "price": 1800,
-      "stock": 259,
+      "stock": 257,
       "inStock": true,
       "variants": []
     },
@@ -483,7 +483,7 @@
       "slug": "wgp-mini-ups-5-9-12v-upgraded-original-10-400mah",
       "name": "wgp Mini UPS 5/9/12V upgraded Original(10,400mAh)",
       "price": 1750,
-      "stock": 66,
+      "stock": 65,
       "inStock": true,
       "variants": []
     },
@@ -528,7 +528,7 @@
       "slug": "memo-cx07-magnetic-phone-cooler-fan",
       "name": "Memo CX07 Magnetic Phone Cooler Fan",
       "price": 1150,
-      "stock": 143,
+      "stock": 142,
       "inStock": true,
       "variants": []
     },
@@ -546,13 +546,13 @@
       "slug": "mini-body-massage-gun-sl-720-original-version",
       "name": "Mini Body Massage Gun SL-720 (original Version)",
       "price": 950,
-      "stock": 59,
+      "stock": 58,
       "inStock": true,
       "variants": [
         {
           "color": "Silver",
           "size": null,
-          "stock": 64,
+          "stock": 63,
           "inStock": true
         }
       ]
