@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-09T10:22:01.567Z",
+  "generatedAt": "2026-12-09T12:02:52.447Z",
   "source": "https://trendy.r4ydevbd.workers.dev/products",
-  "total": 46,
-  "sellable": 46,
+  "total": 45,
+  "sellable": 45,
   "outOfStock": 0,
   "products": [
     {
@@ -224,13 +224,13 @@
       "slug": "k8-wireless-earbuds",
       "name": "K8 Wireless Earbuds",
       "price": 400,
-      "stock": 10,
+      "stock": 9,
       "inStock": true,
       "variants": [
         {
           "color": "Red",
           "size": null,
-          "stock": 10,
+          "stock": 9,
           "inStock": true
         }
       ]
@@ -312,13 +312,13 @@
       "slug": "portable-electric-kettle",
       "name": "Portable Electric Kettle",
       "price": 950,
-      "stock": 48,
+      "stock": 47,
       "inStock": true,
       "variants": [
         {
           "color": "Pink",
           "size": null,
-          "stock": 48,
+          "stock": 47,
           "inStock": true
         }
       ]
@@ -550,15 +550,6 @@
           "inStock": true
         }
       ]
-    },
-    {
-      "id": "bbbacf87-a611-4cd6-9679-b27122548df7",
-      "slug": "5-in-1-gaming-combo-pack",
-      "name": "5 in 1 Gaming Combo Pack",
-      "price": 1950,
-      "stock": 1,
-      "inStock": true,
-      "variants": []
     }
   ]
 }
