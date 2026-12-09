@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09T08:29:36.040Z",
+  "generatedAt": "2026-12-09T10:22:01.567Z",
   "source": "https://trendy.r4ydevbd.workers.dev/products",
   "total": 46,
   "sellable": 46,
@@ -81,7 +81,7 @@
       "slug": "2-in-1-usb-starry-sky-galaxy-projector-night-light-360-flexible-led-projection-lamp-for-bedroom-home-decoration",
       "name": "2-in-1 USB Starry Sky Galaxy Projector Night Light – 360° Flexible LED Projection Lamp for Bedroom & Home Decoration",
       "price": 1500,
-      "stock": 216,
+      "stock": 215,
       "inStock": true,
       "variants": []
     },
@@ -99,19 +99,19 @@
       "slug": "black-paisley-hoodie-dropsoulder-combo",
       "name": "Paisley Hoodie & Dropsoulder Combo",
       "price": 1200,
-      "stock": 997,
+      "stock": 996,
       "inStock": true,
       "variants": [
         {
           "color": "Black",
-          "size": "L",
-          "stock": 497,
+          "size": "XL",
+          "stock": 499,
           "inStock": true
         },
         {
           "color": "Black",
-          "size": "XL",
-          "stock": 500,
+          "size": "L",
+          "stock": 497,
           "inStock": true
         }
       ]
@@ -188,7 +188,7 @@
       "slug": "hoco-m105-sharp-wired-gaming-earphones-with-mic-original-base",
       "name": "Hoco M105 Sharp, wired gaming earphones with mic Original Base",
       "price": 650,
-      "stock": 289,
+      "stock": 288,
       "inStock": true,
       "variants": []
     },
@@ -276,7 +276,7 @@
       "slug": "a59-plus-watch-combo",
       "name": "A59 Plus Watch Combo",
       "price": 1500,
-      "stock": 93,
+      "stock": 94,
       "inStock": true,
       "variants": []
     },
@@ -312,19 +312,13 @@
       "slug": "portable-electric-kettle",
       "name": "Portable Electric Kettle",
       "price": 950,
-      "stock": 86,
+      "stock": 48,
       "inStock": true,
       "variants": [
         {
           "color": "Pink",
           "size": null,
           "stock": 48,
-          "inStock": true
-        },
-        {
-          "color": "blue",
-          "size": null,
-          "stock": 38,
           "inStock": true
         }
       ]
@@ -334,7 +328,7 @@
       "slug": "plextone-rx3-plus-wired-gaming-earphone",
       "name": "Plextone RX3 PLUS  Wired Gaming Earphone",
       "price": 1140,
-      "stock": 73,
+      "stock": 72,
       "inStock": true,
       "variants": []
     },
