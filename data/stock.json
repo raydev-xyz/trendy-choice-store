@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-09T16:07:19.200Z",
+  "generatedAt": "2026-12-09T17:56:18.252Z",
   "source": "https://trendy.r4ydevbd.workers.dev/products",
-  "total": 45,
-  "sellable": 45,
+  "total": 44,
+  "sellable": 44,
   "outOfStock": 0,
   "products": [
     {
@@ -38,13 +38,19 @@
       "slug": "high-neck",
       "name": "High neck Black and Off-White",
       "price": 570,
-      "stock": 792,
+      "stock": 791,
       "inStock": true,
       "variants": [
         {
           "color": "Black",
           "size": "L",
           "stock": 195,
+          "inStock": true
+        },
+        {
+          "color": "Off-White",
+          "size": "L",
+          "stock": 198,
           "inStock": true
         },
         {
@@ -57,12 +63,6 @@
           "color": "Black",
           "size": "XL",
           "stock": 198,
-          "inStock": true
-        },
-        {
-          "color": "Off-White",
-          "size": "L",
-          "stock": 199,
           "inStock": true
         }
       ]
@@ -121,13 +121,19 @@
       "slug": "premium-solid-color-pullover-hoodie-for-men-without-print-solid-colour",
       "name": "Premium Solid Color Pullover Hoodie for Men Without Print Solid Colour",
       "price": 800,
-      "stock": 1698,
+      "stock": 1697,
       "inStock": true,
       "variants": [
         {
           "color": "Off-White",
           "size": "XL",
           "stock": 344,
+          "inStock": true
+        },
+        {
+          "color": "Navy Blue",
+          "size": "L",
+          "stock": 333,
           "inStock": true
         },
         {
@@ -146,12 +152,6 @@
           "color": "Off-White",
           "size": "L",
           "stock": 338,
-          "inStock": true
-        },
-        {
-          "color": "Navy Blue",
-          "size": "L",
-          "stock": 334,
           "inStock": true
         }
       ]
@@ -224,13 +224,13 @@
       "slug": "k8-wireless-earbuds",
       "name": "K8 Wireless Earbuds",
       "price": 400,
-      "stock": 6,
+      "stock": 1,
       "inStock": true,
       "variants": [
         {
           "color": "Red",
           "size": null,
-          "stock": 7,
+          "stock": 2,
           "inStock": true
         }
       ]
@@ -334,7 +334,7 @@
       "slug": "plextone-rx3-plus-wired-gaming-earphone",
       "name": "Plextone RX3 PLUS  Wired Gaming Earphone",
       "price": 1140,
-      "stock": 72,
+      "stock": 71,
       "inStock": true,
       "variants": []
     },
@@ -436,22 +436,6 @@
       "variants": []
     },
     {
-      "id": "5d0cba61-8242-4058-bc3e-aeca594d6a0a",
-      "slug": "vintage-glasses-men-women",
-      "name": "vintage glasses men & Women",
-      "price": 320,
-      "stock": 1,
-      "inStock": true,
-      "variants": [
-        {
-          "color": "Purple",
-          "size": null,
-          "stock": 50,
-          "inStock": true
-        }
-      ]
-    },
-    {
       "id": "70795826-a1d3-434f-8c86-f345595d8f18",
       "slug": "android-smart-projector-hy300-4k-original",
       "name": "Android Smart Projector HY300 4K (ORIGINAL)",
@@ -492,7 +476,7 @@
       "slug": "dual-horn-transparent-mecha-speaker",
       "name": "Dual Horn Transparent Mecha Speaker",
       "price": 1150,
-      "stock": 98,
+      "stock": 97,
       "inStock": true,
       "variants": []
     },
