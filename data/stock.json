@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09T12:02:52.447Z",
+  "generatedAt": "2026-12-09T14:20:28.366Z",
   "source": "https://trendy.r4ydevbd.workers.dev/products",
   "total": 45,
   "sellable": 45,
@@ -224,13 +224,13 @@
       "slug": "k8-wireless-earbuds",
       "name": "K8 Wireless Earbuds",
       "price": 400,
-      "stock": 9,
+      "stock": 6,
       "inStock": true,
       "variants": [
         {
           "color": "Red",
           "size": null,
-          "stock": 9,
+          "stock": 7,
           "inStock": true
         }
       ]
@@ -312,13 +312,19 @@
       "slug": "portable-electric-kettle",
       "name": "Portable Electric Kettle",
       "price": 950,
-      "stock": 47,
+      "stock": 54,
       "inStock": true,
       "variants": [
         {
           "color": "Pink",
           "size": null,
           "stock": 47,
+          "inStock": true
+        },
+        {
+          "color": "White",
+          "size": null,
+          "stock": 7,
           "inStock": true
         }
       ]
@@ -364,9 +370,15 @@
       "slug": "3d-led-digital-clock",
       "name": "3D LED Digital Clock",
       "price": 800,
-      "stock": 120,
+      "stock": 119,
       "inStock": true,
       "variants": [
+        {
+          "color": "blue",
+          "size": null,
+          "stock": 35,
+          "inStock": true
+        },
         {
           "color": "orange",
           "size": null,
@@ -377,12 +389,6 @@
           "color": "Red",
           "size": null,
           "stock": 39,
-          "inStock": true
-        },
-        {
-          "color": "blue",
-          "size": null,
-          "stock": 36,
           "inStock": true
         },
         {
