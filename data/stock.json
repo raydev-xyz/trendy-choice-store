@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-10T04:39:31.429Z",
+  "generatedAt": "2026-12-10T06:41:53.009Z",
   "source": "https://trendy.r4ydevbd.workers.dev/products",
-  "total": 42,
-  "sellable": 42,
+  "total": 43,
+  "sellable": 43,
   "outOfStock": 0,
   "products": [
     {
@@ -44,7 +44,7 @@
       "slug": "bidya-sagor-intelligence-talking-book-100-educational-contents-rechargeable-interactive-learning-book-for-kids",
       "name": "Bidya Sagor Intelligence Talking Book – 100+ Educational Contents | Rechargeable Interactive Learning Book for Kids",
       "price": 850,
-      "stock": 196,
+      "stock": 195,
       "inStock": true,
       "variants": []
     },
@@ -53,7 +53,7 @@
       "slug": "2-in-1-usb-starry-sky-galaxy-projector-night-light-360-flexible-led-projection-lamp-for-bedroom-home-decoration",
       "name": "2-in-1 USB Starry Sky Galaxy Projector Night Light – 360° Flexible LED Projection Lamp for Bedroom & Home Decoration",
       "price": 1500,
-      "stock": 215,
+      "stock": 214,
       "inStock": true,
       "variants": []
     },
@@ -93,7 +93,7 @@
       "slug": "premium-solid-color-pullover-hoodie-for-men-without-print-solid-colour",
       "name": "Premium Solid Color Pullover Hoodie for Men Without Print Solid Colour",
       "price": 800,
-      "stock": 1697,
+      "stock": 1696,
       "inStock": true,
       "variants": [
         {
@@ -105,7 +105,7 @@
         {
           "color": "Navy Blue",
           "size": "L",
-          "stock": 333,
+          "stock": 332,
           "inStock": true
         },
         {
@@ -151,7 +151,7 @@
       "slug": "hoco-ca6-glacier-ai-semiconductor-mobile-cooler",
       "name": "Hoco GA6 Glacier AI Semiconductor Mobile Cooler",
       "price": 1150,
-      "stock": 113,
+      "stock": 112,
       "inStock": true,
       "variants": []
     },
@@ -160,7 +160,7 @@
       "slug": "hoco-m105-sharp-wired-gaming-earphones-with-mic-original-base",
       "name": "Hoco M105 Sharp, wired gaming earphones with mic Original Base",
       "price": 650,
-      "stock": 285,
+      "stock": 284,
       "inStock": true,
       "variants": []
     },
@@ -196,13 +196,13 @@
       "slug": "k8-wireless-earbuds",
       "name": "K8 Wireless Earbuds",
       "price": 400,
-      "stock": 1,
+      "stock": 5,
       "inStock": true,
       "variants": [
         {
           "color": "Red",
           "size": null,
-          "stock": 2,
+          "stock": 5,
           "inStock": true
         }
       ]
@@ -212,7 +212,7 @@
       "slug": "ven-dens-50000mah-vd-pb063-22-5w-fast-charging-power-bank-with-digital-display-built-in-cables",
       "name": "Ven-Dens 50000mAh VD-PB063 22.5W Fast Charging Power Bank with Digital Display & Built-in Cables",
       "price": 2600,
-      "stock": 121,
+      "stock": 120,
       "inStock": true,
       "variants": []
     },
@@ -257,7 +257,16 @@
       "slug": "ven-dens-vd-pb062-power-bank-30000mah",
       "name": "Ven-Dens VD-PB062 Power Bank – 30000mAh",
       "price": 1900,
-      "stock": 295,
+      "stock": 293,
+      "inStock": true,
+      "variants": []
+    },
+    {
+      "id": "6ebfa545-0faf-443a-897d-c599f38c38e7",
+      "slug": "ven-dens-10000mah-power-bank",
+      "name": "VEN-DENS 10000mAh Power Bank",
+      "price": 800,
+      "stock": 1,
       "inStock": true,
       "variants": []
     },
@@ -376,7 +385,7 @@
       "slug": "5m-waterproof-outdoor-usb-5v-rgb-neon-rope-light",
       "name": "5M Waterproof Outdoor USB 5V ARGB Neon Rope Light",
       "price": 1800,
-      "stock": 257,
+      "stock": 255,
       "inStock": true,
       "variants": []
     },
@@ -426,20 +435,20 @@
       "variants": []
     },
     {
-      "id": "68651b37-8f20-422c-b93d-e39a87156be2",
-      "slug": "wgp-mini-ups-5-9-12v-upgraded-original-10-400mah",
-      "name": "wgp Mini UPS 5/9/12V upgraded Original(10,400mAh)",
-      "price": 1750,
-      "stock": 65,
+      "id": "2abd3e46-5020-4a5a-ba59-35f47da4ea1e",
+      "slug": "apple-airpods-pro-2nd-generation",
+      "name": "Apple Airpods pro 2nd generation MasterCopy",
+      "price": 650,
+      "stock": 3,
       "inStock": true,
       "variants": []
     },
     {
-      "id": "d39c1449-7e6d-4966-912f-96d4741d37b2",
-      "slug": "dual-horn-transparent-mecha-speaker",
-      "name": "Dual Horn Transparent Mecha Speaker",
-      "price": 1150,
-      "stock": 97,
+      "id": "68651b37-8f20-422c-b93d-e39a87156be2",
+      "slug": "wgp-mini-ups-5-9-12v-upgraded-original-10-400mah",
+      "name": "wgp Mini UPS 5/9/12V upgraded Original(10,400mAh)",
+      "price": 1750,
+      "stock": 64,
       "inStock": true,
       "variants": []
     },
