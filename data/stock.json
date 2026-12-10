@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-10T13:01:59.055Z",
+  "generatedAt": "2026-12-10T15:17:57.213Z",
   "source": "https://trendy.r4ydevbd.workers.dev/products",
-  "total": 42,
-  "sellable": 42,
+  "total": 41,
+  "sellable": 41,
   "outOfStock": 0,
   "products": [
     {
@@ -192,22 +192,6 @@
       "variants": []
     },
     {
-      "id": "6a765b75-17bf-4536-ba64-5c111d376fa1",
-      "slug": "k8-wireless-earbuds",
-      "name": "K8 Wireless Earbuds",
-      "price": 400,
-      "stock": 1,
-      "inStock": true,
-      "variants": [
-        {
-          "color": "Red",
-          "size": null,
-          "stock": 1,
-          "inStock": true
-        }
-      ]
-    },
-    {
       "id": "4384f9fc-d380-4928-8272-03016151fc06",
       "slug": "ven-dens-50000mah-vd-pb063-22-5w-fast-charging-power-bank-with-digital-display-built-in-cables",
       "name": "Ven-Dens 50000mAh VD-PB063 22.5W Fast Charging Power Bank with Digital Display & Built-in Cables",
@@ -342,7 +326,7 @@
       "slug": "3d-led-digital-clock",
       "name": "3D LED Digital Clock",
       "price": 800,
-      "stock": 118,
+      "stock": 117,
       "inStock": true,
       "variants": [
         {
@@ -354,7 +338,7 @@
         {
           "color": "blue",
           "size": null,
-          "stock": 34,
+          "stock": 33,
           "inStock": true
         },
         {
