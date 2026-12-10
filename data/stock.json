@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-10T18:50:39.197Z",
+  "generatedAt": "2026-12-10T20:20:50.349Z",
   "source": "https://trendy.r4ydevbd.workers.dev/products",
   "total": 41,
   "sellable": 41,
@@ -93,7 +93,7 @@
       "slug": "premium-solid-color-pullover-hoodie-for-men-without-print-solid-colour",
       "name": "Premium Solid Color Pullover Hoodie for Men Without Print Solid Colour",
       "price": 800,
-      "stock": 1695,
+      "stock": 1694,
       "inStock": true,
       "variants": [
         {
@@ -103,15 +103,15 @@
           "inStock": true
         },
         {
-          "color": "Jet Black",
-          "size": "XL",
-          "stock": 339,
-          "inStock": true
-        },
-        {
           "color": "Navy Blue",
           "size": "L",
           "stock": 332,
+          "inStock": true
+        },
+        {
+          "color": "Jet Black",
+          "size": "XL",
+          "stock": 338,
           "inStock": true
         },
         {
@@ -160,7 +160,7 @@
       "slug": "hoco-m105-sharp-wired-gaming-earphones-with-mic-original-base",
       "name": "Hoco M105 Sharp, wired gaming earphones with mic Original Base",
       "price": 650,
-      "stock": 284,
+      "stock": 283,
       "inStock": true,
       "variants": []
     },
