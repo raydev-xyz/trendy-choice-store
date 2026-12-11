@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11T10:35:00.491Z",
+  "generatedAt": "2026-12-11T12:17:30.871Z",
   "source": "https://trendy.r4ydevbd.workers.dev/products",
   "total": 41,
   "sellable": 41,
@@ -160,7 +160,7 @@
       "slug": "hoco-m105-sharp-wired-gaming-earphones-with-mic-original-base",
       "name": "Hoco M105 Sharp, wired gaming earphones with mic Original Base",
       "price": 650,
-      "stock": 282,
+      "stock": 281,
       "inStock": true,
       "variants": []
     },
@@ -299,7 +299,7 @@
       "slug": "siren-alarm-lock-for-security",
       "name": "Siren Alarm Lock For Security",
       "price": 700,
-      "stock": 85,
+      "stock": 83,
       "inStock": true,
       "variants": []
     },
@@ -360,7 +360,7 @@
       "slug": "5m-waterproof-outdoor-usb-5v-rgb-neon-rope-light",
       "name": "5M Waterproof Outdoor USB 5V ARGB Neon Rope Light",
       "price": 1800,
-      "stock": 252,
+      "stock": 251,
       "inStock": true,
       "variants": []
     },
