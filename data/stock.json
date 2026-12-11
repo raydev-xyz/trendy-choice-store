@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11T08:51:44.042Z",
+  "generatedAt": "2026-12-11T10:35:00.491Z",
   "source": "https://trendy.r4ydevbd.workers.dev/products",
   "total": 41,
   "sellable": 41,
@@ -53,7 +53,7 @@
       "slug": "2-in-1-usb-starry-sky-galaxy-projector-night-light-360-flexible-led-projection-lamp-for-bedroom-home-decoration",
       "name": "2-in-1 USB Starry Sky Galaxy Projector Night Light – 360° Flexible LED Projection Lamp for Bedroom & Home Decoration",
       "price": 1500,
-      "stock": 214,
+      "stock": 213,
       "inStock": true,
       "variants": []
     },
@@ -93,7 +93,7 @@
       "slug": "premium-solid-color-pullover-hoodie-for-men-without-print-solid-colour",
       "name": "Premium Solid Color Pullover Hoodie for Men Without Print Solid Colour",
       "price": 800,
-      "stock": 1693,
+      "stock": 1692,
       "inStock": true,
       "variants": [
         {
@@ -105,7 +105,7 @@
         {
           "color": "Jet Black",
           "size": "XL",
-          "stock": 338,
+          "stock": 337,
           "inStock": true
         },
         {
@@ -268,19 +268,19 @@
       "slug": "portable-electric-kettle",
       "name": "Portable Electric Kettle",
       "price": 950,
-      "stock": 54,
+      "stock": 52,
       "inStock": true,
       "variants": [
         {
           "color": "Pink",
           "size": null,
-          "stock": 47,
+          "stock": 46,
           "inStock": true
         },
         {
           "color": "White",
           "size": null,
-          "stock": 7,
+          "stock": 6,
           "inStock": true
         }
       ]
@@ -290,7 +290,7 @@
       "slug": "plextone-rx3-plus-wired-gaming-earphone",
       "name": "Plextone RX3 PLUS  Wired Gaming Earphone",
       "price": 1140,
-      "stock": 64,
+      "stock": 60,
       "inStock": true,
       "variants": []
     },
