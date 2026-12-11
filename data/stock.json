@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11T15:57:49.106Z",
+  "generatedAt": "2026-12-11T17:22:23.302Z",
   "source": "https://trendy.r4ydevbd.workers.dev/products",
   "total": 41,
   "sellable": 41,
@@ -62,7 +62,7 @@
       "slug": "xg88-pro-wireless-bluetooth-smart-sunglasses-with-hands-free-calling-music-playback",
       "name": "XG88 Pro Wireless Bluetooth Smart Sunglasses with Hands-Free Calling & Music Playback",
       "price": 850,
-      "stock": 185,
+      "stock": 184,
       "inStock": true,
       "variants": []
     },
@@ -160,7 +160,7 @@
       "slug": "hoco-m105-sharp-wired-gaming-earphones-with-mic-original-base",
       "name": "Hoco M105 Sharp, wired gaming earphones with mic Original Base",
       "price": 650,
-      "stock": 278,
+      "stock": 277,
       "inStock": true,
       "variants": []
     },
@@ -268,19 +268,19 @@
       "slug": "portable-electric-kettle",
       "name": "Portable Electric Kettle",
       "price": 950,
-      "stock": 52,
+      "stock": 51,
       "inStock": true,
       "variants": [
-        {
-          "color": "Pink",
-          "size": null,
-          "stock": 46,
-          "inStock": true
-        },
         {
           "color": "White",
           "size": null,
           "stock": 6,
+          "inStock": true
+        },
+        {
+          "color": "Pink",
+          "size": null,
+          "stock": 45,
           "inStock": true
         }
       ]
@@ -290,7 +290,7 @@
       "slug": "plextone-rx3-plus-wired-gaming-earphone",
       "name": "Plextone RX3 PLUS  Wired Gaming Earphone",
       "price": 1140,
-      "stock": 60,
+      "stock": 59,
       "inStock": true,
       "variants": []
     },
