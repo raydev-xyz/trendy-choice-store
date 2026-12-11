@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11T06:30:25.331Z",
+  "generatedAt": "2026-12-11T08:51:44.042Z",
   "source": "https://trendy.r4ydevbd.workers.dev/products",
   "total": 41,
   "sellable": 41,
@@ -360,7 +360,7 @@
       "slug": "5m-waterproof-outdoor-usb-5v-rgb-neon-rope-light",
       "name": "5M Waterproof Outdoor USB 5V ARGB Neon Rope Light",
       "price": 1800,
-      "stock": 253,
+      "stock": 252,
       "inStock": true,
       "variants": []
     },
