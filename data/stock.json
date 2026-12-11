@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-10T20:20:50.349Z",
+  "generatedAt": "2026-12-11T06:30:25.331Z",
   "source": "https://trendy.r4ydevbd.workers.dev/products",
   "total": 41,
   "sellable": 41,
@@ -44,7 +44,7 @@
       "slug": "bidya-sagor-intelligence-talking-book-100-educational-contents-rechargeable-interactive-learning-book-for-kids",
       "name": "Bidya Sagor Intelligence Talking Book – 100+ Educational Contents | Rechargeable Interactive Learning Book for Kids",
       "price": 850,
-      "stock": 195,
+      "stock": 193,
       "inStock": true,
       "variants": []
     },
@@ -93,7 +93,7 @@
       "slug": "premium-solid-color-pullover-hoodie-for-men-without-print-solid-colour",
       "name": "Premium Solid Color Pullover Hoodie for Men Without Print Solid Colour",
       "price": 800,
-      "stock": 1694,
+      "stock": 1693,
       "inStock": true,
       "variants": [
         {
@@ -103,15 +103,15 @@
           "inStock": true
         },
         {
-          "color": "Navy Blue",
-          "size": "L",
-          "stock": 332,
-          "inStock": true
-        },
-        {
           "color": "Jet Black",
           "size": "XL",
           "stock": 338,
+          "inStock": true
+        },
+        {
+          "color": "Navy Blue",
+          "size": "L",
+          "stock": 331,
           "inStock": true
         },
         {
@@ -160,7 +160,7 @@
       "slug": "hoco-m105-sharp-wired-gaming-earphones-with-mic-original-base",
       "name": "Hoco M105 Sharp, wired gaming earphones with mic Original Base",
       "price": 650,
-      "stock": 283,
+      "stock": 282,
       "inStock": true,
       "variants": []
     },
@@ -241,7 +241,7 @@
       "slug": "ven-dens-vd-pb062-power-bank-30000mah",
       "name": "Ven-Dens VD-PB062 Power Bank – 30000mAh",
       "price": 1900,
-      "stock": 293,
+      "stock": 292,
       "inStock": true,
       "variants": []
     },
@@ -290,7 +290,7 @@
       "slug": "plextone-rx3-plus-wired-gaming-earphone",
       "name": "Plextone RX3 PLUS  Wired Gaming Earphone",
       "price": 1140,
-      "stock": 65,
+      "stock": 64,
       "inStock": true,
       "variants": []
     },
@@ -360,7 +360,7 @@
       "slug": "5m-waterproof-outdoor-usb-5v-rgb-neon-rope-light",
       "name": "5M Waterproof Outdoor USB 5V ARGB Neon Rope Light",
       "price": 1800,
-      "stock": 255,
+      "stock": 253,
       "inStock": true,
       "variants": []
     },
