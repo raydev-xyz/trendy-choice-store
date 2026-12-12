@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-12T10:12:22.949Z",
+  "generatedAt": "2026-12-12T11:34:10.240Z",
   "source": "https://trendy.r4ydevbd.workers.dev/products",
   "total": 41,
   "sellable": 41,
@@ -10,19 +10,19 @@
       "slug": "high-neck",
       "name": "High neck Black and Off-White",
       "price": 570,
-      "stock": 790,
+      "stock": 789,
       "inStock": true,
       "variants": [
-        {
-          "color": "Black",
-          "size": "L",
-          "stock": 194,
-          "inStock": true
-        },
         {
           "color": "Off-White",
           "size": "L",
           "stock": 198,
+          "inStock": true
+        },
+        {
+          "color": "Black",
+          "size": "L",
+          "stock": 193,
           "inStock": true
         },
         {
@@ -268,13 +268,13 @@
       "slug": "portable-electric-kettle",
       "name": "Portable Electric Kettle",
       "price": 950,
-      "stock": 200,
+      "stock": 199,
       "inStock": true,
       "variants": [
         {
           "color": "Pink",
           "size": null,
-          "stock": 45,
+          "stock": 44,
           "inStock": true
         },
         {
