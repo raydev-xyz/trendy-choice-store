@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-12T11:34:10.240Z",
+  "generatedAt": "2026-12-12T12:59:14.116Z",
   "source": "https://trendy.r4ydevbd.workers.dev/products",
-  "total": 41,
-  "sellable": 41,
+  "total": 42,
+  "sellable": 42,
   "outOfStock": 0,
   "products": [
     {
@@ -44,7 +44,7 @@
       "slug": "bidya-sagor-intelligence-talking-book-100-educational-contents-rechargeable-interactive-learning-book-for-kids",
       "name": "Bidya Sagor Intelligence Talking Book – 100+ Educational Contents | Rechargeable Interactive Learning Book for Kids",
       "price": 850,
-      "stock": 189,
+      "stock": 188,
       "inStock": true,
       "variants": []
     },
@@ -62,7 +62,7 @@
       "slug": "xg88-pro-wireless-bluetooth-smart-sunglasses-with-hands-free-calling-music-playback",
       "name": "XG88 Pro Wireless Bluetooth Smart Sunglasses with Hands-Free Calling & Music Playback",
       "price": 850,
-      "stock": 184,
+      "stock": 183,
       "inStock": true,
       "variants": []
     },
@@ -71,7 +71,7 @@
       "slug": "black-paisley-hoodie-dropsoulder-combo",
       "name": "Paisley Hoodie & Dropsoulder Combo",
       "price": 1200,
-      "stock": 997,
+      "stock": 996,
       "inStock": true,
       "variants": [
         {
@@ -83,7 +83,7 @@
         {
           "color": "Black",
           "size": "L",
-          "stock": 498,
+          "stock": 497,
           "inStock": true
         }
       ]
@@ -160,7 +160,7 @@
       "slug": "hoco-m105-sharp-wired-gaming-earphones-with-mic-original-base",
       "name": "Hoco M105 Sharp, wired gaming earphones with mic Original Base",
       "price": 650,
-      "stock": 276,
+      "stock": 275,
       "inStock": true,
       "variants": []
     },
@@ -190,6 +190,22 @@
       "stock": 118,
       "inStock": true,
       "variants": []
+    },
+    {
+      "id": "6a765b75-17bf-4536-ba64-5c111d376fa1",
+      "slug": "k8-wireless-earbuds",
+      "name": "K8 Wireless Earbuds",
+      "price": 400,
+      "stock": 1,
+      "inStock": true,
+      "variants": [
+        {
+          "color": "Red",
+          "size": null,
+          "stock": 0,
+          "inStock": false
+        }
+      ]
     },
     {
       "id": "4384f9fc-d380-4928-8272-03016151fc06",
@@ -299,7 +315,7 @@
       "slug": "siren-alarm-lock-for-security",
       "name": "Siren Alarm Lock For Security",
       "price": 700,
-      "stock": 83,
+      "stock": 82,
       "inStock": true,
       "variants": []
     },
