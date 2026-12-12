@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-12T15:36:22.070Z",
+  "generatedAt": "2026-12-12T16:59:03.291Z",
   "source": "https://trendy.r4ydevbd.workers.dev/products",
   "total": 41,
   "sellable": 41,
@@ -230,7 +230,7 @@
       "slug": "928-type-heavy-duty-stun-gun-with-led-flashlight",
       "name": "928 Type Heavy Duty Stun Gun with LED Flashlight ",
       "price": 850,
-      "stock": 45,
+      "stock": 44,
       "inStock": true,
       "variants": []
     },
@@ -275,19 +275,19 @@
       "slug": "portable-electric-kettle",
       "name": "Portable Electric Kettle",
       "price": 950,
-      "stock": 199,
+      "stock": 198,
       "inStock": true,
       "variants": [
+        {
+          "color": "White",
+          "size": null,
+          "stock": 4,
+          "inStock": true
+        },
         {
           "color": "Pink",
           "size": null,
           "stock": 44,
-          "inStock": true
-        },
-        {
-          "color": "White",
-          "size": null,
-          "stock": 5,
           "inStock": true
         }
       ]
@@ -361,7 +361,7 @@
       "slug": "5m-waterproof-outdoor-usb-5v-rgb-neon-rope-light",
       "name": "5M Waterproof Outdoor USB 5V ARGB Neon Rope Light",
       "price": 1800,
-      "stock": 250,
+      "stock": 249,
       "inStock": true,
       "variants": []
     },
