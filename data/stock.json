@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-12T16:59:03.291Z",
+  "generatedAt": "2026-12-12T18:00:58.461Z",
   "source": "https://trendy.r4ydevbd.workers.dev/products",
   "total": 41,
   "sellable": 41,
@@ -160,7 +160,7 @@
       "slug": "hoco-m105-sharp-wired-gaming-earphones-with-mic-original-base",
       "name": "Hoco M105 Sharp, wired gaming earphones with mic Original Base",
       "price": 650,
-      "stock": 275,
+      "stock": 274,
       "inStock": true,
       "variants": []
     },
@@ -178,7 +178,7 @@
       "slug": "p6-retro-game-console-with-620-classic-games-tv-support",
       "name": "P6 Retro Game Console with 620 Classic Games & TV Support",
       "price": 2500,
-      "stock": 148,
+      "stock": 147,
       "inStock": true,
       "variants": []
     },
@@ -297,7 +297,7 @@
       "slug": "plextone-rx3-plus-wired-gaming-earphone",
       "name": "Plextone RX3 PLUS  Wired Gaming Earphone",
       "price": 1140,
-      "stock": 56,
+      "stock": 55,
       "inStock": true,
       "variants": []
     },
@@ -306,7 +306,7 @@
       "slug": "siren-alarm-lock-for-security",
       "name": "Siren Alarm Lock For Security",
       "price": 700,
-      "stock": 82,
+      "stock": 80,
       "inStock": true,
       "variants": []
     },
@@ -415,7 +415,7 @@
       "slug": "apple-airpods-pro-2nd-generation",
       "name": "Apple Airpods pro 2nd generation MasterCopy",
       "price": 650,
-      "stock": 3,
+      "stock": 2,
       "inStock": true,
       "variants": []
     },
