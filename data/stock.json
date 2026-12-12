@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-12T08:41:13.664Z",
+  "generatedAt": "2026-12-12T10:12:22.949Z",
   "source": "https://trendy.r4ydevbd.workers.dev/products",
   "total": 41,
   "sellable": 41,
@@ -53,7 +53,7 @@
       "slug": "2-in-1-usb-starry-sky-galaxy-projector-night-light-360-flexible-led-projection-lamp-for-bedroom-home-decoration",
       "name": "2-in-1 USB Starry Sky Galaxy Projector Night Light – 360° Flexible LED Projection Lamp for Bedroom & Home Decoration",
       "price": 1500,
-      "stock": 212,
+      "stock": 211,
       "inStock": true,
       "variants": []
     },
@@ -214,7 +214,7 @@
       "slug": "928-type-heavy-duty-stun-gun-with-led-flashlight",
       "name": "928 Type Heavy Duty Stun Gun with LED Flashlight ",
       "price": 850,
-      "stock": 46,
+      "stock": 45,
       "inStock": true,
       "variants": []
     },
@@ -268,7 +268,7 @@
       "slug": "portable-electric-kettle",
       "name": "Portable Electric Kettle",
       "price": 950,
-      "stock": 50,
+      "stock": 200,
       "inStock": true,
       "variants": [
         {
@@ -326,19 +326,13 @@
       "slug": "3d-led-digital-clock",
       "name": "3D LED Digital Clock",
       "price": 800,
-      "stock": 117,
+      "stock": 84,
       "inStock": true,
       "variants": [
         {
           "color": "Green",
           "size": null,
           "stock": 1,
-          "inStock": true
-        },
-        {
-          "color": "blue",
-          "size": null,
-          "stock": 33,
           "inStock": true
         },
         {
