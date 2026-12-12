@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-12T05:18:28.033Z",
+  "generatedAt": "2026-12-12T06:50:53.586Z",
   "source": "https://trendy.r4ydevbd.workers.dev/products",
   "total": 41,
   "sellable": 41,
@@ -44,7 +44,7 @@
       "slug": "bidya-sagor-intelligence-talking-book-100-educational-contents-rechargeable-interactive-learning-book-for-kids",
       "name": "Bidya Sagor Intelligence Talking Book – 100+ Educational Contents | Rechargeable Interactive Learning Book for Kids",
       "price": 850,
-      "stock": 190,
+      "stock": 189,
       "inStock": true,
       "variants": []
     },
@@ -151,7 +151,7 @@
       "slug": "hoco-ca6-glacier-ai-semiconductor-mobile-cooler",
       "name": "Hoco GA6 Glacier AI Semiconductor Mobile Cooler",
       "price": 1150,
-      "stock": 112,
+      "stock": 111,
       "inStock": true,
       "variants": []
     },
@@ -290,7 +290,7 @@
       "slug": "plextone-rx3-plus-wired-gaming-earphone",
       "name": "Plextone RX3 PLUS  Wired Gaming Earphone",
       "price": 1140,
-      "stock": 59,
+      "stock": 58,
       "inStock": true,
       "variants": []
     },
