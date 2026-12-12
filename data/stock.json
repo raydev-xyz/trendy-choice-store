@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-12T06:50:53.586Z",
+  "generatedAt": "2026-12-12T08:41:13.664Z",
   "source": "https://trendy.r4ydevbd.workers.dev/products",
   "total": 41,
   "sellable": 41,
@@ -151,7 +151,7 @@
       "slug": "hoco-ca6-glacier-ai-semiconductor-mobile-cooler",
       "name": "Hoco GA6 Glacier AI Semiconductor Mobile Cooler",
       "price": 1150,
-      "stock": 111,
+      "stock": 110,
       "inStock": true,
       "variants": []
     },
@@ -160,7 +160,7 @@
       "slug": "hoco-m105-sharp-wired-gaming-earphones-with-mic-original-base",
       "name": "Hoco M105 Sharp, wired gaming earphones with mic Original Base",
       "price": 650,
-      "stock": 277,
+      "stock": 276,
       "inStock": true,
       "variants": []
     },
@@ -290,7 +290,7 @@
       "slug": "plextone-rx3-plus-wired-gaming-earphone",
       "name": "Plextone RX3 PLUS  Wired Gaming Earphone",
       "price": 1140,
-      "stock": 58,
+      "stock": 57,
       "inStock": true,
       "variants": []
     },
