@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-13T14:42:19.409Z",
+  "generatedAt": "2026-12-13T15:56:38.089Z",
   "source": "https://trendy.r4ydevbd.workers.dev/products",
   "total": 42,
   "sellable": 42,
@@ -121,7 +121,7 @@
       "slug": "premium-solid-color-pullover-hoodie-for-men-without-print-solid-colour",
       "name": "Premium Solid Color Pullover Hoodie for Men Without Print Solid Colour",
       "price": 800,
-      "stock": 1692,
+      "stock": 1690,
       "inStock": true,
       "variants": [
         {
@@ -138,14 +138,14 @@
         },
         {
           "color": "Navy Blue",
-          "size": "L",
-          "stock": 331,
+          "size": "XL",
+          "stock": 341,
           "inStock": true
         },
         {
           "color": "Navy Blue",
-          "size": "XL",
-          "stock": 342,
+          "size": "L",
+          "stock": 330,
           "inStock": true
         },
         {
@@ -224,20 +224,20 @@
       "slug": "k8-wireless-earbuds",
       "name": "K8 Wireless Earbuds",
       "price": 400,
-      "stock": 4,
+      "stock": 3,
       "inStock": true,
       "variants": [
-        {
-          "color": "Black",
-          "size": null,
-          "stock": 1,
-          "inStock": true
-        },
         {
           "color": "Red",
           "size": null,
           "stock": 3,
           "inStock": true
+        },
+        {
+          "color": "Black",
+          "size": null,
+          "stock": 0,
+          "inStock": false
         },
         {
           "color": "Yellow",
