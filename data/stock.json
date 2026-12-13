@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-13T18:04:07.620Z",
+  "generatedAt": "2026-12-13T19:45:02.154Z",
   "source": "https://trendy.r4ydevbd.workers.dev/products",
   "total": 42,
   "sellable": 42,
@@ -215,7 +215,7 @@
       "slug": "10m-argb-neon-rope-light-app-remote-control-original",
       "name": "10M ARGB Neon Rope Light – App & Remote Control(original)",
       "price": 2950,
-      "stock": 118,
+      "stock": 224,
       "inStock": true,
       "variants": []
     },
@@ -315,19 +315,19 @@
       "slug": "portable-electric-kettle",
       "name": "Portable Electric Kettle",
       "price": 950,
-      "stock": 197,
+      "stock": 196,
       "inStock": true,
       "variants": [
-        {
-          "color": "White",
-          "size": null,
-          "stock": 4,
-          "inStock": true
-        },
         {
           "color": "Pink",
           "size": null,
           "stock": 43,
+          "inStock": true
+        },
+        {
+          "color": "White",
+          "size": null,
+          "stock": 3,
           "inStock": true
         }
       ]
