@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-13T06:58:16.592Z",
+  "generatedAt": "2026-12-13T08:57:14.897Z",
   "source": "https://trendy.r4ydevbd.workers.dev/products",
-  "total": 41,
-  "sellable": 41,
+  "total": 42,
+  "sellable": 42,
   "outOfStock": 0,
   "products": [
     {
@@ -40,6 +40,34 @@
       ]
     },
     {
+      "id": "daed4a45-7ffa-4a3a-bebc-8433475ca9b0",
+      "slug": "venum-premium-3-in-1-combo-hoodie-drop-shoulder-t-shirt-high-neck",
+      "name": "VENUM Premium 3-in-1 Combo – Hoodie, Drop Shoulder T-Shirt & High Neck",
+      "price": 1800,
+      "stock": 865,
+      "inStock": true,
+      "variants": [
+        {
+          "color": "Black",
+          "size": "L",
+          "stock": 293,
+          "inStock": true
+        },
+        {
+          "color": "Black",
+          "size": "M",
+          "stock": 285,
+          "inStock": true
+        },
+        {
+          "color": "Black",
+          "size": "XL",
+          "stock": 288,
+          "inStock": true
+        }
+      ]
+    },
+    {
       "id": "f6052e9f-b676-403b-a9fc-fddc6cd2e610",
       "slug": "bidya-sagor-intelligence-talking-book-100-educational-contents-rechargeable-interactive-learning-book-for-kids",
       "name": "Bidya Sagor Intelligence Talking Book – 100+ Educational Contents | Rechargeable Interactive Learning Book for Kids",
@@ -53,7 +81,7 @@
       "slug": "2-in-1-usb-starry-sky-galaxy-projector-night-light-360-flexible-led-projection-lamp-for-bedroom-home-decoration",
       "name": "2-in-1 USB Starry Sky Galaxy Projector Night Light – 360° Flexible LED Projection Lamp for Bedroom & Home Decoration",
       "price": 1500,
-      "stock": 208,
+      "stock": 207,
       "inStock": true,
       "variants": []
     },
@@ -196,9 +224,15 @@
       "slug": "k8-wireless-earbuds",
       "name": "K8 Wireless Earbuds",
       "price": 400,
-      "stock": 6,
+      "stock": 4,
       "inStock": true,
       "variants": [
+        {
+          "color": "Black",
+          "size": null,
+          "stock": 0,
+          "inStock": false
+        },
         {
           "color": "Red",
           "size": null,
@@ -208,14 +242,8 @@
         {
           "color": "Yellow",
           "size": null,
-          "stock": 1,
-          "inStock": true
-        },
-        {
-          "color": "Black",
-          "size": null,
-          "stock": 1,
-          "inStock": true
+          "stock": 0,
+          "inStock": false
         }
       ]
     },
@@ -309,7 +337,7 @@
       "slug": "plextone-rx3-plus-wired-gaming-earphone",
       "name": "Plextone RX3 PLUS  Wired Gaming Earphone",
       "price": 1140,
-      "stock": 53,
+      "stock": 52,
       "inStock": true,
       "variants": []
     },
@@ -427,7 +455,7 @@
       "slug": "apple-airpods-pro-2nd-generation",
       "name": "Apple Airpods pro 2nd generation MasterCopy",
       "price": 650,
-      "stock": 2,
+      "stock": 1,
       "inStock": true,
       "variants": []
     },
