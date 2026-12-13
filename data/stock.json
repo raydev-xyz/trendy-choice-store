@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-13T15:56:38.089Z",
+  "generatedAt": "2026-12-13T16:59:59.755Z",
   "source": "https://trendy.r4ydevbd.workers.dev/products",
   "total": 42,
   "sellable": 42,
@@ -44,25 +44,25 @@
       "slug": "venum-premium-3-in-1-combo-hoodie-drop-shoulder-t-shirt-high-neck",
       "name": "VENUM Premium 3-in-1 Combo – Hoodie, Drop Shoulder T-Shirt & High Neck",
       "price": 1800,
-      "stock": 865,
+      "stock": 863,
       "inStock": true,
       "variants": [
         {
           "color": "Black",
+          "size": "XL",
+          "stock": 287,
+          "inStock": true
+        },
+        {
+          "color": "Black",
           "size": "L",
-          "stock": 293,
+          "stock": 292,
           "inStock": true
         },
         {
           "color": "Black",
           "size": "M",
           "stock": 285,
-          "inStock": true
-        },
-        {
-          "color": "Black",
-          "size": "XL",
-          "stock": 288,
           "inStock": true
         }
       ]
@@ -188,7 +188,7 @@
       "slug": "hoco-m105-sharp-wired-gaming-earphones-with-mic-original-base",
       "name": "Hoco M105 Sharp, wired gaming earphones with mic Original Base",
       "price": 650,
-      "stock": 272,
+      "stock": 271,
       "inStock": true,
       "variants": []
     },
@@ -315,7 +315,7 @@
       "slug": "portable-electric-kettle",
       "name": "Portable Electric Kettle",
       "price": 950,
-      "stock": 198,
+      "stock": 197,
       "inStock": true,
       "variants": [
         {
@@ -327,7 +327,7 @@
         {
           "color": "Pink",
           "size": null,
-          "stock": 44,
+          "stock": 43,
           "inStock": true
         }
       ]
@@ -337,7 +337,7 @@
       "slug": "plextone-rx3-plus-wired-gaming-earphone",
       "name": "Plextone RX3 PLUS  Wired Gaming Earphone",
       "price": 1140,
-      "stock": 53,
+      "stock": 52,
       "inStock": true,
       "variants": []
     },
@@ -346,7 +346,7 @@
       "slug": "siren-alarm-lock-for-security",
       "name": "Siren Alarm Lock For Security",
       "price": 700,
-      "stock": 79,
+      "stock": 77,
       "inStock": true,
       "variants": []
     },
@@ -419,7 +419,7 @@
       "slug": "m25-two-in-one-split-wireless-dj-speaker",
       "name": "M25 Two-In-One Split Wireless DJ Speaker",
       "price": 1500,
-      "stock": 101,
+      "stock": 100,
       "inStock": true,
       "variants": []
     },
