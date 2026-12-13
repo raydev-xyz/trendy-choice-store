@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-13T13:00:43.397Z",
+  "generatedAt": "2026-12-13T14:42:19.409Z",
   "source": "https://trendy.r4ydevbd.workers.dev/products",
   "total": 42,
   "sellable": 42,
@@ -72,7 +72,7 @@
       "slug": "bidya-sagor-intelligence-talking-book-100-educational-contents-rechargeable-interactive-learning-book-for-kids",
       "name": "Bidya Sagor Intelligence Talking Book – 100+ Educational Contents | Rechargeable Interactive Learning Book for Kids",
       "price": 850,
-      "stock": 399,
+      "stock": 396,
       "inStock": true,
       "variants": []
     },
@@ -188,7 +188,7 @@
       "slug": "hoco-m105-sharp-wired-gaming-earphones-with-mic-original-base",
       "name": "Hoco M105 Sharp, wired gaming earphones with mic Original Base",
       "price": 650,
-      "stock": 273,
+      "stock": 272,
       "inStock": true,
       "variants": []
     },
@@ -346,7 +346,7 @@
       "slug": "siren-alarm-lock-for-security",
       "name": "Siren Alarm Lock For Security",
       "price": 700,
-      "stock": 80,
+      "stock": 79,
       "inStock": true,
       "variants": []
     },
@@ -401,7 +401,7 @@
       "slug": "5m-waterproof-outdoor-usb-5v-rgb-neon-rope-light",
       "name": "5M Waterproof Outdoor USB 5V ARGB Neon Rope Light",
       "price": 1800,
-      "stock": 246,
+      "stock": 244,
       "inStock": true,
       "variants": []
     },
