@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-13T04:41:15.587Z",
+  "generatedAt": "2026-12-13T06:58:16.592Z",
   "source": "https://trendy.r4ydevbd.workers.dev/products",
   "total": 41,
   "sellable": 41,
@@ -71,19 +71,19 @@
       "slug": "black-paisley-hoodie-dropsoulder-combo",
       "name": "Paisley Hoodie & Dropsoulder Combo",
       "price": 1200,
-      "stock": 996,
+      "stock": 995,
       "inStock": true,
       "variants": [
         {
           "color": "Black",
-          "size": "XL",
-          "stock": 499,
+          "size": "L",
+          "stock": 497,
           "inStock": true
         },
         {
           "color": "Black",
-          "size": "L",
-          "stock": 497,
+          "size": "XL",
+          "stock": 498,
           "inStock": true
         }
       ]
@@ -160,7 +160,7 @@
       "slug": "hoco-m105-sharp-wired-gaming-earphones-with-mic-original-base",
       "name": "Hoco M105 Sharp, wired gaming earphones with mic Original Base",
       "price": 650,
-      "stock": 274,
+      "stock": 273,
       "inStock": true,
       "variants": []
     },
@@ -196,7 +196,7 @@
       "slug": "k8-wireless-earbuds",
       "name": "K8 Wireless Earbuds",
       "price": 400,
-      "stock": 8,
+      "stock": 6,
       "inStock": true,
       "variants": [
         {
@@ -206,15 +206,15 @@
           "inStock": true
         },
         {
-          "color": "Black",
+          "color": "Yellow",
           "size": null,
-          "stock": 2,
+          "stock": 1,
           "inStock": true
         },
         {
-          "color": "Yellow",
+          "color": "Black",
           "size": null,
-          "stock": 2,
+          "stock": 1,
           "inStock": true
         }
       ]
@@ -309,7 +309,7 @@
       "slug": "plextone-rx3-plus-wired-gaming-earphone",
       "name": "Plextone RX3 PLUS  Wired Gaming Earphone",
       "price": 1140,
-      "stock": 55,
+      "stock": 53,
       "inStock": true,
       "variants": []
     },
@@ -373,7 +373,7 @@
       "slug": "5m-waterproof-outdoor-usb-5v-rgb-neon-rope-light",
       "name": "5M Waterproof Outdoor USB 5V ARGB Neon Rope Light",
       "price": 1800,
-      "stock": 247,
+      "stock": 246,
       "inStock": true,
       "variants": []
     },
@@ -436,7 +436,7 @@
       "slug": "wgp-mini-ups-5-9-12v-upgraded-original-10-400mah",
       "name": "wgp Mini UPS 5/9/12V upgraded Original(10,400mAh)",
       "price": 1750,
-      "stock": 64,
+      "stock": 63,
       "inStock": true,
       "variants": []
     },
