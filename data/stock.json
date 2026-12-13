@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-13T16:59:59.755Z",
+  "generatedAt": "2026-12-13T18:04:07.620Z",
   "source": "https://trendy.r4ydevbd.workers.dev/products",
   "total": 42,
   "sellable": 42,
@@ -346,7 +346,7 @@
       "slug": "siren-alarm-lock-for-security",
       "name": "Siren Alarm Lock For Security",
       "price": 700,
-      "stock": 77,
+      "stock": 74,
       "inStock": true,
       "variants": []
     },
@@ -373,7 +373,7 @@
       "slug": "3d-led-digital-clock",
       "name": "3D LED Digital Clock",
       "price": 800,
-      "stock": 84,
+      "stock": 83,
       "inStock": true,
       "variants": [
         {
@@ -391,7 +391,7 @@
         {
           "color": "Red",
           "size": null,
-          "stock": 39,
+          "stock": 38,
           "inStock": true
         }
       ]
