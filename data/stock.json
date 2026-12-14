@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14T10:18:38.667Z",
+  "generatedAt": "2026-12-14T12:14:12.732Z",
   "source": "https://trendy.r4ydevbd.workers.dev/products",
   "total": 41,
   "sellable": 41,
@@ -81,7 +81,7 @@
       "slug": "2-in-1-usb-starry-sky-galaxy-projector-night-light-360-flexible-led-projection-lamp-for-bedroom-home-decoration",
       "name": "2-in-1 USB Starry Sky Galaxy Projector Night Light – 360° Flexible LED Projection Lamp for Bedroom & Home Decoration",
       "price": 1500,
-      "stock": 206,
+      "stock": 205,
       "inStock": true,
       "variants": []
     },
@@ -188,7 +188,7 @@
       "slug": "hoco-m105-sharp-wired-gaming-earphones-with-mic-original-base",
       "name": "Hoco M105 Sharp, wired gaming earphones with mic Original Base",
       "price": 650,
-      "stock": 270,
+      "stock": 269,
       "inStock": true,
       "variants": []
     },
@@ -224,25 +224,25 @@
       "slug": "k8-wireless-earbuds",
       "name": "K8 Wireless Earbuds",
       "price": 400,
-      "stock": 1,
+      "stock": 12,
       "inStock": true,
       "variants": [
         {
-          "color": "Yellow",
+          "color": "Red",
           "size": null,
-          "stock": 0,
-          "inStock": false
+          "stock": 2,
+          "inStock": true
         },
         {
           "color": "Black",
           "size": null,
-          "stock": 0,
-          "inStock": false
+          "stock": 8,
+          "inStock": true
         },
         {
-          "color": "Red",
+          "color": "White",
           "size": null,
-          "stock": 1,
+          "stock": 2,
           "inStock": true
         }
       ]
@@ -315,13 +315,13 @@
       "slug": "portable-electric-kettle",
       "name": "Portable Electric Kettle",
       "price": 950,
-      "stock": 196,
+      "stock": 195,
       "inStock": true,
       "variants": [
         {
           "color": "White",
           "size": null,
-          "stock": 3,
+          "stock": 2,
           "inStock": true
         },
         {
@@ -401,7 +401,7 @@
       "slug": "5m-waterproof-outdoor-usb-5v-rgb-neon-rope-light",
       "name": "5M Waterproof Outdoor USB 5V ARGB Neon Rope Light",
       "price": 1800,
-      "stock": 242,
+      "stock": 241,
       "inStock": true,
       "variants": []
     },
