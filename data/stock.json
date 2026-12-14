@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-14T07:30:22.957Z",
+  "generatedAt": "2026-12-14T10:18:38.667Z",
   "source": "https://trendy.r4ydevbd.workers.dev/products",
-  "total": 42,
-  "sellable": 42,
+  "total": 41,
+  "sellable": 41,
   "outOfStock": 0,
   "products": [
     {
@@ -72,7 +72,7 @@
       "slug": "bidya-sagor-intelligence-talking-book-100-educational-contents-rechargeable-interactive-learning-book-for-kids",
       "name": "Bidya Sagor Intelligence Talking Book – 100+ Educational Contents | Rechargeable Interactive Learning Book for Kids",
       "price": 850,
-      "stock": 395,
+      "stock": 393,
       "inStock": true,
       "variants": []
     },
@@ -81,7 +81,7 @@
       "slug": "2-in-1-usb-starry-sky-galaxy-projector-night-light-360-flexible-led-projection-lamp-for-bedroom-home-decoration",
       "name": "2-in-1 USB Starry Sky Galaxy Projector Night Light – 360° Flexible LED Projection Lamp for Bedroom & Home Decoration",
       "price": 1500,
-      "stock": 207,
+      "stock": 206,
       "inStock": true,
       "variants": []
     },
@@ -121,7 +121,7 @@
       "slug": "premium-solid-color-pullover-hoodie-for-men-without-print-solid-colour",
       "name": "Premium Solid Color Pullover Hoodie for Men Without Print Solid Colour",
       "price": 800,
-      "stock": 1690,
+      "stock": 1689,
       "inStock": true,
       "variants": [
         {
@@ -138,14 +138,14 @@
         },
         {
           "color": "Navy Blue",
-          "size": "XL",
-          "stock": 341,
+          "size": "L",
+          "stock": 329,
           "inStock": true
         },
         {
           "color": "Navy Blue",
-          "size": "L",
-          "stock": 330,
+          "size": "XL",
+          "stock": 341,
           "inStock": true
         },
         {
@@ -161,7 +161,7 @@
       "slug": "ven-dens-vd-pb030-10000mah-wireless-power-bank-with-magsafe",
       "name": "VEN-DENS VD-PB030 10000mAh Wireless Power Bank with Magsafe",
       "price": 1900,
-      "stock": 176,
+      "stock": 175,
       "inStock": true,
       "variants": []
     },
@@ -447,15 +447,6 @@
       "name": "Mobile Phone Waterproof Box Bathroom Shower Phone Placement Box",
       "price": 550,
       "stock": 61,
-      "inStock": true,
-      "variants": []
-    },
-    {
-      "id": "2abd3e46-5020-4a5a-ba59-35f47da4ea1e",
-      "slug": "apple-airpods-pro-2nd-generation",
-      "name": "Apple Airpods pro 2nd generation MasterCopy",
-      "price": 650,
-      "stock": 1,
       "inStock": true,
       "variants": []
     },
