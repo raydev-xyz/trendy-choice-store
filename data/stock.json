@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14T03:15:30.692Z",
+  "generatedAt": "2026-12-14T05:20:19.585Z",
   "source": "https://trendy.r4ydevbd.workers.dev/products",
   "total": 42,
   "sellable": 42,
@@ -224,23 +224,23 @@
       "slug": "k8-wireless-earbuds",
       "name": "K8 Wireless Earbuds",
       "price": 400,
-      "stock": 4,
+      "stock": 2,
       "inStock": true,
       "variants": [
         {
           "color": "Red",
           "size": null,
-          "stock": 3,
-          "inStock": true
-        },
-        {
-          "color": "Black",
-          "size": null,
-          "stock": 1,
+          "stock": 2,
           "inStock": true
         },
         {
           "color": "Yellow",
+          "size": null,
+          "stock": 0,
+          "inStock": false
+        },
+        {
+          "color": "Black",
           "size": null,
           "stock": 0,
           "inStock": false
@@ -315,7 +315,7 @@
       "slug": "portable-electric-kettle",
       "name": "Portable Electric Kettle",
       "price": 950,
-      "stock": 196,
+      "stock": 195,
       "inStock": true,
       "variants": [
         {
@@ -327,7 +327,7 @@
         {
           "color": "White",
           "size": null,
-          "stock": 3,
+          "stock": 2,
           "inStock": true
         }
       ]
