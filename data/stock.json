@@ -1,50 +1,16 @@
 {
-  "generatedAt": "2026-12-14T12:14:12.732Z",
+  "generatedAt": "2026-12-15T10:14:51.323Z",
   "source": "https://trendy.r4ydevbd.workers.dev/products",
-  "total": 41,
-  "sellable": 41,
+  "total": 40,
+  "sellable": 40,
   "outOfStock": 0,
   "products": [
-    {
-      "id": "f780764e-31e8-4a2a-b43d-5dbb36e0e4e3",
-      "slug": "high-neck",
-      "name": "High neck Black and Off-White",
-      "price": 570,
-      "stock": 789,
-      "inStock": true,
-      "variants": [
-        {
-          "color": "Off-White",
-          "size": "L",
-          "stock": 198,
-          "inStock": true
-        },
-        {
-          "color": "Black",
-          "size": "L",
-          "stock": 193,
-          "inStock": true
-        },
-        {
-          "color": "Off-White",
-          "size": "XL",
-          "stock": 200,
-          "inStock": true
-        },
-        {
-          "color": "Black",
-          "size": "XL",
-          "stock": 198,
-          "inStock": true
-        }
-      ]
-    },
     {
       "id": "daed4a45-7ffa-4a3a-bebc-8433475ca9b0",
       "slug": "venum-premium-3-in-1-combo-hoodie-drop-shoulder-t-shirt-high-neck",
       "name": "VENUM Premium 3-in-1 Combo – Hoodie, Drop Shoulder T-Shirt & High Neck",
       "price": 1800,
-      "stock": 863,
+      "stock": 289,
       "inStock": true,
       "variants": [
         {
@@ -55,14 +21,8 @@
         },
         {
           "color": "Black",
-          "size": "L",
-          "stock": 292,
-          "inStock": true
-        },
-        {
-          "color": "Black",
           "size": "M",
-          "stock": 285,
+          "stock": 2,
           "inStock": true
         }
       ]
@@ -72,7 +32,7 @@
       "slug": "bidya-sagor-intelligence-talking-book-100-educational-contents-rechargeable-interactive-learning-book-for-kids",
       "name": "Bidya Sagor Intelligence Talking Book – 100+ Educational Contents | Rechargeable Interactive Learning Book for Kids",
       "price": 850,
-      "stock": 393,
+      "stock": 387,
       "inStock": true,
       "variants": []
     },
@@ -125,12 +85,6 @@
       "inStock": true,
       "variants": [
         {
-          "color": "Jet Black",
-          "size": "XL",
-          "stock": 336,
-          "inStock": true
-        },
-        {
           "color": "Off-White",
           "size": "XL",
           "stock": 344,
@@ -139,7 +93,13 @@
         {
           "color": "Navy Blue",
           "size": "L",
-          "stock": 329,
+          "stock": 328,
+          "inStock": true
+        },
+        {
+          "color": "Jet Black",
+          "size": "XL",
+          "stock": 337,
           "inStock": true
         },
         {
@@ -188,7 +148,7 @@
       "slug": "hoco-m105-sharp-wired-gaming-earphones-with-mic-original-base",
       "name": "Hoco M105 Sharp, wired gaming earphones with mic Original Base",
       "price": 650,
-      "stock": 269,
+      "stock": 268,
       "inStock": true,
       "variants": []
     },
@@ -206,7 +166,7 @@
       "slug": "p6-retro-game-console-with-620-classic-games-tv-support",
       "name": "P6 Retro Game Console with 620 Classic Games & TV Support",
       "price": 2500,
-      "stock": 147,
+      "stock": 146,
       "inStock": true,
       "variants": []
     },
@@ -224,25 +184,25 @@
       "slug": "k8-wireless-earbuds",
       "name": "K8 Wireless Earbuds",
       "price": 400,
-      "stock": 12,
+      "stock": 8,
       "inStock": true,
       "variants": [
         {
+          "color": "White",
+          "size": null,
+          "stock": 0,
+          "inStock": false
+        },
+        {
           "color": "Red",
           "size": null,
-          "stock": 2,
+          "stock": 1,
           "inStock": true
         },
         {
           "color": "Black",
           "size": null,
-          "stock": 8,
-          "inStock": true
-        },
-        {
-          "color": "White",
-          "size": null,
-          "stock": 2,
+          "stock": 7,
           "inStock": true
         }
       ]
@@ -252,7 +212,7 @@
       "slug": "ven-dens-50000mah-vd-pb063-22-5w-fast-charging-power-bank-with-digital-display-built-in-cables",
       "name": "Ven-Dens 50000mAh VD-PB063 22.5W Fast Charging Power Bank with Digital Display & Built-in Cables",
       "price": 2600,
-      "stock": 119,
+      "stock": 120,
       "inStock": true,
       "variants": []
     },
@@ -270,7 +230,7 @@
       "slug": "928-type-heavy-duty-stun-gun-with-led-flashlight",
       "name": "928 Type Heavy Duty Stun Gun with LED Flashlight ",
       "price": 850,
-      "stock": 43,
+      "stock": 40,
       "inStock": true,
       "variants": []
     },
@@ -286,7 +246,7 @@
     {
       "id": "d360e22c-8bd7-4ce2-ad14-f05694e4cfa8",
       "slug": "a59-plus-watch-combo",
-      "name": "A59 Plus Watch Combo",
+      "name": "A89 Plus Watch Combo",
       "price": 1500,
       "stock": 94,
       "inStock": true,
@@ -315,19 +275,19 @@
       "slug": "portable-electric-kettle",
       "name": "Portable Electric Kettle",
       "price": 950,
-      "stock": 195,
+      "stock": 193,
       "inStock": true,
       "variants": [
         {
           "color": "White",
           "size": null,
-          "stock": 2,
+          "stock": 1,
           "inStock": true
         },
         {
           "color": "Pink",
           "size": null,
-          "stock": 43,
+          "stock": 42,
           "inStock": true
         }
       ]
@@ -337,7 +297,7 @@
       "slug": "plextone-rx3-plus-wired-gaming-earphone",
       "name": "Plextone RX3 PLUS  Wired Gaming Earphone",
       "price": 1140,
-      "stock": 49,
+      "stock": 300,
       "inStock": true,
       "variants": []
     },
@@ -346,7 +306,7 @@
       "slug": "siren-alarm-lock-for-security",
       "name": "Siren Alarm Lock For Security",
       "price": 700,
-      "stock": 74,
+      "stock": 73,
       "inStock": true,
       "variants": []
     },
@@ -509,13 +469,13 @@
       "slug": "mini-body-massage-gun-sl-720-original-version",
       "name": "Mini Body Massage Gun SL-720 (original Version)",
       "price": 950,
-      "stock": 57,
+      "stock": 55,
       "inStock": true,
       "variants": [
         {
           "color": "Silver",
           "size": null,
-          "stock": 62,
+          "stock": 60,
           "inStock": true
         }
       ]
