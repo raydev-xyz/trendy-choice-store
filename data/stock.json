@@ -1,29 +1,51 @@
 {
-  "generatedAt": "2026-12-15T10:14:51.323Z",
+  "generatedAt": "2026-12-16T04:49:47.020Z",
   "source": "https://trendy.r4ydevbd.workers.dev/products",
   "total": 40,
   "sellable": 40,
   "outOfStock": 0,
   "products": [
     {
+      "id": "f780764e-31e8-4a2a-b43d-5dbb36e0e4e3",
+      "slug": "high-neck",
+      "name": "High neck Black and Off-White",
+      "price": 570,
+      "stock": 198,
+      "inStock": true,
+      "variants": [
+        {
+          "color": "Off-White",
+          "size": "L",
+          "stock": 197,
+          "inStock": true
+        },
+        {
+          "color": "Off-White",
+          "size": "XL",
+          "stock": 198,
+          "inStock": true
+        }
+      ]
+    },
+    {
       "id": "daed4a45-7ffa-4a3a-bebc-8433475ca9b0",
       "slug": "venum-premium-3-in-1-combo-hoodie-drop-shoulder-t-shirt-high-neck",
       "name": "VENUM Premium 3-in-1 Combo – Hoodie, Drop Shoulder T-Shirt & High Neck",
       "price": 1800,
-      "stock": 289,
+      "stock": 2,
       "inStock": true,
       "variants": [
-        {
-          "color": "Black",
-          "size": "XL",
-          "stock": 287,
-          "inStock": true
-        },
         {
           "color": "Black",
           "size": "M",
           "stock": 2,
           "inStock": true
+        },
+        {
+          "color": "Black",
+          "size": "XL",
+          "stock": 0,
+          "inStock": false
         }
       ]
     },
@@ -32,7 +54,7 @@
       "slug": "bidya-sagor-intelligence-talking-book-100-educational-contents-rechargeable-interactive-learning-book-for-kids",
       "name": "Bidya Sagor Intelligence Talking Book – 100+ Educational Contents | Rechargeable Interactive Learning Book for Kids",
       "price": 850,
-      "stock": 387,
+      "stock": 386,
       "inStock": true,
       "variants": []
     },
@@ -55,33 +77,11 @@
       "variants": []
     },
     {
-      "id": "22fb3fe4-4c41-470f-b0e0-79c3e1bb95f8",
-      "slug": "black-paisley-hoodie-dropsoulder-combo",
-      "name": "Paisley Hoodie & Dropsoulder Combo",
-      "price": 1200,
-      "stock": 995,
-      "inStock": true,
-      "variants": [
-        {
-          "color": "Black",
-          "size": "L",
-          "stock": 497,
-          "inStock": true
-        },
-        {
-          "color": "Black",
-          "size": "XL",
-          "stock": 498,
-          "inStock": true
-        }
-      ]
-    },
-    {
       "id": "869a8aa2-d9ad-4c40-a8aa-7f2c21c407ba",
       "slug": "premium-solid-color-pullover-hoodie-for-men-without-print-solid-colour",
       "name": "Premium Solid Color Pullover Hoodie for Men Without Print Solid Colour",
       "price": 800,
-      "stock": 1689,
+      "stock": 1688,
       "inStock": true,
       "variants": [
         {
@@ -105,7 +105,7 @@
         {
           "color": "Navy Blue",
           "size": "XL",
-          "stock": 341,
+          "stock": 340,
           "inStock": true
         },
         {
@@ -139,7 +139,7 @@
       "slug": "hoco-ca6-glacier-ai-semiconductor-mobile-cooler",
       "name": "Hoco GA6 Glacier AI Semiconductor Mobile Cooler",
       "price": 1150,
-      "stock": 109,
+      "stock": 107,
       "inStock": true,
       "variants": []
     },
@@ -148,7 +148,7 @@
       "slug": "hoco-m105-sharp-wired-gaming-earphones-with-mic-original-base",
       "name": "Hoco M105 Sharp, wired gaming earphones with mic Original Base",
       "price": 650,
-      "stock": 268,
+      "stock": 266,
       "inStock": true,
       "variants": []
     },
@@ -184,7 +184,7 @@
       "slug": "k8-wireless-earbuds",
       "name": "K8 Wireless Earbuds",
       "price": 400,
-      "stock": 8,
+      "stock": 4,
       "inStock": true,
       "variants": [
         {
@@ -202,7 +202,7 @@
         {
           "color": "Black",
           "size": null,
-          "stock": 7,
+          "stock": 3,
           "inStock": true
         }
       ]
@@ -230,7 +230,7 @@
       "slug": "928-type-heavy-duty-stun-gun-with-led-flashlight",
       "name": "928 Type Heavy Duty Stun Gun with LED Flashlight ",
       "price": 850,
-      "stock": 40,
+      "stock": 39,
       "inStock": true,
       "variants": []
     },
@@ -248,7 +248,7 @@
       "slug": "a59-plus-watch-combo",
       "name": "A89 Plus Watch Combo",
       "price": 1500,
-      "stock": 94,
+      "stock": 93,
       "inStock": true,
       "variants": []
     },
@@ -266,7 +266,7 @@
       "slug": "solar-interaction-wall-lamp",
       "name": "Solar Interaction Wall Lamp",
       "price": 480,
-      "stock": 97,
+      "stock": 96,
       "inStock": true,
       "variants": []
     },
