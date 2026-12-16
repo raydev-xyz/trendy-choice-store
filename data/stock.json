@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-16T04:49:47.020Z",
+  "generatedAt": "2026-12-16T15:48:40.600Z",
   "source": "https://trendy.r4ydevbd.workers.dev/products",
-  "total": 40,
-  "sellable": 40,
+  "total": 38,
+  "sellable": 38,
   "outOfStock": 0,
   "products": [
     {
@@ -10,7 +10,7 @@
       "slug": "high-neck",
       "name": "High neck Black and Off-White",
       "price": 570,
-      "stock": 198,
+      "stock": 197,
       "inStock": true,
       "variants": [
         {
@@ -22,30 +22,8 @@
         {
           "color": "Off-White",
           "size": "XL",
-          "stock": 198,
+          "stock": 197,
           "inStock": true
-        }
-      ]
-    },
-    {
-      "id": "daed4a45-7ffa-4a3a-bebc-8433475ca9b0",
-      "slug": "venum-premium-3-in-1-combo-hoodie-drop-shoulder-t-shirt-high-neck",
-      "name": "VENUM Premium 3-in-1 Combo – Hoodie, Drop Shoulder T-Shirt & High Neck",
-      "price": 1800,
-      "stock": 2,
-      "inStock": true,
-      "variants": [
-        {
-          "color": "Black",
-          "size": "M",
-          "stock": 2,
-          "inStock": true
-        },
-        {
-          "color": "Black",
-          "size": "XL",
-          "stock": 0,
-          "inStock": false
         }
       ]
     },
@@ -54,7 +32,7 @@
       "slug": "bidya-sagor-intelligence-talking-book-100-educational-contents-rechargeable-interactive-learning-book-for-kids",
       "name": "Bidya Sagor Intelligence Talking Book – 100+ Educational Contents | Rechargeable Interactive Learning Book for Kids",
       "price": 850,
-      "stock": 386,
+      "stock": 384,
       "inStock": true,
       "variants": []
     },
@@ -72,7 +50,7 @@
       "slug": "xg88-pro-wireless-bluetooth-smart-sunglasses-with-hands-free-calling-music-playback",
       "name": "XG88 Pro Wireless Bluetooth Smart Sunglasses with Hands-Free Calling & Music Playback",
       "price": 850,
-      "stock": 183,
+      "stock": 182,
       "inStock": true,
       "variants": []
     },
@@ -81,7 +59,7 @@
       "slug": "premium-solid-color-pullover-hoodie-for-men-without-print-solid-colour",
       "name": "Premium Solid Color Pullover Hoodie for Men Without Print Solid Colour",
       "price": 800,
-      "stock": 1688,
+      "stock": 1685,
       "inStock": true,
       "variants": [
         {
@@ -99,19 +77,19 @@
         {
           "color": "Jet Black",
           "size": "XL",
+          "stock": 336,
+          "inStock": true
+        },
+        {
+          "color": "Off-White",
+          "size": "L",
           "stock": 337,
           "inStock": true
         },
         {
           "color": "Navy Blue",
           "size": "XL",
-          "stock": 340,
-          "inStock": true
-        },
-        {
-          "color": "Off-White",
-          "size": "L",
-          "stock": 338,
+          "stock": 339,
           "inStock": true
         }
       ]
@@ -139,7 +117,7 @@
       "slug": "hoco-ca6-glacier-ai-semiconductor-mobile-cooler",
       "name": "Hoco GA6 Glacier AI Semiconductor Mobile Cooler",
       "price": 1150,
-      "stock": 107,
+      "stock": 105,
       "inStock": true,
       "variants": []
     },
@@ -178,34 +156,6 @@
       "stock": 222,
       "inStock": true,
       "variants": []
-    },
-    {
-      "id": "6a765b75-17bf-4536-ba64-5c111d376fa1",
-      "slug": "k8-wireless-earbuds",
-      "name": "K8 Wireless Earbuds",
-      "price": 400,
-      "stock": 4,
-      "inStock": true,
-      "variants": [
-        {
-          "color": "White",
-          "size": null,
-          "stock": 0,
-          "inStock": false
-        },
-        {
-          "color": "Red",
-          "size": null,
-          "stock": 1,
-          "inStock": true
-        },
-        {
-          "color": "Black",
-          "size": null,
-          "stock": 3,
-          "inStock": true
-        }
-      ]
     },
     {
       "id": "4384f9fc-d380-4928-8272-03016151fc06",
@@ -248,7 +198,7 @@
       "slug": "a59-plus-watch-combo",
       "name": "A89 Plus Watch Combo",
       "price": 1500,
-      "stock": 93,
+      "stock": 92,
       "inStock": true,
       "variants": []
     },
@@ -297,7 +247,7 @@
       "slug": "plextone-rx3-plus-wired-gaming-earphone",
       "name": "Plextone RX3 PLUS  Wired Gaming Earphone",
       "price": 1140,
-      "stock": 300,
+      "stock": 299,
       "inStock": true,
       "variants": []
     },
@@ -324,7 +274,7 @@
       "slug": "mili-mitag-android-device-compatible-with-google-s-find-my-device",
       "name": "MiLi MiTag Android and iphone Device – Compatible with Google’s Find My Device",
       "price": 1050,
-      "stock": 257,
+      "stock": 256,
       "inStock": true,
       "variants": []
     },
@@ -361,7 +311,7 @@
       "slug": "5m-waterproof-outdoor-usb-5v-rgb-neon-rope-light",
       "name": "5M Waterproof Outdoor USB 5V ARGB Neon Rope Light",
       "price": 1800,
-      "stock": 241,
+      "stock": 240,
       "inStock": true,
       "variants": []
     },
