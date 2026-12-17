@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-16T22:54:07.574Z",
+  "generatedAt": "2026-12-17T10:18:47.952Z",
   "source": "https://trendy.r4ydevbd.workers.dev/products",
-  "total": 38,
-  "sellable": 38,
+  "total": 41,
+  "sellable": 41,
   "outOfStock": 0,
   "products": [
     {
@@ -32,7 +32,7 @@
       "slug": "bidya-sagor-intelligence-talking-book-100-educational-contents-rechargeable-interactive-learning-book-for-kids",
       "name": "Bidya Sagor Intelligence Talking Book – 100+ Educational Contents | Rechargeable Interactive Learning Book for Kids",
       "price": 850,
-      "stock": 384,
+      "stock": 383,
       "inStock": true,
       "variants": []
     },
@@ -41,7 +41,7 @@
       "slug": "2-in-1-usb-starry-sky-galaxy-projector-night-light-360-flexible-led-projection-lamp-for-bedroom-home-decoration",
       "name": "2-in-1 USB Starry Sky Galaxy Projector Night Light – 360° Flexible LED Projection Lamp for Bedroom & Home Decoration",
       "price": 1500,
-      "stock": 205,
+      "stock": 204,
       "inStock": true,
       "variants": []
     },
@@ -126,7 +126,7 @@
       "slug": "hoco-m105-sharp-wired-gaming-earphones-with-mic-original-base",
       "name": "Hoco M105 Sharp, wired gaming earphones with mic Original Base",
       "price": 650,
-      "stock": 266,
+      "stock": 264,
       "inStock": true,
       "variants": []
     },
@@ -156,6 +156,34 @@
       "stock": 222,
       "inStock": true,
       "variants": []
+    },
+    {
+      "id": "6a765b75-17bf-4536-ba64-5c111d376fa1",
+      "slug": "k8-wireless-earbuds",
+      "name": "K8 Wireless Earbuds",
+      "price": 400,
+      "stock": 6,
+      "inStock": true,
+      "variants": [
+        {
+          "color": "Red",
+          "size": null,
+          "stock": 2,
+          "inStock": true
+        },
+        {
+          "color": "Yellow",
+          "size": null,
+          "stock": 2,
+          "inStock": true
+        },
+        {
+          "color": "Black",
+          "size": null,
+          "stock": 2,
+          "inStock": true
+        }
+      ]
     },
     {
       "id": "4384f9fc-d380-4928-8272-03016151fc06",
@@ -225,13 +253,13 @@
       "slug": "portable-electric-kettle",
       "name": "Portable Electric Kettle",
       "price": 950,
-      "stock": 193,
+      "stock": 194,
       "inStock": true,
       "variants": [
         {
           "color": "White",
           "size": null,
-          "stock": 1,
+          "stock": 2,
           "inStock": true
         },
         {
@@ -247,7 +275,7 @@
       "slug": "plextone-rx3-plus-wired-gaming-earphone",
       "name": "Plextone RX3 PLUS  Wired Gaming Earphone",
       "price": 1140,
-      "stock": 298,
+      "stock": 294,
       "inStock": true,
       "variants": []
     },
@@ -343,6 +371,15 @@
       "variants": []
     },
     {
+      "id": "55b2a4b4-30f3-451b-b00a-64692c55c904",
+      "slug": "apple-airpods-black-colour-special-edition-mastercopy",
+      "name": "Apple Airpods Black Colour Special Edition MasterCopy",
+      "price": 850,
+      "stock": 6,
+      "inStock": true,
+      "variants": []
+    },
+    {
       "id": "70795826-a1d3-434f-8c86-f345595d8f18",
       "slug": "android-smart-projector-hy300-4k-original",
       "name": "Android Smart Projector HY300 4K (ORIGINAL)",
@@ -357,6 +394,15 @@
       "name": "Mobile Phone Waterproof Box Bathroom Shower Phone Placement Box",
       "price": 550,
       "stock": 61,
+      "inStock": true,
+      "variants": []
+    },
+    {
+      "id": "2abd3e46-5020-4a5a-ba59-35f47da4ea1e",
+      "slug": "apple-airpods-pro-2nd-generation",
+      "name": "Apple Airpods pro 2nd generation MasterCopy",
+      "price": 650,
+      "stock": 6,
       "inStock": true,
       "variants": []
     },
