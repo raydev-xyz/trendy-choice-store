@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T20:57:32.187Z",
+  "generatedAt": "2026-12-18T05:45:04.722Z",
   "source": "https://trendy.r4ydevbd.workers.dev/products",
   "total": 41,
   "sellable": 41,
@@ -32,7 +32,7 @@
       "slug": "bidya-sagor-intelligence-talking-book-100-educational-contents-rechargeable-interactive-learning-book-for-kids",
       "name": "Bidya Sagor Intelligence Talking Book – 100+ Educational Contents | Rechargeable Interactive Learning Book for Kids",
       "price": 850,
-      "stock": 380,
+      "stock": 379,
       "inStock": true,
       "variants": []
     },
@@ -275,7 +275,7 @@
       "slug": "plextone-rx3-plus-wired-gaming-earphone",
       "name": "Plextone RX3 PLUS  Wired Gaming Earphone",
       "price": 1140,
-      "stock": 294,
+      "stock": 293,
       "inStock": true,
       "variants": []
     },
