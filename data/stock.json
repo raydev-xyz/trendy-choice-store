@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T12:00:58.161Z",
+  "generatedAt": "2026-12-18T17:47:44.585Z",
   "source": "https://trendy.r4ydevbd.workers.dev/products",
   "total": 40,
   "sellable": 40,
@@ -32,7 +32,7 @@
       "slug": "bidya-sagor-intelligence-talking-book-100-educational-contents-rechargeable-interactive-learning-book-for-kids",
       "name": "Bidya Sagor Intelligence Talking Book – 100+ Educational Contents | Rechargeable Interactive Learning Book for Kids",
       "price": 850,
-      "stock": 378,
+      "stock": 375,
       "inStock": true,
       "variants": []
     },
@@ -41,7 +41,7 @@
       "slug": "2-in-1-usb-starry-sky-galaxy-projector-night-light-360-flexible-led-projection-lamp-for-bedroom-home-decoration",
       "name": "2-in-1 USB Starry Sky Galaxy Projector Night Light – 360° Flexible LED Projection Lamp for Bedroom & Home Decoration",
       "price": 1500,
-      "stock": 204,
+      "stock": 203,
       "inStock": true,
       "variants": []
     },
@@ -59,13 +59,19 @@
       "slug": "premium-solid-color-pullover-hoodie-for-men-without-print-solid-colour",
       "name": "Premium Solid Color Pullover Hoodie for Men Without Print Solid Colour",
       "price": 800,
-      "stock": 1683,
+      "stock": 1682,
       "inStock": true,
       "variants": [
         {
           "color": "Off-White",
           "size": "XL",
           "stock": 344,
+          "inStock": true
+        },
+        {
+          "color": "Jet Black",
+          "size": "XL",
+          "stock": 335,
           "inStock": true
         },
         {
@@ -78,12 +84,6 @@
           "color": "Navy Blue",
           "size": "XL",
           "stock": 338,
-          "inStock": true
-        },
-        {
-          "color": "Jet Black",
-          "size": "XL",
-          "stock": 336,
           "inStock": true
         },
         {
@@ -126,7 +126,7 @@
       "slug": "hoco-m105-sharp-wired-gaming-earphones-with-mic-original-base",
       "name": "Hoco M105 Sharp, wired gaming earphones with mic Original Base",
       "price": 650,
-      "stock": 257,
+      "stock": 256,
       "inStock": true,
       "variants": []
     },
@@ -247,7 +247,7 @@
       "slug": "plextone-rx3-plus-wired-gaming-earphone",
       "name": "Plextone RX3 PLUS  Wired Gaming Earphone",
       "price": 1140,
-      "stock": 292,
+      "stock": 290,
       "inStock": true,
       "variants": []
     },
@@ -347,7 +347,7 @@
       "slug": "apple-airpods-black-colour-special-edition-mastercopy",
       "name": "Apple Airpods Black Colour Special Edition MasterCopy",
       "price": 850,
-      "stock": 17,
+      "stock": 16,
       "inStock": true,
       "variants": []
     },
@@ -374,7 +374,7 @@
       "slug": "apple-airpods-pro-2nd-generation",
       "name": "Apple Airpods pro 2nd generation MasterCopy",
       "price": 650,
-      "stock": 19,
+      "stock": 18,
       "inStock": true,
       "variants": []
     },
