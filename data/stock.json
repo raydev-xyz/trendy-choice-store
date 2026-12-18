@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-18T05:45:04.722Z",
+  "generatedAt": "2026-12-18T12:00:58.161Z",
   "source": "https://trendy.r4ydevbd.workers.dev/products",
-  "total": 41,
-  "sellable": 41,
+  "total": 40,
+  "sellable": 40,
   "outOfStock": 0,
   "products": [
     {
@@ -32,7 +32,7 @@
       "slug": "bidya-sagor-intelligence-talking-book-100-educational-contents-rechargeable-interactive-learning-book-for-kids",
       "name": "Bidya Sagor Intelligence Talking Book – 100+ Educational Contents | Rechargeable Interactive Learning Book for Kids",
       "price": 850,
-      "stock": 379,
+      "stock": 378,
       "inStock": true,
       "variants": []
     },
@@ -59,7 +59,7 @@
       "slug": "premium-solid-color-pullover-hoodie-for-men-without-print-solid-colour",
       "name": "Premium Solid Color Pullover Hoodie for Men Without Print Solid Colour",
       "price": 800,
-      "stock": 1685,
+      "stock": 1683,
       "inStock": true,
       "variants": [
         {
@@ -71,7 +71,13 @@
         {
           "color": "Navy Blue",
           "size": "L",
-          "stock": 328,
+          "stock": 327,
+          "inStock": true
+        },
+        {
+          "color": "Navy Blue",
+          "size": "XL",
+          "stock": 338,
           "inStock": true
         },
         {
@@ -84,12 +90,6 @@
           "color": "Off-White",
           "size": "L",
           "stock": 337,
-          "inStock": true
-        },
-        {
-          "color": "Navy Blue",
-          "size": "XL",
-          "stock": 339,
           "inStock": true
         }
       ]
@@ -153,37 +153,9 @@
       "slug": "10m-argb-neon-rope-light-app-remote-control-original",
       "name": "10M ARGB Neon Rope Light – App & Remote Control(original)",
       "price": 2950,
-      "stock": 222,
+      "stock": 221,
       "inStock": true,
       "variants": []
-    },
-    {
-      "id": "6a765b75-17bf-4536-ba64-5c111d376fa1",
-      "slug": "k8-wireless-earbuds",
-      "name": "K8 Wireless Earbuds",
-      "price": 400,
-      "stock": 3,
-      "inStock": true,
-      "variants": [
-        {
-          "color": "Yellow",
-          "size": null,
-          "stock": 1,
-          "inStock": true
-        },
-        {
-          "color": "Black",
-          "size": null,
-          "stock": 0,
-          "inStock": false
-        },
-        {
-          "color": "Red",
-          "size": null,
-          "stock": 2,
-          "inStock": true
-        }
-      ]
     },
     {
       "id": "4384f9fc-d380-4928-8272-03016151fc06",
@@ -275,7 +247,7 @@
       "slug": "plextone-rx3-plus-wired-gaming-earphone",
       "name": "Plextone RX3 PLUS  Wired Gaming Earphone",
       "price": 1140,
-      "stock": 293,
+      "stock": 292,
       "inStock": true,
       "variants": []
     },
@@ -339,7 +311,7 @@
       "slug": "5m-waterproof-outdoor-usb-5v-rgb-neon-rope-light",
       "name": "5M Waterproof Outdoor USB 5V ARGB Neon Rope Light",
       "price": 1800,
-      "stock": 240,
+      "stock": 239,
       "inStock": true,
       "variants": []
     },
@@ -375,7 +347,7 @@
       "slug": "apple-airpods-black-colour-special-edition-mastercopy",
       "name": "Apple Airpods Black Colour Special Edition MasterCopy",
       "price": 850,
-      "stock": 18,
+      "stock": 17,
       "inStock": true,
       "variants": []
     },
@@ -402,7 +374,7 @@
       "slug": "apple-airpods-pro-2nd-generation",
       "name": "Apple Airpods pro 2nd generation MasterCopy",
       "price": 650,
-      "stock": 20,
+      "stock": 19,
       "inStock": true,
       "variants": []
     },
@@ -411,7 +383,7 @@
       "slug": "wgp-mini-ups-5-9-12v-upgraded-original-10-400mah",
       "name": "wgp Mini UPS 5/9/12V upgraded Original(10,400mAh)",
       "price": 1750,
-      "stock": 63,
+      "stock": 61,
       "inStock": true,
       "variants": []
     },
