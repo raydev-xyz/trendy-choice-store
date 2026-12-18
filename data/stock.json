@@ -1,10 +1,37 @@
 {
-  "generatedAt": "2026-12-18T17:47:44.585Z",
+  "generatedAt": "2026-12-18T21:37:18.581Z",
   "source": "https://trendy.r4ydevbd.workers.dev/products",
-  "total": 40,
-  "sellable": 40,
+  "total": 42,
+  "sellable": 42,
   "outOfStock": 0,
   "products": [
+    {
+      "id": "fb5dc6b0-1ee0-4b8b-8a3d-78b0a22a9435",
+      "slug": "portable-mini-room-heater",
+      "name": "Portable Mini Room Heater",
+      "price": 990,
+      "stock": 400,
+      "inStock": true,
+      "variants": []
+    },
+    {
+      "id": "5a2420d2-9f57-42e3-bc4f-cebb65ae568e",
+      "slug": "frb-n-26-wireless-neckband-600h-playtime-4-voice-changing-modes",
+      "name": "FRB N-26 Wireless Neckband – 600H Playtime & 4 Voice Changing Modes",
+      "price": 990,
+      "stock": 400,
+      "inStock": true,
+      "variants": []
+    },
+    {
+      "id": "c4259259-ab5c-43d5-a369-884dc0457841",
+      "slug": "mili-mitag-duo-item-finder-for-android-iphone",
+      "name": "MiLi MiTag Duo Item Finder For Android & iPhone",
+      "price": 1150,
+      "stock": 400,
+      "inStock": true,
+      "variants": []
+    },
     {
       "id": "f780764e-31e8-4a2a-b43d-5dbb36e0e4e3",
       "slug": "high-neck",
@@ -266,15 +293,6 @@
       "name": "Chest Strap Mount",
       "price": 850,
       "stock": 176,
-      "inStock": true,
-      "variants": []
-    },
-    {
-      "id": "675007e7-97b4-4a4f-ad55-eae0e6855432",
-      "slug": "mili-mitag-android-device-compatible-with-google-s-find-my-device",
-      "name": "MiLi MiTag Android and iphone Device – Compatible with Google’s Find My Device",
-      "price": 1050,
-      "stock": 256,
       "inStock": true,
       "variants": []
     },
