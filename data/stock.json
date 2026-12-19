@@ -1,10 +1,19 @@
 {
-  "generatedAt": "2026-12-19T06:44:28.692Z",
+  "generatedAt": "2026-12-19T12:56:50.799Z",
   "source": "https://trendy.r4ydevbd.workers.dev/products",
-  "total": 41,
-  "sellable": 41,
+  "total": 42,
+  "sellable": 42,
   "outOfStock": 0,
   "products": [
+    {
+      "id": "fb5dc6b0-1ee0-4b8b-8a3d-78b0a22a9435",
+      "slug": "portable-mini-room-heater",
+      "name": "Portable Mini Room Heater",
+      "price": 990,
+      "stock": 400,
+      "inStock": true,
+      "variants": []
+    },
     {
       "id": "5a2420d2-9f57-42e3-bc4f-cebb65ae568e",
       "slug": "frb-n-26-wireless-neckband-600h-playtime-4-voice-changing-modes",
@@ -144,7 +153,7 @@
       "slug": "hoco-m105-sharp-wired-gaming-earphones-with-mic-original-base",
       "name": "Hoco M105 Sharp, wired gaming earphones with mic Original Base",
       "price": 650,
-      "stock": 256,
+      "stock": 255,
       "inStock": true,
       "variants": []
     },
