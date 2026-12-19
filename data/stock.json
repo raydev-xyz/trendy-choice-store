@@ -1,19 +1,10 @@
 {
-  "generatedAt": "2026-12-18T21:37:18.581Z",
+  "generatedAt": "2026-12-19T06:44:28.692Z",
   "source": "https://trendy.r4ydevbd.workers.dev/products",
-  "total": 42,
-  "sellable": 42,
+  "total": 41,
+  "sellable": 41,
   "outOfStock": 0,
   "products": [
-    {
-      "id": "fb5dc6b0-1ee0-4b8b-8a3d-78b0a22a9435",
-      "slug": "portable-mini-room-heater",
-      "name": "Portable Mini Room Heater",
-      "price": 990,
-      "stock": 400,
-      "inStock": true,
-      "variants": []
-    },
     {
       "id": "5a2420d2-9f57-42e3-bc4f-cebb65ae568e",
       "slug": "frb-n-26-wireless-neckband-600h-playtime-4-voice-changing-modes",
@@ -68,7 +59,7 @@
       "slug": "2-in-1-usb-starry-sky-galaxy-projector-night-light-360-flexible-led-projection-lamp-for-bedroom-home-decoration",
       "name": "2-in-1 USB Starry Sky Galaxy Projector Night Light – 360° Flexible LED Projection Lamp for Bedroom & Home Decoration",
       "price": 1500,
-      "stock": 203,
+      "stock": 201,
       "inStock": true,
       "variants": []
     },
@@ -86,37 +77,37 @@
       "slug": "premium-solid-color-pullover-hoodie-for-men-without-print-solid-colour",
       "name": "Premium Solid Color Pullover Hoodie for Men Without Print Solid Colour",
       "price": 800,
-      "stock": 1682,
+      "stock": 11,
       "inStock": true,
       "variants": [
         {
-          "color": "Off-White",
+          "color": "Navy Blue",
           "size": "XL",
-          "stock": 344,
+          "stock": 2,
           "inStock": true
         },
         {
           "color": "Jet Black",
-          "size": "XL",
-          "stock": 335,
-          "inStock": true
-        },
-        {
-          "color": "Navy Blue",
           "size": "L",
-          "stock": 327,
+          "stock": 1,
           "inStock": true
         },
         {
-          "color": "Navy Blue",
+          "color": "Cofee",
           "size": "XL",
-          "stock": 338,
+          "stock": 1,
+          "inStock": true
+        },
+        {
+          "color": "Off-White",
+          "size": "XL",
+          "stock": 2,
           "inStock": true
         },
         {
           "color": "Off-White",
           "size": "L",
-          "stock": 337,
+          "stock": 5,
           "inStock": true
         }
       ]
@@ -216,7 +207,7 @@
       "slug": "m88-led-video-light",
       "name": "M88 LED Video Light ",
       "price": 650,
-      "stock": 141,
+      "stock": 140,
       "inStock": true,
       "variants": []
     },
@@ -392,7 +383,7 @@
       "slug": "apple-airpods-pro-2nd-generation",
       "name": "Apple Airpods pro 2nd generation MasterCopy",
       "price": 650,
-      "stock": 18,
+      "stock": 17,
       "inStock": true,
       "variants": []
     },
@@ -401,7 +392,7 @@
       "slug": "wgp-mini-ups-5-9-12v-upgraded-original-10-400mah",
       "name": "wgp Mini UPS 5/9/12V upgraded Original(10,400mAh)",
       "price": 1750,
-      "stock": 61,
+      "stock": 60,
       "inStock": true,
       "variants": []
     },
