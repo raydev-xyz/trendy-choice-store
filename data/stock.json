@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T20:28:25.382Z",
+  "generatedAt": "2026-12-20T08:35:42.536Z",
   "source": "https://trendy.r4ydevbd.workers.dev/products",
   "total": 42,
   "sellable": 42,
@@ -10,9 +10,28 @@
       "slug": "portable-mini-room-heater",
       "name": "Portable Mini Room Heater",
       "price": 990,
-      "stock": 399,
+      "stock": 299,
       "inStock": true,
-      "variants": []
+      "variants": [
+        {
+          "color": "Mint Green",
+          "size": null,
+          "stock": 100,
+          "inStock": true
+        },
+        {
+          "color": "White",
+          "size": null,
+          "stock": 100,
+          "inStock": true
+        },
+        {
+          "color": "Yellow",
+          "size": null,
+          "stock": 99,
+          "inStock": true
+        }
+      ]
     },
     {
       "id": "5a2420d2-9f57-42e3-bc4f-cebb65ae568e",
@@ -59,7 +78,7 @@
       "slug": "bidya-sagor-intelligence-talking-book-100-educational-contents-rechargeable-interactive-learning-book-for-kids",
       "name": "Bidya Sagor Intelligence Talking Book – 100+ Educational Contents | Rechargeable Interactive Learning Book for Kids",
       "price": 850,
-      "stock": 373,
+      "stock": 372,
       "inStock": true,
       "variants": []
     },
@@ -86,7 +105,7 @@
       "slug": "premium-solid-color-pullover-hoodie-for-men-without-print-solid-colour",
       "name": "Premium Solid Color Pullover Hoodie for Men Without Print Solid Colour",
       "price": 800,
-      "stock": 11,
+      "stock": 9,
       "inStock": true,
       "variants": [
         {
@@ -96,21 +115,21 @@
           "inStock": true
         },
         {
-          "color": "Jet Black",
-          "size": "L",
+          "color": "Off-White",
+          "size": "XL",
           "stock": 1,
           "inStock": true
+        },
+        {
+          "color": "Jet Black",
+          "size": "L",
+          "stock": 0,
+          "inStock": false
         },
         {
           "color": "Cofee",
           "size": "XL",
           "stock": 1,
-          "inStock": true
-        },
-        {
-          "color": "Off-White",
-          "size": "XL",
-          "stock": 2,
           "inStock": true
         },
         {
@@ -392,7 +411,7 @@
       "slug": "apple-airpods-pro-2nd-generation",
       "name": "Apple Airpods pro 2nd generation MasterCopy",
       "price": 650,
-      "stock": 17,
+      "stock": 16,
       "inStock": true,
       "variants": []
     },
@@ -401,7 +420,7 @@
       "slug": "wgp-mini-ups-5-9-12v-upgraded-original-10-400mah",
       "name": "wgp Mini UPS 5/9/12V upgraded Original(10,400mAh)",
       "price": 1750,
-      "stock": 59,
+      "stock": 60,
       "inStock": true,
       "variants": []
     },
