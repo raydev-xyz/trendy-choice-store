@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T08:35:42.536Z",
+  "generatedAt": "2026-12-20T15:03:05.394Z",
   "source": "https://trendy.r4ydevbd.workers.dev/products",
   "total": 42,
   "sellable": 42,
@@ -10,15 +10,9 @@
       "slug": "portable-mini-room-heater",
       "name": "Portable Mini Room Heater",
       "price": 990,
-      "stock": 299,
+      "stock": 296,
       "inStock": true,
       "variants": [
-        {
-          "color": "Mint Green",
-          "size": null,
-          "stock": 100,
-          "inStock": true
-        },
         {
           "color": "White",
           "size": null,
@@ -26,9 +20,15 @@
           "inStock": true
         },
         {
-          "color": "Yellow",
+          "color": "Mint Green",
           "size": null,
           "stock": 99,
+          "inStock": true
+        },
+        {
+          "color": "Yellow",
+          "size": null,
+          "stock": 97,
           "inStock": true
         }
       ]
@@ -38,7 +38,7 @@
       "slug": "frb-n-26-wireless-neckband-600h-playtime-4-voice-changing-modes",
       "name": "FRB N-26 Wireless Neckband – 600H Playtime & 4 Voice Changing Modes",
       "price": 990,
-      "stock": 399,
+      "stock": 398,
       "inStock": true,
       "variants": []
     },
@@ -56,13 +56,13 @@
       "slug": "high-neck",
       "name": "High neck Black and Off-White",
       "price": 570,
-      "stock": 195,
+      "stock": 194,
       "inStock": true,
       "variants": [
         {
           "color": "Off-White",
           "size": "XL",
-          "stock": 196,
+          "stock": 195,
           "inStock": true
         },
         {
@@ -78,7 +78,7 @@
       "slug": "bidya-sagor-intelligence-talking-book-100-educational-contents-rechargeable-interactive-learning-book-for-kids",
       "name": "Bidya Sagor Intelligence Talking Book – 100+ Educational Contents | Rechargeable Interactive Learning Book for Kids",
       "price": 850,
-      "stock": 372,
+      "stock": 367,
       "inStock": true,
       "variants": []
     },
@@ -96,7 +96,7 @@
       "slug": "xg88-pro-wireless-bluetooth-smart-sunglasses-with-hands-free-calling-music-playback",
       "name": "XG88 Pro Wireless Bluetooth Smart Sunglasses with Hands-Free Calling & Music Playback",
       "price": 850,
-      "stock": 180,
+      "stock": 179,
       "inStock": true,
       "variants": []
     },
@@ -105,7 +105,7 @@
       "slug": "premium-solid-color-pullover-hoodie-for-men-without-print-solid-colour",
       "name": "Premium Solid Color Pullover Hoodie for Men Without Print Solid Colour",
       "price": 800,
-      "stock": 9,
+      "stock": 8,
       "inStock": true,
       "variants": [
         {
@@ -135,7 +135,7 @@
         {
           "color": "Off-White",
           "size": "L",
-          "stock": 5,
+          "stock": 4,
           "inStock": true
         }
       ]
@@ -145,7 +145,7 @@
       "slug": "ven-dens-vd-pb030-10000mah-wireless-power-bank-with-magsafe",
       "name": "VEN-DENS VD-PB030 10000mAh Wireless Power Bank with Magsafe",
       "price": 1900,
-      "stock": 174,
+      "stock": 173,
       "inStock": true,
       "variants": []
     },
@@ -172,7 +172,7 @@
       "slug": "hoco-m105-sharp-wired-gaming-earphones-with-mic-original-base",
       "name": "Hoco M105 Sharp, wired gaming earphones with mic Original Base",
       "price": 650,
-      "stock": 254,
+      "stock": 251,
       "inStock": true,
       "variants": []
     },
@@ -293,7 +293,7 @@
       "slug": "plextone-rx3-plus-wired-gaming-earphone",
       "name": "Plextone RX3 PLUS  Wired Gaming Earphone",
       "price": 1140,
-      "stock": 289,
+      "stock": 284,
       "inStock": true,
       "variants": []
     },
@@ -375,7 +375,7 @@
       "slug": "j36-ultra-all-in-one-handheld-gaming-console",
       "name": "R36s All-in-One Handheld Gaming Console",
       "price": 3550,
-      "stock": 205,
+      "stock": 204,
       "inStock": true,
       "variants": []
     },
@@ -411,7 +411,7 @@
       "slug": "apple-airpods-pro-2nd-generation",
       "name": "Apple Airpods pro 2nd generation MasterCopy",
       "price": 650,
-      "stock": 16,
+      "stock": 15,
       "inStock": true,
       "variants": []
     },
