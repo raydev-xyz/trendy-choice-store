@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T15:03:05.394Z",
+  "generatedAt": "2026-12-20T19:27:31.479Z",
   "source": "https://trendy.r4ydevbd.workers.dev/products",
   "total": 42,
   "sellable": 42,
@@ -172,7 +172,7 @@
       "slug": "hoco-m105-sharp-wired-gaming-earphones-with-mic-original-base",
       "name": "Hoco M105 Sharp, wired gaming earphones with mic Original Base",
       "price": 650,
-      "stock": 251,
+      "stock": 246,
       "inStock": true,
       "variants": []
     },
@@ -226,7 +226,7 @@
       "slug": "928-type-heavy-duty-stun-gun-with-led-flashlight",
       "name": "928 Type Heavy Duty Stun Gun with LED Flashlight ",
       "price": 850,
-      "stock": 38,
+      "stock": 37,
       "inStock": true,
       "variants": []
     },
@@ -384,7 +384,7 @@
       "slug": "apple-airpods-black-colour-special-edition-mastercopy",
       "name": "Apple Airpods Black Colour Special Edition MasterCopy",
       "price": 850,
-      "stock": 16,
+      "stock": 14,
       "inStock": true,
       "variants": []
     },
