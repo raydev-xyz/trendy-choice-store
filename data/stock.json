@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-21T08:25:41.150Z",
+  "generatedAt": "2026-12-21T18:06:21.307Z",
   "source": "https://trendy.r4ydevbd.workers.dev/products",
-  "total": 43,
-  "sellable": 43,
+  "total": 44,
+  "sellable": 44,
   "outOfStock": 0,
   "products": [
     {
@@ -10,25 +10,25 @@
       "slug": "portable-mini-room-heater",
       "name": "Portable Mini Room Heater",
       "price": 990,
-      "stock": 295,
+      "stock": 291,
       "inStock": true,
       "variants": [
         {
           "color": "Mint Green",
           "size": null,
-          "stock": 99,
+          "stock": 98,
           "inStock": true
         },
         {
           "color": "Yellow",
           "size": null,
-          "stock": 97,
+          "stock": 95,
           "inStock": true
         },
         {
           "color": "White",
           "size": null,
-          "stock": 99,
+          "stock": 98,
           "inStock": true
         }
       ]
@@ -87,7 +87,7 @@
       "slug": "2-in-1-usb-starry-sky-galaxy-projector-night-light-360-flexible-led-projection-lamp-for-bedroom-home-decoration",
       "name": "2-in-1 USB Starry Sky Galaxy Projector Night Light – 360° Flexible LED Projection Lamp for Bedroom & Home Decoration",
       "price": 1500,
-      "stock": 200,
+      "stock": 199,
       "inStock": true,
       "variants": []
     },
@@ -172,7 +172,7 @@
       "slug": "hoco-m105-sharp-wired-gaming-earphones-with-mic-original-base",
       "name": "Hoco M105 Sharp, wired gaming earphones with mic Original Base",
       "price": 650,
-      "stock": 243,
+      "stock": 241,
       "inStock": true,
       "variants": []
     },
@@ -204,11 +204,39 @@
       "variants": []
     },
     {
+      "id": "6a765b75-17bf-4536-ba64-5c111d376fa1",
+      "slug": "k8-wireless-earbuds",
+      "name": "K8 Wireless Earbuds",
+      "price": 400,
+      "stock": 7,
+      "inStock": true,
+      "variants": [
+        {
+          "color": "Black",
+          "size": null,
+          "stock": 4,
+          "inStock": true
+        },
+        {
+          "color": "Red",
+          "size": null,
+          "stock": 2,
+          "inStock": true
+        },
+        {
+          "color": "Yellow",
+          "size": null,
+          "stock": 1,
+          "inStock": true
+        }
+      ]
+    },
+    {
       "id": "4384f9fc-d380-4928-8272-03016151fc06",
       "slug": "ven-dens-50000mah-vd-pb063-22-5w-fast-charging-power-bank-with-digital-display-built-in-cables",
       "name": "Ven-Dens 50000mAh VD-PB063 22.5W Fast Charging Power Bank with Digital Display & Built-in Cables",
       "price": 2600,
-      "stock": 119,
+      "stock": 120,
       "inStock": true,
       "variants": []
     },
@@ -262,7 +290,7 @@
       "slug": "solar-interaction-wall-lamp",
       "name": "Solar Interaction Wall Lamp",
       "price": 480,
-      "stock": 96,
+      "stock": 95,
       "inStock": true,
       "variants": []
     },
@@ -271,20 +299,20 @@
       "slug": "portable-electric-kettle",
       "name": "Portable Electric Kettle",
       "price": 950,
-      "stock": 192,
+      "stock": 150,
       "inStock": true,
       "variants": [
         {
           "color": "Pink",
           "size": null,
-          "stock": 42,
+          "stock": 41,
           "inStock": true
         },
         {
           "color": "White",
           "size": null,
-          "stock": 0,
-          "inStock": false
+          "stock": 12,
+          "inStock": true
         }
       ]
     },
@@ -293,7 +321,7 @@
       "slug": "plextone-rx3-plus-wired-gaming-earphone",
       "name": "Plextone RX3 PLUS  Wired Gaming Earphone",
       "price": 1140,
-      "stock": 284,
+      "stock": 285,
       "inStock": true,
       "variants": []
     },
@@ -302,7 +330,7 @@
       "slug": "siren-alarm-lock-for-security",
       "name": "Siren Alarm Lock For Security",
       "price": 700,
-      "stock": 150,
+      "stock": 149,
       "inStock": true,
       "variants": []
     },
@@ -348,7 +376,7 @@
       "slug": "5m-waterproof-outdoor-usb-5v-rgb-neon-rope-light",
       "name": "5M Waterproof Outdoor USB 5V ARGB Neon Rope Light",
       "price": 1800,
-      "stock": 237,
+      "stock": 236,
       "inStock": true,
       "variants": []
     },
@@ -366,7 +394,7 @@
       "slug": "m25-two-in-one-split-wireless-dj-speaker",
       "name": "M25 Two-In-One Split Wireless DJ Speaker",
       "price": 1500,
-      "stock": 100,
+      "stock": 99,
       "inStock": true,
       "variants": []
     },
@@ -496,7 +524,7 @@
       "slug": "5-in-1-gaming-combo-pack",
       "name": "5 in 1 Gaming Combo Pack",
       "price": 1950,
-      "stock": 4,
+      "stock": 2,
       "inStock": true,
       "variants": []
     }
