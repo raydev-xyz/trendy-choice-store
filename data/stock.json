@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T15:13:24.134Z",
+  "generatedAt": "2026-12-22T20:57:35.619Z",
   "source": "https://trendy.r4ydevbd.workers.dev/products",
   "total": 44,
   "sellable": 44,
@@ -10,13 +10,13 @@
       "slug": "portable-mini-room-heater",
       "name": "Portable Mini Room Heater",
       "price": 990,
-      "stock": 281,
+      "stock": 279,
       "inStock": true,
       "variants": [
         {
-          "color": "White",
+          "color": "Yellow",
           "size": null,
-          "stock": 97,
+          "stock": 90,
           "inStock": true
         },
         {
@@ -26,9 +26,9 @@
           "inStock": true
         },
         {
-          "color": "Yellow",
+          "color": "White",
           "size": null,
-          "stock": 91,
+          "stock": 96,
           "inStock": true
         }
       ]
@@ -199,7 +199,7 @@
       "slug": "10m-argb-neon-rope-light-app-remote-control-original",
       "name": "10M ARGB Neon Rope Light – App & Remote Control(original)",
       "price": 2950,
-      "stock": 221,
+      "stock": 220,
       "inStock": true,
       "variants": []
     },
@@ -321,7 +321,7 @@
       "slug": "plextone-rx3-plus-wired-gaming-earphone",
       "name": "Plextone RX3 PLUS  Wired Gaming Earphone",
       "price": 1140,
-      "stock": 284,
+      "stock": 282,
       "inStock": true,
       "variants": []
     },
@@ -439,7 +439,7 @@
       "slug": "apple-airpods-pro-2nd-generation",
       "name": "Apple Airpods pro 2nd generation MasterCopy",
       "price": 650,
-      "stock": 15,
+      "stock": 14,
       "inStock": true,
       "variants": []
     },
