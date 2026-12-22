@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T07:21:39.300Z",
+  "generatedAt": "2026-12-22T15:13:24.134Z",
   "source": "https://trendy.r4ydevbd.workers.dev/products",
   "total": 44,
   "sellable": 44,
@@ -10,25 +10,25 @@
       "slug": "portable-mini-room-heater",
       "name": "Portable Mini Room Heater",
       "price": 990,
-      "stock": 291,
+      "stock": 281,
       "inStock": true,
       "variants": [
         {
+          "color": "White",
+          "size": null,
+          "stock": 97,
+          "inStock": true
+        },
+        {
           "color": "Mint Green",
           "size": null,
-          "stock": 98,
+          "stock": 93,
           "inStock": true
         },
         {
           "color": "Yellow",
           "size": null,
-          "stock": 95,
-          "inStock": true
-        },
-        {
-          "color": "White",
-          "size": null,
-          "stock": 98,
+          "stock": 91,
           "inStock": true
         }
       ]
@@ -38,7 +38,7 @@
       "slug": "frb-n-26-wireless-neckband-600h-playtime-4-voice-changing-modes",
       "name": "FRB N-26 Wireless Neckband – 600H Playtime & 4 Voice Changing Modes",
       "price": 990,
-      "stock": 396,
+      "stock": 395,
       "inStock": true,
       "variants": []
     },
@@ -78,7 +78,7 @@
       "slug": "bidya-sagor-intelligence-talking-book-100-educational-contents-rechargeable-interactive-learning-book-for-kids",
       "name": "Bidya Sagor Intelligence Talking Book – 100+ Educational Contents | Rechargeable Interactive Learning Book for Kids",
       "price": 850,
-      "stock": 366,
+      "stock": 365,
       "inStock": true,
       "variants": []
     },
@@ -105,7 +105,7 @@
       "slug": "premium-solid-color-pullover-hoodie-for-men-without-print-solid-colour",
       "name": "Premium Solid Color Pullover Hoodie for Men Without Print Solid Colour",
       "price": 800,
-      "stock": 8,
+      "stock": 7,
       "inStock": true,
       "variants": [
         {
@@ -127,16 +127,16 @@
           "inStock": false
         },
         {
-          "color": "Cofee",
-          "size": "XL",
-          "stock": 1,
-          "inStock": true
-        },
-        {
           "color": "Off-White",
           "size": "L",
           "stock": 4,
           "inStock": true
+        },
+        {
+          "color": "Cofee",
+          "size": "XL",
+          "stock": 0,
+          "inStock": false
         }
       ]
     },
@@ -145,7 +145,7 @@
       "slug": "ven-dens-vd-pb030-10000mah-wireless-power-bank-with-magsafe",
       "name": "VEN-DENS VD-PB030 10000mAh Wireless Power Bank with Magsafe",
       "price": 1900,
-      "stock": 173,
+      "stock": 172,
       "inStock": true,
       "variants": []
     },
@@ -172,7 +172,7 @@
       "slug": "hoco-m105-sharp-wired-gaming-earphones-with-mic-original-base",
       "name": "Hoco M105 Sharp, wired gaming earphones with mic Original Base",
       "price": 650,
-      "stock": 237,
+      "stock": 234,
       "inStock": true,
       "variants": []
     },
@@ -208,13 +208,13 @@
       "slug": "k8-wireless-earbuds",
       "name": "K8 Wireless Earbuds",
       "price": 400,
-      "stock": 6,
+      "stock": 4,
       "inStock": true,
       "variants": [
         {
           "color": "Black",
           "size": null,
-          "stock": 4,
+          "stock": 2,
           "inStock": true
         },
         {
@@ -236,7 +236,7 @@
       "slug": "ven-dens-50000mah-vd-pb063-22-5w-fast-charging-power-bank-with-digital-display-built-in-cables",
       "name": "Ven-Dens 50000mAh VD-PB063 22.5W Fast Charging Power Bank with Digital Display & Built-in Cables",
       "price": 2600,
-      "stock": 120,
+      "stock": 121,
       "inStock": true,
       "variants": []
     },
@@ -290,7 +290,7 @@
       "slug": "solar-interaction-wall-lamp",
       "name": "Solar Interaction Wall Lamp",
       "price": 480,
-      "stock": 95,
+      "stock": 94,
       "inStock": true,
       "variants": []
     },
@@ -299,19 +299,19 @@
       "slug": "portable-electric-kettle",
       "name": "Portable Electric Kettle",
       "price": 950,
-      "stock": 150,
+      "stock": 148,
       "inStock": true,
       "variants": [
         {
           "color": "Pink",
           "size": null,
-          "stock": 41,
+          "stock": 40,
           "inStock": true
         },
         {
           "color": "White",
           "size": null,
-          "stock": 12,
+          "stock": 11,
           "inStock": true
         }
       ]
@@ -321,7 +321,7 @@
       "slug": "plextone-rx3-plus-wired-gaming-earphone",
       "name": "Plextone RX3 PLUS  Wired Gaming Earphone",
       "price": 1140,
-      "stock": 285,
+      "stock": 284,
       "inStock": true,
       "variants": []
     },
@@ -412,7 +412,7 @@
       "slug": "apple-airpods-black-colour-special-edition-mastercopy",
       "name": "Apple Airpods Black Colour Special Edition MasterCopy",
       "price": 850,
-      "stock": 14,
+      "stock": 13,
       "inStock": true,
       "variants": []
     },
