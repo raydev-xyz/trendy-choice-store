@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T18:06:21.307Z",
+  "generatedAt": "2026-12-22T07:21:39.300Z",
   "source": "https://trendy.r4ydevbd.workers.dev/products",
   "total": 44,
   "sellable": 44,
@@ -38,7 +38,7 @@
       "slug": "frb-n-26-wireless-neckband-600h-playtime-4-voice-changing-modes",
       "name": "FRB N-26 Wireless Neckband – 600H Playtime & 4 Voice Changing Modes",
       "price": 990,
-      "stock": 397,
+      "stock": 396,
       "inStock": true,
       "variants": []
     },
@@ -172,7 +172,7 @@
       "slug": "hoco-m105-sharp-wired-gaming-earphones-with-mic-original-base",
       "name": "Hoco M105 Sharp, wired gaming earphones with mic Original Base",
       "price": 650,
-      "stock": 241,
+      "stock": 237,
       "inStock": true,
       "variants": []
     },
@@ -208,7 +208,7 @@
       "slug": "k8-wireless-earbuds",
       "name": "K8 Wireless Earbuds",
       "price": 400,
-      "stock": 7,
+      "stock": 6,
       "inStock": true,
       "variants": [
         {
@@ -220,7 +220,7 @@
         {
           "color": "Red",
           "size": null,
-          "stock": 2,
+          "stock": 1,
           "inStock": true
         },
         {
@@ -348,15 +348,9 @@
       "slug": "3d-led-digital-clock",
       "name": "3D LED Digital Clock",
       "price": 800,
-      "stock": 82,
+      "stock": 81,
       "inStock": true,
       "variants": [
-        {
-          "color": "orange",
-          "size": null,
-          "stock": 44,
-          "inStock": true
-        },
         {
           "color": "Red",
           "size": null,
@@ -368,6 +362,12 @@
           "size": null,
           "stock": 0,
           "inStock": false
+        },
+        {
+          "color": "orange",
+          "size": null,
+          "stock": 43,
+          "inStock": true
         }
       ]
     },
