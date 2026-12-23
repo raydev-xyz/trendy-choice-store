@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T15:30:53.995Z",
+  "generatedAt": "2026-12-23T21:04:46.435Z",
   "source": "https://trendy.r4ydevbd.workers.dev/products",
   "total": 43,
   "sellable": 43,
@@ -10,13 +10,13 @@
       "slug": "portable-mini-room-heater",
       "name": "Portable Mini Room Heater",
       "price": 990,
-      "stock": 274,
+      "stock": 271,
       "inStock": true,
       "variants": [
         {
           "color": "Yellow",
           "size": null,
-          "stock": 89,
+          "stock": 87,
           "inStock": true
         },
         {
@@ -28,7 +28,7 @@
         {
           "color": "White",
           "size": null,
-          "stock": 94,
+          "stock": 93,
           "inStock": true
         }
       ]
@@ -38,7 +38,7 @@
       "slug": "frb-n-26-wireless-neckband-600h-playtime-4-voice-changing-modes",
       "name": "FRB N-26 Wireless Neckband – 600H Playtime & 4 Voice Changing Modes",
       "price": 990,
-      "stock": 392,
+      "stock": 391,
       "inStock": true,
       "variants": []
     },
@@ -208,7 +208,7 @@
       "slug": "k8-wireless-earbuds",
       "name": "K8 Wireless Earbuds",
       "price": 400,
-      "stock": 2,
+      "stock": 1,
       "inStock": true,
       "variants": [
         {
@@ -218,16 +218,16 @@
           "inStock": false
         },
         {
-          "color": "Black",
-          "size": null,
-          "stock": 2,
-          "inStock": true
-        },
-        {
           "color": "Red",
           "size": null,
           "stock": 0,
           "inStock": false
+        },
+        {
+          "color": "Black",
+          "size": null,
+          "stock": 1,
+          "inStock": true
         }
       ]
     },
@@ -272,7 +272,7 @@
       "slug": "a59-plus-watch-combo",
       "name": "A89 Plus Watch Combo",
       "price": 1500,
-      "stock": 92,
+      "stock": 91,
       "inStock": true,
       "variants": []
     },
@@ -327,7 +327,7 @@
       "slug": "plextone-rx3-plus-wired-gaming-earphone",
       "name": "Plextone RX3 PLUS  Wired Gaming Earphone",
       "price": 1140,
-      "stock": 280,
+      "stock": 279,
       "inStock": true,
       "variants": []
     },
@@ -454,7 +454,7 @@
       "slug": "wgp-mini-ups-5-9-12v-upgraded-original-10-400mah",
       "name": "wgp Mini UPS 5/9/12V upgraded Original(10,400mAh)",
       "price": 1750,
-      "stock": 59,
+      "stock": 58,
       "inStock": true,
       "variants": []
     },
