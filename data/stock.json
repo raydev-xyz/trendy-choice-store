@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T07:38:46.486Z",
+  "generatedAt": "2026-12-23T15:30:53.995Z",
   "source": "https://trendy.r4ydevbd.workers.dev/products",
   "total": 43,
   "sellable": 43,
@@ -10,15 +10,9 @@
       "slug": "portable-mini-room-heater",
       "name": "Portable Mini Room Heater",
       "price": 990,
-      "stock": 277,
+      "stock": 274,
       "inStock": true,
       "variants": [
-        {
-          "color": "White",
-          "size": null,
-          "stock": 95,
-          "inStock": true
-        },
         {
           "color": "Yellow",
           "size": null,
@@ -28,7 +22,13 @@
         {
           "color": "Mint Green",
           "size": null,
-          "stock": 93,
+          "stock": 91,
+          "inStock": true
+        },
+        {
+          "color": "White",
+          "size": null,
+          "stock": 94,
           "inStock": true
         }
       ]
@@ -78,7 +78,7 @@
       "slug": "bidya-sagor-intelligence-talking-book-100-educational-contents-rechargeable-interactive-learning-book-for-kids",
       "name": "Bidya Sagor Intelligence Talking Book – 100+ Educational Contents | Rechargeable Interactive Learning Book for Kids",
       "price": 850,
-      "stock": 364,
+      "stock": 363,
       "inStock": true,
       "variants": []
     },
@@ -172,7 +172,7 @@
       "slug": "hoco-m105-sharp-wired-gaming-earphones-with-mic-original-base",
       "name": "Hoco M105 Sharp, wired gaming earphones with mic Original Base",
       "price": 650,
-      "stock": 230,
+      "stock": 225,
       "inStock": true,
       "variants": []
     },
@@ -208,9 +208,15 @@
       "slug": "k8-wireless-earbuds",
       "name": "K8 Wireless Earbuds",
       "price": 400,
-      "stock": 4,
+      "stock": 2,
       "inStock": true,
       "variants": [
+        {
+          "color": "Yellow",
+          "size": null,
+          "stock": 0,
+          "inStock": false
+        },
         {
           "color": "Black",
           "size": null,
@@ -220,14 +226,8 @@
         {
           "color": "Red",
           "size": null,
-          "stock": 1,
-          "inStock": true
-        },
-        {
-          "color": "Yellow",
-          "size": null,
-          "stock": 1,
-          "inStock": true
+          "stock": 0,
+          "inStock": false
         }
       ]
     },
@@ -290,7 +290,7 @@
       "slug": "solar-interaction-wall-lamp",
       "name": "Solar Interaction Wall Lamp",
       "price": 480,
-      "stock": 94,
+      "stock": 93,
       "inStock": true,
       "variants": []
     },
@@ -299,19 +299,25 @@
       "slug": "portable-electric-kettle",
       "name": "Portable Electric Kettle",
       "price": 950,
-      "stock": 148,
+      "stock": 52,
       "inStock": true,
       "variants": [
         {
-          "color": "Pink",
+          "color": "White",
           "size": null,
-          "stock": 40,
+          "stock": 10,
           "inStock": true
         },
         {
-          "color": "White",
+          "color": "Pink",
           "size": null,
-          "stock": 11,
+          "stock": 39,
+          "inStock": true
+        },
+        {
+          "color": "Black",
+          "size": null,
+          "stock": 3,
           "inStock": true
         }
       ]
@@ -321,7 +327,7 @@
       "slug": "plextone-rx3-plus-wired-gaming-earphone",
       "name": "Plextone RX3 PLUS  Wired Gaming Earphone",
       "price": 1140,
-      "stock": 283,
+      "stock": 280,
       "inStock": true,
       "variants": []
     },
@@ -376,7 +382,7 @@
       "slug": "5m-waterproof-outdoor-usb-5v-rgb-neon-rope-light",
       "name": "5M Waterproof Outdoor USB 5V ARGB Neon Rope Light",
       "price": 1800,
-      "stock": 235,
+      "stock": 233,
       "inStock": true,
       "variants": []
     },
@@ -439,7 +445,7 @@
       "slug": "apple-airpods-pro-2nd-generation",
       "name": "Apple Airpods pro 2nd generation MasterCopy",
       "price": 650,
-      "stock": 14,
+      "stock": 13,
       "inStock": true,
       "variants": []
     },
@@ -512,7 +518,7 @@
           "inStock": true
         },
         {
-          "color": "Golden",
+          "color": "Green",
           "size": null,
           "stock": 50,
           "inStock": true
