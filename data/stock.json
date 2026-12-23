@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-22T20:57:35.619Z",
+  "generatedAt": "2026-12-23T07:38:46.486Z",
   "source": "https://trendy.r4ydevbd.workers.dev/products",
-  "total": 44,
-  "sellable": 44,
+  "total": 43,
+  "sellable": 43,
   "outOfStock": 0,
   "products": [
     {
@@ -10,25 +10,25 @@
       "slug": "portable-mini-room-heater",
       "name": "Portable Mini Room Heater",
       "price": 990,
-      "stock": 279,
+      "stock": 277,
       "inStock": true,
       "variants": [
         {
+          "color": "White",
+          "size": null,
+          "stock": 95,
+          "inStock": true
+        },
+        {
           "color": "Yellow",
           "size": null,
-          "stock": 90,
+          "stock": 89,
           "inStock": true
         },
         {
           "color": "Mint Green",
           "size": null,
           "stock": 93,
-          "inStock": true
-        },
-        {
-          "color": "White",
-          "size": null,
-          "stock": 96,
           "inStock": true
         }
       ]
@@ -38,7 +38,7 @@
       "slug": "frb-n-26-wireless-neckband-600h-playtime-4-voice-changing-modes",
       "name": "FRB N-26 Wireless Neckband – 600H Playtime & 4 Voice Changing Modes",
       "price": 990,
-      "stock": 395,
+      "stock": 392,
       "inStock": true,
       "variants": []
     },
@@ -78,7 +78,7 @@
       "slug": "bidya-sagor-intelligence-talking-book-100-educational-contents-rechargeable-interactive-learning-book-for-kids",
       "name": "Bidya Sagor Intelligence Talking Book – 100+ Educational Contents | Rechargeable Interactive Learning Book for Kids",
       "price": 850,
-      "stock": 365,
+      "stock": 364,
       "inStock": true,
       "variants": []
     },
@@ -172,7 +172,7 @@
       "slug": "hoco-m105-sharp-wired-gaming-earphones-with-mic-original-base",
       "name": "Hoco M105 Sharp, wired gaming earphones with mic Original Base",
       "price": 650,
-      "stock": 234,
+      "stock": 230,
       "inStock": true,
       "variants": []
     },
@@ -321,7 +321,7 @@
       "slug": "plextone-rx3-plus-wired-gaming-earphone",
       "name": "Plextone RX3 PLUS  Wired Gaming Earphone",
       "price": 1140,
-      "stock": 282,
+      "stock": 283,
       "inStock": true,
       "variants": []
     },
@@ -376,7 +376,7 @@
       "slug": "5m-waterproof-outdoor-usb-5v-rgb-neon-rope-light",
       "name": "5M Waterproof Outdoor USB 5V ARGB Neon Rope Light",
       "price": 1800,
-      "stock": 236,
+      "stock": 235,
       "inStock": true,
       "variants": []
     },
@@ -412,7 +412,7 @@
       "slug": "apple-airpods-black-colour-special-edition-mastercopy",
       "name": "Apple Airpods Black Colour Special Edition MasterCopy",
       "price": 850,
-      "stock": 13,
+      "stock": 12,
       "inStock": true,
       "variants": []
     },
@@ -448,7 +448,7 @@
       "slug": "wgp-mini-ups-5-9-12v-upgraded-original-10-400mah",
       "name": "wgp Mini UPS 5/9/12V upgraded Original(10,400mAh)",
       "price": 1750,
-      "stock": 60,
+      "stock": 59,
       "inStock": true,
       "variants": []
     },
@@ -518,15 +518,6 @@
           "inStock": true
         }
       ]
-    },
-    {
-      "id": "bbbacf87-a611-4cd6-9679-b27122548df7",
-      "slug": "5-in-1-gaming-combo-pack",
-      "name": "5 in 1 Gaming Combo Pack",
-      "price": 1950,
-      "stock": 2,
-      "inStock": true,
-      "variants": []
     }
   ]
 }
