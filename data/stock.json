@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T15:49:49.608Z",
+  "generatedAt": "2026-12-24T21:01:37.672Z",
   "source": "https://trendy.r4ydevbd.workers.dev/products",
   "total": 43,
   "sellable": 43,
@@ -10,9 +10,15 @@
       "slug": "portable-mini-room-heater",
       "name": "Portable Mini Room Heater",
       "price": 990,
-      "stock": 267,
+      "stock": 266,
       "inStock": true,
       "variants": [
+        {
+          "color": "White",
+          "size": null,
+          "stock": 91,
+          "inStock": true
+        },
         {
           "color": "Yellow",
           "size": null,
@@ -23,12 +29,6 @@
           "color": "Mint Green",
           "size": null,
           "stock": 89,
-          "inStock": true
-        },
-        {
-          "color": "White",
-          "size": null,
-          "stock": 92,
           "inStock": true
         }
       ]
@@ -172,7 +172,7 @@
       "slug": "hoco-m105-sharp-wired-gaming-earphones-with-mic-original-base",
       "name": "Hoco M105 Sharp, wired gaming earphones with mic Original Base",
       "price": 650,
-      "stock": 218,
+      "stock": 217,
       "inStock": true,
       "variants": []
     },
