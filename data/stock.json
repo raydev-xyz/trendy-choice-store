@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T21:04:46.435Z",
+  "generatedAt": "2026-12-24T08:19:26.992Z",
   "source": "https://trendy.r4ydevbd.workers.dev/products",
   "total": 43,
   "sellable": 43,
@@ -10,25 +10,25 @@
       "slug": "portable-mini-room-heater",
       "name": "Portable Mini Room Heater",
       "price": 990,
-      "stock": 271,
+      "stock": 267,
       "inStock": true,
       "variants": [
         {
           "color": "Yellow",
           "size": null,
-          "stock": 87,
+          "stock": 86,
           "inStock": true
         },
         {
           "color": "Mint Green",
           "size": null,
-          "stock": 91,
+          "stock": 89,
           "inStock": true
         },
         {
           "color": "White",
           "size": null,
-          "stock": 93,
+          "stock": 92,
           "inStock": true
         }
       ]
@@ -56,19 +56,19 @@
       "slug": "high-neck",
       "name": "High neck Black and Off-White",
       "price": 570,
-      "stock": 194,
+      "stock": 193,
       "inStock": true,
       "variants": [
         {
           "color": "Off-White",
-          "size": "XL",
+          "size": "L",
           "stock": 195,
           "inStock": true
         },
         {
           "color": "Off-White",
-          "size": "L",
-          "stock": 196,
+          "size": "XL",
+          "stock": 195,
           "inStock": true
         }
       ]
@@ -78,7 +78,7 @@
       "slug": "bidya-sagor-intelligence-talking-book-100-educational-contents-rechargeable-interactive-learning-book-for-kids",
       "name": "Bidya Sagor Intelligence Talking Book – 100+ Educational Contents | Rechargeable Interactive Learning Book for Kids",
       "price": 850,
-      "stock": 363,
+      "stock": 364,
       "inStock": true,
       "variants": []
     },
@@ -105,19 +105,13 @@
       "slug": "premium-solid-color-pullover-hoodie-for-men-without-print-solid-colour",
       "name": "Premium Solid Color Pullover Hoodie for Men Without Print Solid Colour",
       "price": 800,
-      "stock": 7,
+      "stock": 6,
       "inStock": true,
       "variants": [
         {
           "color": "Navy Blue",
           "size": "XL",
           "stock": 2,
-          "inStock": true
-        },
-        {
-          "color": "Off-White",
-          "size": "XL",
-          "stock": 1,
           "inStock": true
         },
         {
@@ -131,6 +125,12 @@
           "size": "L",
           "stock": 4,
           "inStock": true
+        },
+        {
+          "color": "Off-White",
+          "size": "XL",
+          "stock": 0,
+          "inStock": false
         },
         {
           "color": "Cofee",
@@ -172,7 +172,7 @@
       "slug": "hoco-m105-sharp-wired-gaming-earphones-with-mic-original-base",
       "name": "Hoco M105 Sharp, wired gaming earphones with mic Original Base",
       "price": 650,
-      "stock": 225,
+      "stock": 221,
       "inStock": true,
       "variants": []
     },
@@ -202,34 +202,6 @@
       "stock": 220,
       "inStock": true,
       "variants": []
-    },
-    {
-      "id": "6a765b75-17bf-4536-ba64-5c111d376fa1",
-      "slug": "k8-wireless-earbuds",
-      "name": "K8 Wireless Earbuds",
-      "price": 400,
-      "stock": 1,
-      "inStock": true,
-      "variants": [
-        {
-          "color": "Yellow",
-          "size": null,
-          "stock": 0,
-          "inStock": false
-        },
-        {
-          "color": "Red",
-          "size": null,
-          "stock": 0,
-          "inStock": false
-        },
-        {
-          "color": "Black",
-          "size": null,
-          "stock": 1,
-          "inStock": true
-        }
-      ]
     },
     {
       "id": "4384f9fc-d380-4928-8272-03016151fc06",
@@ -382,7 +354,7 @@
       "slug": "5m-waterproof-outdoor-usb-5v-rgb-neon-rope-light",
       "name": "5M Waterproof Outdoor USB 5V ARGB Neon Rope Light",
       "price": 1800,
-      "stock": 233,
+      "stock": 231,
       "inStock": true,
       "variants": []
     },
@@ -418,7 +390,7 @@
       "slug": "apple-airpods-black-colour-special-edition-mastercopy",
       "name": "Apple Airpods Black Colour Special Edition MasterCopy",
       "price": 850,
-      "stock": 12,
+      "stock": 10,
       "inStock": true,
       "variants": []
     },
@@ -524,6 +496,15 @@
           "inStock": true
         }
       ]
+    },
+    {
+      "id": "cc90fd6a-3773-47fd-884c-7650692adebe",
+      "slug": "f11-2-dual-wireless-microphone-set",
+      "name": "F11-2 Dual Wireless Microphone Set",
+      "price": 1150,
+      "stock": 4,
+      "inStock": true,
+      "variants": []
     }
   ]
 }
