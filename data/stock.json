@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T08:19:26.992Z",
+  "generatedAt": "2026-12-24T15:49:49.608Z",
   "source": "https://trendy.r4ydevbd.workers.dev/products",
   "total": 43,
   "sellable": 43,
@@ -38,7 +38,7 @@
       "slug": "frb-n-26-wireless-neckband-600h-playtime-4-voice-changing-modes",
       "name": "FRB N-26 Wireless Neckband – 600H Playtime & 4 Voice Changing Modes",
       "price": 990,
-      "stock": 391,
+      "stock": 390,
       "inStock": true,
       "variants": []
     },
@@ -56,19 +56,19 @@
       "slug": "high-neck",
       "name": "High neck Black and Off-White",
       "price": 570,
-      "stock": 193,
+      "stock": 8,
       "inStock": true,
       "variants": [
         {
           "color": "Off-White",
-          "size": "L",
-          "stock": 195,
+          "size": "XL",
+          "stock": 3,
           "inStock": true
         },
         {
           "color": "Off-White",
-          "size": "XL",
-          "stock": 195,
+          "size": "L",
+          "stock": 5,
           "inStock": true
         }
       ]
@@ -96,7 +96,7 @@
       "slug": "xg88-pro-wireless-bluetooth-smart-sunglasses-with-hands-free-calling-music-playback",
       "name": "XG88 Pro Wireless Bluetooth Smart Sunglasses with Hands-Free Calling & Music Playback",
       "price": 850,
-      "stock": 179,
+      "stock": 178,
       "inStock": true,
       "variants": []
     },
@@ -105,13 +105,13 @@
       "slug": "premium-solid-color-pullover-hoodie-for-men-without-print-solid-colour",
       "name": "Premium Solid Color Pullover Hoodie for Men Without Print Solid Colour",
       "price": 800,
-      "stock": 6,
+      "stock": 5,
       "inStock": true,
       "variants": [
         {
           "color": "Navy Blue",
           "size": "XL",
-          "stock": 2,
+          "stock": 1,
           "inStock": true
         },
         {
@@ -172,7 +172,7 @@
       "slug": "hoco-m105-sharp-wired-gaming-earphones-with-mic-original-base",
       "name": "Hoco M105 Sharp, wired gaming earphones with mic Original Base",
       "price": 650,
-      "stock": 221,
+      "stock": 218,
       "inStock": true,
       "variants": []
     },
@@ -271,7 +271,7 @@
       "slug": "portable-electric-kettle",
       "name": "Portable Electric Kettle",
       "price": 950,
-      "stock": 52,
+      "stock": 51,
       "inStock": true,
       "variants": [
         {
@@ -283,7 +283,7 @@
         {
           "color": "Pink",
           "size": null,
-          "stock": 39,
+          "stock": 38,
           "inStock": true
         },
         {
@@ -299,7 +299,7 @@
       "slug": "plextone-rx3-plus-wired-gaming-earphone",
       "name": "Plextone RX3 PLUS  Wired Gaming Earphone",
       "price": 1140,
-      "stock": 279,
+      "stock": 273,
       "inStock": true,
       "variants": []
     },
@@ -326,15 +326,9 @@
       "slug": "3d-led-digital-clock",
       "name": "3D LED Digital Clock",
       "price": 800,
-      "stock": 81,
+      "stock": 80,
       "inStock": true,
       "variants": [
-        {
-          "color": "Red",
-          "size": null,
-          "stock": 38,
-          "inStock": true
-        },
         {
           "color": "Green",
           "size": null,
@@ -346,6 +340,12 @@
           "size": null,
           "stock": 43,
           "inStock": true
+        },
+        {
+          "color": "Red",
+          "size": null,
+          "stock": 37,
+          "inStock": true
         }
       ]
     },
@@ -354,7 +354,7 @@
       "slug": "5m-waterproof-outdoor-usb-5v-rgb-neon-rope-light",
       "name": "5M Waterproof Outdoor USB 5V ARGB Neon Rope Light",
       "price": 1800,
-      "stock": 231,
+      "stock": 229,
       "inStock": true,
       "variants": []
     },
@@ -480,19 +480,19 @@
       "slug": "mini-body-massage-gun-sl-720-original-version",
       "name": "Mini Body Massage Gun SL-720 (original Version)",
       "price": 950,
-      "stock": 109,
+      "stock": 108,
       "inStock": true,
       "variants": [
-        {
-          "color": "Silver",
-          "size": null,
-          "stock": 59,
-          "inStock": true
-        },
         {
           "color": "Green",
           "size": null,
           "stock": 50,
+          "inStock": true
+        },
+        {
+          "color": "Silver",
+          "size": null,
+          "stock": 58,
           "inStock": true
         }
       ]
@@ -502,7 +502,7 @@
       "slug": "f11-2-dual-wireless-microphone-set",
       "name": "F11-2 Dual Wireless Microphone Set",
       "price": 1150,
-      "stock": 4,
+      "stock": 3,
       "inStock": true,
       "variants": []
     }
