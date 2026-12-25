@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T21:01:37.672Z",
+  "generatedAt": "2026-12-25T08:36:38.195Z",
   "source": "https://trendy.r4ydevbd.workers.dev/products",
   "total": 43,
   "sellable": 43,
@@ -172,7 +172,7 @@
       "slug": "hoco-m105-sharp-wired-gaming-earphones-with-mic-original-base",
       "name": "Hoco M105 Sharp, wired gaming earphones with mic Original Base",
       "price": 650,
-      "stock": 217,
+      "stock": 214,
       "inStock": true,
       "variants": []
     },
@@ -208,7 +208,7 @@
       "slug": "ven-dens-50000mah-vd-pb063-22-5w-fast-charging-power-bank-with-digital-display-built-in-cables",
       "name": "Ven-Dens 50000mAh VD-PB063 22.5W Fast Charging Power Bank with Digital Display & Built-in Cables",
       "price": 2600,
-      "stock": 121,
+      "stock": 60,
       "inStock": true,
       "variants": []
     },
@@ -271,19 +271,19 @@
       "slug": "portable-electric-kettle",
       "name": "Portable Electric Kettle",
       "price": 950,
-      "stock": 51,
+      "stock": 50,
       "inStock": true,
       "variants": [
+        {
+          "color": "Pink",
+          "size": null,
+          "stock": 37,
+          "inStock": true
+        },
         {
           "color": "White",
           "size": null,
           "stock": 10,
-          "inStock": true
-        },
-        {
-          "color": "Pink",
-          "size": null,
-          "stock": 38,
           "inStock": true
         },
         {
@@ -299,7 +299,7 @@
       "slug": "plextone-rx3-plus-wired-gaming-earphone",
       "name": "Plextone RX3 PLUS  Wired Gaming Earphone",
       "price": 1140,
-      "stock": 273,
+      "stock": 272,
       "inStock": true,
       "variants": []
     },
@@ -354,7 +354,7 @@
       "slug": "5m-waterproof-outdoor-usb-5v-rgb-neon-rope-light",
       "name": "5M Waterproof Outdoor USB 5V ARGB Neon Rope Light",
       "price": 1800,
-      "stock": 229,
+      "stock": 228,
       "inStock": true,
       "variants": []
     },
@@ -417,7 +417,7 @@
       "slug": "apple-airpods-pro-2nd-generation",
       "name": "Apple Airpods pro 2nd generation MasterCopy",
       "price": 650,
-      "stock": 13,
+      "stock": 12,
       "inStock": true,
       "variants": []
     },
