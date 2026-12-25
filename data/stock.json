@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T16:15:01.683Z",
+  "generatedAt": "2026-12-25T21:25:52.897Z",
   "source": "https://trendy.r4ydevbd.workers.dev/products",
   "total": 43,
   "sellable": 43,
@@ -299,7 +299,7 @@
       "slug": "plextone-rx3-plus-wired-gaming-earphone",
       "name": "Plextone RX3 PLUS  Wired Gaming Earphone",
       "price": 1140,
-      "stock": 270,
+      "stock": 269,
       "inStock": true,
       "variants": []
     },
@@ -354,7 +354,7 @@
       "slug": "5m-waterproof-outdoor-usb-5v-rgb-neon-rope-light",
       "name": "5M Waterproof Outdoor USB 5V ARGB Neon Rope Light",
       "price": 1800,
-      "stock": 228,
+      "stock": 227,
       "inStock": true,
       "variants": []
     },
@@ -462,7 +462,7 @@
       "slug": "memo-cx07-magnetic-phone-cooler-fan",
       "name": "Memo CX07 Magnetic Phone Cooler Fan",
       "price": 1150,
-      "stock": 140,
+      "stock": 139,
       "inStock": true,
       "variants": []
     },
