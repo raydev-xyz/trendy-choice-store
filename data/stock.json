@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T14:41:30.436Z",
+  "generatedAt": "2026-12-26T19:17:13.091Z",
   "source": "https://trendy.r4ydevbd.workers.dev/products",
   "total": 43,
   "sellable": 43,
@@ -10,19 +10,19 @@
       "slug": "portable-mini-room-heater",
       "name": "Portable Mini Room Heater",
       "price": 990,
-      "stock": 261,
+      "stock": 259,
       "inStock": true,
       "variants": [
         {
           "color": "White",
           "size": null,
-          "stock": 90,
+          "stock": 89,
           "inStock": true
         },
         {
           "color": "Mint Green",
           "size": null,
-          "stock": 85,
+          "stock": 84,
           "inStock": true
         },
         {
@@ -172,7 +172,7 @@
       "slug": "hoco-m105-sharp-wired-gaming-earphones-with-mic-original-base",
       "name": "Hoco M105 Sharp, wired gaming earphones with mic Original Base",
       "price": 650,
-      "stock": 202,
+      "stock": 201,
       "inStock": true,
       "variants": []
     },
@@ -299,7 +299,7 @@
       "slug": "plextone-rx3-plus-wired-gaming-earphone",
       "name": "Plextone RX3 PLUS  Wired Gaming Earphone",
       "price": 1140,
-      "stock": 264,
+      "stock": 262,
       "inStock": true,
       "variants": []
     },
