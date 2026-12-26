@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T21:25:52.897Z",
+  "generatedAt": "2026-12-26T07:44:40.845Z",
   "source": "https://trendy.r4ydevbd.workers.dev/products",
   "total": 43,
   "sellable": 43,
@@ -10,7 +10,7 @@
       "slug": "portable-mini-room-heater",
       "name": "Portable Mini Room Heater",
       "price": 990,
-      "stock": 263,
+      "stock": 262,
       "inStock": true,
       "variants": [
         {
@@ -20,15 +20,15 @@
           "inStock": true
         },
         {
-          "color": "Yellow",
+          "color": "Mint Green",
           "size": null,
           "stock": 86,
           "inStock": true
         },
         {
-          "color": "Mint Green",
+          "color": "Yellow",
           "size": null,
-          "stock": 87,
+          "stock": 86,
           "inStock": true
         }
       ]
@@ -38,7 +38,7 @@
       "slug": "frb-n-26-wireless-neckband-600h-playtime-4-voice-changing-modes",
       "name": "FRB N-26 Wireless Neckband – 600H Playtime & 4 Voice Changing Modes",
       "price": 990,
-      "stock": 389,
+      "stock": 387,
       "inStock": true,
       "variants": []
     },
@@ -78,7 +78,7 @@
       "slug": "bidya-sagor-intelligence-talking-book-100-educational-contents-rechargeable-interactive-learning-book-for-kids",
       "name": "Bidya Sagor Intelligence Talking Book – 100+ Educational Contents | Rechargeable Interactive Learning Book for Kids",
       "price": 850,
-      "stock": 363,
+      "stock": 362,
       "inStock": true,
       "variants": []
     },
@@ -172,7 +172,7 @@
       "slug": "hoco-m105-sharp-wired-gaming-earphones-with-mic-original-base",
       "name": "Hoco M105 Sharp, wired gaming earphones with mic Original Base",
       "price": 650,
-      "stock": 211,
+      "stock": 209,
       "inStock": true,
       "variants": []
     },
@@ -299,7 +299,7 @@
       "slug": "plextone-rx3-plus-wired-gaming-earphone",
       "name": "Plextone RX3 PLUS  Wired Gaming Earphone",
       "price": 1140,
-      "stock": 269,
+      "stock": 266,
       "inStock": true,
       "variants": []
     },
@@ -317,7 +317,7 @@
       "slug": "chest-strap-mount",
       "name": "Chest Strap Mount",
       "price": 850,
-      "stock": 176,
+      "stock": 175,
       "inStock": true,
       "variants": []
     },
