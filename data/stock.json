@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T07:44:40.845Z",
+  "generatedAt": "2026-12-26T14:41:30.436Z",
   "source": "https://trendy.r4ydevbd.workers.dev/products",
   "total": 43,
   "sellable": 43,
@@ -10,7 +10,7 @@
       "slug": "portable-mini-room-heater",
       "name": "Portable Mini Room Heater",
       "price": 990,
-      "stock": 262,
+      "stock": 261,
       "inStock": true,
       "variants": [
         {
@@ -22,7 +22,7 @@
         {
           "color": "Mint Green",
           "size": null,
-          "stock": 86,
+          "stock": 85,
           "inStock": true
         },
         {
@@ -172,7 +172,7 @@
       "slug": "hoco-m105-sharp-wired-gaming-earphones-with-mic-original-base",
       "name": "Hoco M105 Sharp, wired gaming earphones with mic Original Base",
       "price": 650,
-      "stock": 209,
+      "stock": 202,
       "inStock": true,
       "variants": []
     },
@@ -271,13 +271,13 @@
       "slug": "portable-electric-kettle",
       "name": "Portable Electric Kettle",
       "price": 950,
-      "stock": 50,
+      "stock": 49,
       "inStock": true,
       "variants": [
         {
           "color": "Pink",
           "size": null,
-          "stock": 37,
+          "stock": 36,
           "inStock": true
         },
         {
@@ -299,7 +299,7 @@
       "slug": "plextone-rx3-plus-wired-gaming-earphone",
       "name": "Plextone RX3 PLUS  Wired Gaming Earphone",
       "price": 1140,
-      "stock": 266,
+      "stock": 264,
       "inStock": true,
       "variants": []
     },
@@ -308,7 +308,7 @@
       "slug": "siren-alarm-lock-for-security",
       "name": "Siren Alarm Lock For Security",
       "price": 700,
-      "stock": 149,
+      "stock": 147,
       "inStock": true,
       "variants": []
     },
@@ -417,7 +417,7 @@
       "slug": "apple-airpods-pro-2nd-generation",
       "name": "Apple Airpods pro 2nd generation MasterCopy",
       "price": 650,
-      "stock": 11,
+      "stock": 10,
       "inStock": true,
       "variants": []
     },
@@ -435,7 +435,7 @@
       "slug": "data-cable-set",
       "name": "Data Cable Set",
       "price": 450,
-      "stock": 49,
+      "stock": 48,
       "inStock": true,
       "variants": []
     },
@@ -480,17 +480,17 @@
       "slug": "mini-body-massage-gun-sl-720-original-version",
       "name": "Mini Body Massage Gun SL-720 (original Version)",
       "price": 950,
-      "stock": 106,
+      "stock": 100,
       "inStock": true,
       "variants": [
         {
-          "color": "Silver",
+          "color": "Green",
           "size": null,
-          "stock": 56,
+          "stock": 50,
           "inStock": true
         },
         {
-          "color": "Green",
+          "color": "Black",
           "size": null,
           "stock": 50,
           "inStock": true
@@ -502,7 +502,7 @@
       "slug": "f11-2-dual-wireless-microphone-set",
       "name": "F11-2 Dual Wireless Microphone Set",
       "price": 1150,
-      "stock": 3,
+      "stock": 2,
       "inStock": true,
       "variants": []
     }
