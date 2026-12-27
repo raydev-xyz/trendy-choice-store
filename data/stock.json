@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T09:13:02.227Z",
+  "generatedAt": "2026-12-27T16:28:19.389Z",
   "source": "https://trendy.r4ydevbd.workers.dev/products",
   "total": 43,
   "sellable": 43,
@@ -38,7 +38,7 @@
       "slug": "frb-n-26-wireless-neckband-600h-playtime-4-voice-changing-modes",
       "name": "FRB N-26 Wireless Neckband – 600H Playtime & 4 Voice Changing Modes",
       "price": 990,
-      "stock": 387,
+      "stock": 386,
       "inStock": true,
       "variants": []
     },
@@ -47,7 +47,7 @@
       "slug": "mili-mitag-duo-item-finder-for-android-iphone",
       "name": "MiLi MiTag Duo Item Finder For Android & iPhone",
       "price": 1150,
-      "stock": 399,
+      "stock": 398,
       "inStock": true,
       "variants": []
     },
@@ -78,7 +78,7 @@
       "slug": "bidya-sagor-intelligence-talking-book-100-educational-contents-rechargeable-interactive-learning-book-for-kids",
       "name": "Bidya Sagor Intelligence Talking Book – 100+ Educational Contents | Rechargeable Interactive Learning Book for Kids",
       "price": 850,
-      "stock": 361,
+      "stock": 360,
       "inStock": true,
       "variants": []
     },
@@ -105,14 +105,14 @@
       "slug": "premium-solid-color-pullover-hoodie-for-men-without-print-solid-colour",
       "name": "Premium Solid Color Pullover Hoodie for Men Without Print Solid Colour",
       "price": 800,
-      "stock": 5,
+      "stock": 4,
       "inStock": true,
       "variants": [
         {
           "color": "Navy Blue",
           "size": "XL",
-          "stock": 1,
-          "inStock": true
+          "stock": 0,
+          "inStock": false
         },
         {
           "color": "Jet Black",
@@ -154,7 +154,7 @@
       "slug": "x9-handhole-game-console-black-hawk",
       "name": "X9 Handhole Game Console black hawk",
       "price": 4500,
-      "stock": 322,
+      "stock": 321,
       "inStock": true,
       "variants": []
     },
@@ -172,7 +172,7 @@
       "slug": "hoco-m105-sharp-wired-gaming-earphones-with-mic-original-base",
       "name": "Hoco M105 Sharp, wired gaming earphones with mic Original Base",
       "price": 650,
-      "stock": 197,
+      "stock": 196,
       "inStock": true,
       "variants": []
     },
@@ -195,13 +195,26 @@
       "variants": []
     },
     {
-      "id": "bafe6fe1-8e31-4eac-86b3-a26d77c64dce",
-      "slug": "10m-argb-neon-rope-light-app-remote-control-original",
-      "name": "10M ARGB Neon Rope Light – App & Remote Control(original)",
-      "price": 2950,
-      "stock": 220,
+      "id": "6a765b75-17bf-4536-ba64-5c111d376fa1",
+      "slug": "k8-wireless-earbuds",
+      "name": "K8 Wireless Earbuds",
+      "price": 400,
+      "stock": 6,
       "inStock": true,
-      "variants": []
+      "variants": [
+        {
+          "color": "Yellow",
+          "size": null,
+          "stock": 3,
+          "inStock": true
+        },
+        {
+          "color": "Black",
+          "size": null,
+          "stock": 3,
+          "inStock": true
+        }
+      ]
     },
     {
       "id": "4384f9fc-d380-4928-8272-03016151fc06",
@@ -244,7 +257,7 @@
       "slug": "a59-plus-watch-combo",
       "name": "A89 Plus Watch Combo",
       "price": 1500,
-      "stock": 91,
+      "stock": 90,
       "inStock": true,
       "variants": []
     },
@@ -299,7 +312,7 @@
       "slug": "plextone-rx3-plus-wired-gaming-earphone",
       "name": "Plextone RX3 PLUS  Wired Gaming Earphone",
       "price": 1140,
-      "stock": 261,
+      "stock": 259,
       "inStock": true,
       "variants": []
     },
@@ -417,7 +430,7 @@
       "slug": "apple-airpods-pro-2nd-generation",
       "name": "Apple Airpods pro 2nd generation MasterCopy",
       "price": 650,
-      "stock": 10,
+      "stock": 9,
       "inStock": true,
       "variants": []
     },
