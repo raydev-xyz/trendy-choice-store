@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T16:28:19.389Z",
+  "generatedAt": "2026-12-28T00:36:07.067Z",
   "source": "https://trendy.r4ydevbd.workers.dev/products",
   "total": 43,
   "sellable": 43,
@@ -403,7 +403,7 @@
       "slug": "apple-airpods-black-colour-special-edition-mastercopy",
       "name": "Apple Airpods Black Colour Special Edition MasterCopy",
       "price": 850,
-      "stock": 9,
+      "stock": 8,
       "inStock": true,
       "variants": []
     },
