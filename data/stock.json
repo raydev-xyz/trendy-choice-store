@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-28T00:36:07.067Z",
+  "generatedAt": "2026-12-28T07:44:25.700Z",
   "source": "https://trendy.r4ydevbd.workers.dev/products",
-  "total": 43,
-  "sellable": 43,
+  "total": 42,
+  "sellable": 42,
   "outOfStock": 0,
   "products": [
     {
@@ -78,7 +78,7 @@
       "slug": "bidya-sagor-intelligence-talking-book-100-educational-contents-rechargeable-interactive-learning-book-for-kids",
       "name": "Bidya Sagor Intelligence Talking Book – 100+ Educational Contents | Rechargeable Interactive Learning Book for Kids",
       "price": 850,
-      "stock": 360,
+      "stock": 359,
       "inStock": true,
       "variants": []
     },
@@ -172,7 +172,7 @@
       "slug": "hoco-m105-sharp-wired-gaming-earphones-with-mic-original-base",
       "name": "Hoco M105 Sharp, wired gaming earphones with mic Original Base",
       "price": 650,
-      "stock": 196,
+      "stock": 190,
       "inStock": true,
       "variants": []
     },
@@ -199,19 +199,19 @@
       "slug": "k8-wireless-earbuds",
       "name": "K8 Wireless Earbuds",
       "price": 400,
-      "stock": 6,
+      "stock": 5,
       "inStock": true,
       "variants": [
         {
-          "color": "Yellow",
+          "color": "Black",
           "size": null,
           "stock": 3,
           "inStock": true
         },
         {
-          "color": "Black",
+          "color": "Yellow",
           "size": null,
-          "stock": 3,
+          "stock": 2,
           "inStock": true
         }
       ]
@@ -239,7 +239,7 @@
       "slug": "928-type-heavy-duty-stun-gun-with-led-flashlight",
       "name": "928 Type Heavy Duty Stun Gun with LED Flashlight ",
       "price": 850,
-      "stock": 36,
+      "stock": 200,
       "inStock": true,
       "variants": []
     },
@@ -284,7 +284,7 @@
       "slug": "portable-electric-kettle",
       "name": "Portable Electric Kettle",
       "price": 950,
-      "stock": 49,
+      "stock": 46,
       "inStock": true,
       "variants": [
         {
@@ -298,12 +298,6 @@
           "size": null,
           "stock": 10,
           "inStock": true
-        },
-        {
-          "color": "Black",
-          "size": null,
-          "stock": 3,
-          "inStock": true
         }
       ]
     },
@@ -312,7 +306,7 @@
       "slug": "plextone-rx3-plus-wired-gaming-earphone",
       "name": "Plextone RX3 PLUS  Wired Gaming Earphone",
       "price": 1140,
-      "stock": 259,
+      "stock": 256,
       "inStock": true,
       "variants": []
     },
@@ -367,7 +361,7 @@
       "slug": "5m-waterproof-outdoor-usb-5v-rgb-neon-rope-light",
       "name": "5M Waterproof Outdoor USB 5V ARGB Neon Rope Light",
       "price": 1800,
-      "stock": 227,
+      "stock": 225,
       "inStock": true,
       "variants": []
     },
@@ -385,7 +379,7 @@
       "slug": "m25-two-in-one-split-wireless-dj-speaker",
       "name": "M25 Two-In-One Split Wireless DJ Speaker",
       "price": 1500,
-      "stock": 98,
+      "stock": 97,
       "inStock": true,
       "variants": []
     },
@@ -509,15 +503,6 @@
           "inStock": true
         }
       ]
-    },
-    {
-      "id": "cc90fd6a-3773-47fd-884c-7650692adebe",
-      "slug": "f11-2-dual-wireless-microphone-set",
-      "name": "F11-2 Dual Wireless Microphone Set",
-      "price": 1150,
-      "stock": 1,
-      "inStock": true,
-      "variants": []
     }
   ]
 }
