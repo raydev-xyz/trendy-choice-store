@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T18:35:00.572Z",
+  "generatedAt": "2026-12-29T02:09:55.114Z",
   "source": "https://trendy.r4ydevbd.workers.dev/products",
   "total": 42,
   "sellable": 42,
@@ -306,7 +306,7 @@
       "slug": "plextone-rx3-plus-wired-gaming-earphone",
       "name": "Plextone RX3 PLUS  Wired Gaming Earphone",
       "price": 1140,
-      "stock": 254,
+      "stock": 253,
       "inStock": true,
       "variants": []
     },
