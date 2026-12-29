@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T02:09:55.114Z",
+  "generatedAt": "2026-12-29T09:52:41.863Z",
   "source": "https://trendy.r4ydevbd.workers.dev/products",
   "total": 42,
   "sellable": 42,
@@ -10,7 +10,7 @@
       "slug": "portable-mini-room-heater",
       "name": "Portable Mini Room Heater",
       "price": 990,
-      "stock": 256,
+      "stock": 255,
       "inStock": true,
       "variants": [
         {
@@ -20,15 +20,15 @@
           "inStock": true
         },
         {
-          "color": "Mint Green",
+          "color": "Yellow",
           "size": null,
-          "stock": 82,
+          "stock": 84,
           "inStock": true
         },
         {
-          "color": "Yellow",
+          "color": "Mint Green",
           "size": null,
-          "stock": 85,
+          "stock": 82,
           "inStock": true
         }
       ]
@@ -38,7 +38,7 @@
       "slug": "frb-n-26-wireless-neckband-600h-playtime-4-voice-changing-modes",
       "name": "FRB N-26 Wireless Neckband – 600H Playtime & 4 Voice Changing Modes",
       "price": 990,
-      "stock": 383,
+      "stock": 382,
       "inStock": true,
       "variants": []
     },
@@ -56,19 +56,19 @@
       "slug": "high-neck",
       "name": "High neck Black and Off-White",
       "price": 570,
-      "stock": 8,
+      "stock": 7,
       "inStock": true,
       "variants": [
         {
           "color": "Off-White",
-          "size": "XL",
-          "stock": 3,
+          "size": "L",
+          "stock": 4,
           "inStock": true
         },
         {
           "color": "Off-White",
-          "size": "L",
-          "stock": 5,
+          "size": "XL",
+          "stock": 3,
           "inStock": true
         }
       ]
@@ -78,7 +78,7 @@
       "slug": "bidya-sagor-intelligence-talking-book-100-educational-contents-rechargeable-interactive-learning-book-for-kids",
       "name": "Bidya Sagor Intelligence Talking Book – 100+ Educational Contents | Rechargeable Interactive Learning Book for Kids",
       "price": 850,
-      "stock": 359,
+      "stock": 358,
       "inStock": true,
       "variants": []
     },
@@ -87,7 +87,7 @@
       "slug": "2-in-1-usb-starry-sky-galaxy-projector-night-light-360-flexible-led-projection-lamp-for-bedroom-home-decoration",
       "name": "2-in-1 USB Starry Sky Galaxy Projector Night Light – 360° Flexible LED Projection Lamp for Bedroom & Home Decoration",
       "price": 1500,
-      "stock": 196,
+      "stock": 195,
       "inStock": true,
       "variants": []
     },
@@ -172,7 +172,7 @@
       "slug": "hoco-m105-sharp-wired-gaming-earphones-with-mic-original-base",
       "name": "Hoco M105 Sharp, wired gaming earphones with mic Original Base",
       "price": 650,
-      "stock": 189,
+      "stock": 186,
       "inStock": true,
       "variants": []
     },
@@ -284,7 +284,7 @@
       "slug": "portable-electric-kettle",
       "name": "Portable Electric Kettle",
       "price": 950,
-      "stock": 46,
+      "stock": 45,
       "inStock": true,
       "variants": [
         {
@@ -296,7 +296,7 @@
         {
           "color": "White",
           "size": null,
-          "stock": 10,
+          "stock": 9,
           "inStock": true
         }
       ]
@@ -306,7 +306,7 @@
       "slug": "plextone-rx3-plus-wired-gaming-earphone",
       "name": "Plextone RX3 PLUS  Wired Gaming Earphone",
       "price": 1140,
-      "stock": 253,
+      "stock": 248,
       "inStock": true,
       "variants": []
     },
@@ -440,7 +440,7 @@
       "slug": "wgp-mini-ups-5-9-12v-upgraded-original-10-400mah",
       "name": "wgp Mini UPS 5/9/12V upgraded Original(10,400mAh)",
       "price": 1750,
-      "stock": 57,
+      "stock": 54,
       "inStock": true,
       "variants": []
     },
@@ -458,7 +458,7 @@
       "slug": "ultra-s9-android-smart-watch",
       "name": "Ultra S9 Android Smart Watch",
       "price": 4300,
-      "stock": 190,
+      "stock": 189,
       "inStock": true,
       "variants": []
     },
