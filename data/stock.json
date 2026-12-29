@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T09:52:41.863Z",
+  "generatedAt": "2026-12-29T17:43:15.250Z",
   "source": "https://trendy.r4ydevbd.workers.dev/products",
   "total": 42,
   "sellable": 42,
@@ -10,19 +10,19 @@
       "slug": "portable-mini-room-heater",
       "name": "Portable Mini Room Heater",
       "price": 990,
-      "stock": 255,
+      "stock": 254,
       "inStock": true,
       "variants": [
+        {
+          "color": "Yellow",
+          "size": null,
+          "stock": 83,
+          "inStock": true
+        },
         {
           "color": "White",
           "size": null,
           "stock": 89,
-          "inStock": true
-        },
-        {
-          "color": "Yellow",
-          "size": null,
-          "stock": 84,
           "inStock": true
         },
         {
@@ -38,7 +38,7 @@
       "slug": "frb-n-26-wireless-neckband-600h-playtime-4-voice-changing-modes",
       "name": "FRB N-26 Wireless Neckband – 600H Playtime & 4 Voice Changing Modes",
       "price": 990,
-      "stock": 382,
+      "stock": 380,
       "inStock": true,
       "variants": []
     },
@@ -56,18 +56,18 @@
       "slug": "high-neck",
       "name": "High neck Black and Off-White",
       "price": 570,
-      "stock": 7,
+      "stock": 6,
       "inStock": true,
       "variants": [
         {
           "color": "Off-White",
-          "size": "L",
-          "stock": 4,
+          "size": "XL",
+          "stock": 3,
           "inStock": true
         },
         {
-          "color": "Off-White",
-          "size": "XL",
+          "color": "Mint Green",
+          "size": null,
           "stock": 3,
           "inStock": true
         }
@@ -78,7 +78,7 @@
       "slug": "bidya-sagor-intelligence-talking-book-100-educational-contents-rechargeable-interactive-learning-book-for-kids",
       "name": "Bidya Sagor Intelligence Talking Book – 100+ Educational Contents | Rechargeable Interactive Learning Book for Kids",
       "price": 850,
-      "stock": 358,
+      "stock": 356,
       "inStock": true,
       "variants": []
     },
@@ -105,7 +105,7 @@
       "slug": "premium-solid-color-pullover-hoodie-for-men-without-print-solid-colour",
       "name": "Premium Solid Color Pullover Hoodie for Men Without Print Solid Colour",
       "price": 800,
-      "stock": 4,
+      "stock": 5,
       "inStock": true,
       "variants": [
         {
@@ -134,9 +134,9 @@
         },
         {
           "color": "Cofee",
-          "size": "XL",
-          "stock": 0,
-          "inStock": false
+          "size": "L",
+          "stock": 1,
+          "inStock": true
         }
       ]
     },
@@ -172,7 +172,7 @@
       "slug": "hoco-m105-sharp-wired-gaming-earphones-with-mic-original-base",
       "name": "Hoco M105 Sharp, wired gaming earphones with mic Original Base",
       "price": 650,
-      "stock": 186,
+      "stock": 185,
       "inStock": true,
       "variants": []
     },
@@ -199,20 +199,20 @@
       "slug": "k8-wireless-earbuds",
       "name": "K8 Wireless Earbuds",
       "price": 400,
-      "stock": 2,
+      "stock": 1,
       "inStock": true,
       "variants": [
-        {
-          "color": "Black",
-          "size": null,
-          "stock": 1,
-          "inStock": true
-        },
         {
           "color": "Yellow",
           "size": null,
           "stock": 1,
           "inStock": true
+        },
+        {
+          "color": "Black",
+          "size": null,
+          "stock": 0,
+          "inStock": false
         }
       ]
     },
@@ -221,7 +221,7 @@
       "slug": "ven-dens-50000mah-vd-pb063-22-5w-fast-charging-power-bank-with-digital-display-built-in-cables",
       "name": "Ven-Dens 50000mAh VD-PB063 22.5W Fast Charging Power Bank with Digital Display & Built-in Cables",
       "price": 2600,
-      "stock": 60,
+      "stock": 59,
       "inStock": true,
       "variants": []
     },
@@ -275,7 +275,7 @@
       "slug": "solar-interaction-wall-lamp",
       "name": "Solar Interaction Wall Lamp",
       "price": 480,
-      "stock": 93,
+      "stock": 92,
       "inStock": true,
       "variants": []
     },
@@ -306,7 +306,7 @@
       "slug": "plextone-rx3-plus-wired-gaming-earphone",
       "name": "Plextone RX3 PLUS  Wired Gaming Earphone",
       "price": 1140,
-      "stock": 248,
+      "stock": 246,
       "inStock": true,
       "variants": []
     },
@@ -315,7 +315,7 @@
       "slug": "siren-alarm-lock-for-security",
       "name": "Siren Alarm Lock For Security",
       "price": 700,
-      "stock": 147,
+      "stock": 146,
       "inStock": true,
       "variants": []
     },
@@ -361,7 +361,7 @@
       "slug": "5m-waterproof-outdoor-usb-5v-rgb-neon-rope-light",
       "name": "5M Waterproof Outdoor USB 5V ARGB Neon Rope Light",
       "price": 1800,
-      "stock": 225,
+      "stock": 223,
       "inStock": true,
       "variants": []
     },
@@ -395,7 +395,7 @@
       "slug": "j36-ultra-all-in-one-handheld-gaming-console",
       "name": "R36s All-in-One Handheld Gaming Console",
       "price": 3550,
-      "stock": 204,
+      "stock": 203,
       "inStock": true,
       "variants": []
     },
@@ -404,7 +404,7 @@
       "slug": "apple-airpods-black-colour-special-edition-mastercopy",
       "name": "Apple Airpods Black Colour Special Edition MasterCopy",
       "price": 850,
-      "stock": 6,
+      "stock": 199,
       "inStock": true,
       "variants": []
     },
@@ -431,7 +431,7 @@
       "slug": "apple-airpods-pro-2nd-generation",
       "name": "Apple Airpods pro 2nd generation MasterCopy",
       "price": 650,
-      "stock": 9,
+      "stock": 200,
       "inStock": true,
       "variants": []
     },
