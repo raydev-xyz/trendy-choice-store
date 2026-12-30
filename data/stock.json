@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T23:07:11.954Z",
+  "generatedAt": "2026-12-30T19:03:38.998Z",
   "source": "https://trendy.r4ydevbd.workers.dev/products",
   "total": 41,
   "sellable": 41,
@@ -38,7 +38,7 @@
       "slug": "frb-n-26-wireless-neckband-600h-playtime-4-voice-changing-modes",
       "name": "FRB N-26 Wireless Neckband – 600H Playtime & 4 Voice Changing Modes",
       "price": 990,
-      "stock": 380,
+      "stock": 378,
       "inStock": true,
       "variants": []
     },
@@ -56,19 +56,19 @@
       "slug": "high-neck",
       "name": "High neck Black and Off-White",
       "price": 570,
-      "stock": 6,
+      "stock": 5,
       "inStock": true,
       "variants": [
-        {
-          "color": "Off-White",
-          "size": "XL",
-          "stock": 3,
-          "inStock": true
-        },
         {
           "color": "Mint Green",
           "size": null,
           "stock": 3,
+          "inStock": true
+        },
+        {
+          "color": "Off-White",
+          "size": "XL",
+          "stock": 2,
           "inStock": true
         }
       ]
@@ -78,7 +78,7 @@
       "slug": "bidya-sagor-intelligence-talking-book-100-educational-contents-rechargeable-interactive-learning-book-for-kids",
       "name": "Bidya Sagor Intelligence Talking Book – 100+ Educational Contents | Rechargeable Interactive Learning Book for Kids",
       "price": 850,
-      "stock": 356,
+      "stock": 355,
       "inStock": true,
       "variants": []
     },
@@ -87,7 +87,7 @@
       "slug": "2-in-1-usb-starry-sky-galaxy-projector-night-light-360-flexible-led-projection-lamp-for-bedroom-home-decoration",
       "name": "2-in-1 USB Starry Sky Galaxy Projector Night Light – 360° Flexible LED Projection Lamp for Bedroom & Home Decoration",
       "price": 1500,
-      "stock": 195,
+      "stock": 194,
       "inStock": true,
       "variants": []
     },
@@ -105,9 +105,15 @@
       "slug": "premium-solid-color-pullover-hoodie-for-men-without-print-solid-colour",
       "name": "Premium Solid Color Pullover Hoodie for Men Without Print Solid Colour",
       "price": 800,
-      "stock": 5,
+      "stock": 4,
       "inStock": true,
       "variants": [
+        {
+          "color": "Off-White",
+          "size": "L",
+          "stock": 3,
+          "inStock": true
+        },
         {
           "color": "Navy Blue",
           "size": "XL",
@@ -119,12 +125,6 @@
           "size": "L",
           "stock": 0,
           "inStock": false
-        },
-        {
-          "color": "Off-White",
-          "size": "L",
-          "stock": 4,
-          "inStock": true
         },
         {
           "color": "Off-White",
@@ -172,7 +172,7 @@
       "slug": "hoco-m105-sharp-wired-gaming-earphones-with-mic-original-base",
       "name": "Hoco M105 Sharp, wired gaming earphones with mic Original Base",
       "price": 650,
-      "stock": 185,
+      "stock": 177,
       "inStock": true,
       "variants": []
     },
@@ -284,7 +284,7 @@
       "slug": "plextone-rx3-plus-wired-gaming-earphone",
       "name": "Plextone RX3 PLUS  Wired Gaming Earphone",
       "price": 1140,
-      "stock": 245,
+      "stock": 238,
       "inStock": true,
       "variants": []
     },
@@ -293,7 +293,7 @@
       "slug": "siren-alarm-lock-for-security",
       "name": "Siren Alarm Lock For Security",
       "price": 700,
-      "stock": 146,
+      "stock": 15,
       "inStock": true,
       "variants": []
     },
@@ -382,7 +382,7 @@
       "slug": "apple-airpods-black-colour-special-edition-mastercopy",
       "name": "Apple Airpods Black Colour Special Edition MasterCopy",
       "price": 850,
-      "stock": 198,
+      "stock": 197,
       "inStock": true,
       "variants": []
     },
@@ -391,7 +391,7 @@
       "slug": "android-smart-projector-hy300-4k-original",
       "name": "Android Smart Projector HY300 4K (ORIGINAL)",
       "price": 4950,
-      "stock": 194,
+      "stock": 193,
       "inStock": true,
       "variants": []
     },
@@ -409,7 +409,7 @@
       "slug": "apple-airpods-pro-2nd-generation",
       "name": "Apple Airpods pro 2nd generation MasterCopy",
       "price": 650,
-      "stock": 200,
+      "stock": 197,
       "inStock": true,
       "variants": []
     },
