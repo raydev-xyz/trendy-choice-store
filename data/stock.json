@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T19:03:38.998Z",
+  "generatedAt": "2026-12-31T07:42:26.849Z",
   "source": "https://trendy.r4ydevbd.workers.dev/products",
   "total": 41,
   "sellable": 41,
@@ -56,7 +56,7 @@
       "slug": "high-neck",
       "name": "High neck Black and Off-White",
       "price": 570,
-      "stock": 5,
+      "stock": 4,
       "inStock": true,
       "variants": [
         {
@@ -68,7 +68,7 @@
         {
           "color": "Off-White",
           "size": "XL",
-          "stock": 2,
+          "stock": 1,
           "inStock": true
         }
       ]
@@ -87,7 +87,7 @@
       "slug": "2-in-1-usb-starry-sky-galaxy-projector-night-light-360-flexible-led-projection-lamp-for-bedroom-home-decoration",
       "name": "2-in-1 USB Starry Sky Galaxy Projector Night Light – 360° Flexible LED Projection Lamp for Bedroom & Home Decoration",
       "price": 1500,
-      "stock": 194,
+      "stock": 193,
       "inStock": true,
       "variants": []
     },
@@ -96,7 +96,7 @@
       "slug": "xg88-pro-wireless-bluetooth-smart-sunglasses-with-hands-free-calling-music-playback",
       "name": "XG88 Pro Wireless Bluetooth Smart Sunglasses with Hands-Free Calling & Music Playback",
       "price": 850,
-      "stock": 178,
+      "stock": 177,
       "inStock": true,
       "variants": []
     },
@@ -199,7 +199,7 @@
       "slug": "ven-dens-50000mah-vd-pb063-22-5w-fast-charging-power-bank-with-digital-display-built-in-cables",
       "name": "Ven-Dens 50000mAh VD-PB063 22.5W Fast Charging Power Bank with Digital Display & Built-in Cables",
       "price": 2600,
-      "stock": 59,
+      "stock": 58,
       "inStock": true,
       "variants": []
     },
@@ -262,19 +262,19 @@
       "slug": "portable-electric-kettle",
       "name": "Portable Electric Kettle",
       "price": 950,
-      "stock": 45,
+      "stock": 44,
       "inStock": true,
       "variants": [
-        {
-          "color": "Pink",
-          "size": null,
-          "stock": 36,
-          "inStock": true
-        },
         {
           "color": "White",
           "size": null,
           "stock": 9,
+          "inStock": true
+        },
+        {
+          "color": "Pink",
+          "size": null,
+          "stock": 35,
           "inStock": true
         }
       ]
@@ -284,7 +284,7 @@
       "slug": "plextone-rx3-plus-wired-gaming-earphone",
       "name": "Plextone RX3 PLUS  Wired Gaming Earphone",
       "price": 1140,
-      "stock": 238,
+      "stock": 237,
       "inStock": true,
       "variants": []
     },
@@ -339,7 +339,7 @@
       "slug": "5m-waterproof-outdoor-usb-5v-rgb-neon-rope-light",
       "name": "5M Waterproof Outdoor USB 5V ARGB Neon Rope Light",
       "price": 1800,
-      "stock": 223,
+      "stock": 222,
       "inStock": true,
       "variants": []
     },
