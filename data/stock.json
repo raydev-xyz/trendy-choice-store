@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T07:42:26.849Z",
+  "generatedAt": "2026-12-31T15:59:26.043Z",
   "source": "https://trendy.r4ydevbd.workers.dev/products",
   "total": 41,
   "sellable": 41,
@@ -38,7 +38,7 @@
       "slug": "frb-n-26-wireless-neckband-600h-playtime-4-voice-changing-modes",
       "name": "FRB N-26 Wireless Neckband – 600H Playtime & 4 Voice Changing Modes",
       "price": 990,
-      "stock": 378,
+      "stock": 377,
       "inStock": true,
       "variants": []
     },
@@ -78,7 +78,7 @@
       "slug": "bidya-sagor-intelligence-talking-book-100-educational-contents-rechargeable-interactive-learning-book-for-kids",
       "name": "Bidya Sagor Intelligence Talking Book – 100+ Educational Contents | Rechargeable Interactive Learning Book for Kids",
       "price": 850,
-      "stock": 355,
+      "stock": 354,
       "inStock": true,
       "variants": []
     },
@@ -172,7 +172,7 @@
       "slug": "hoco-m105-sharp-wired-gaming-earphones-with-mic-original-base",
       "name": "Hoco M105 Sharp, wired gaming earphones with mic Original Base",
       "price": 650,
-      "stock": 177,
+      "stock": 170,
       "inStock": true,
       "variants": []
     },
@@ -217,7 +217,7 @@
       "slug": "928-type-heavy-duty-stun-gun-with-led-flashlight",
       "name": "928 Type Heavy Duty Stun Gun with LED Flashlight ",
       "price": 850,
-      "stock": 200,
+      "stock": 199,
       "inStock": true,
       "variants": []
     },
@@ -262,7 +262,7 @@
       "slug": "portable-electric-kettle",
       "name": "Portable Electric Kettle",
       "price": 950,
-      "stock": 44,
+      "stock": 43,
       "inStock": true,
       "variants": [
         {
@@ -274,7 +274,7 @@
         {
           "color": "Pink",
           "size": null,
-          "stock": 35,
+          "stock": 34,
           "inStock": true
         }
       ]
@@ -284,7 +284,7 @@
       "slug": "plextone-rx3-plus-wired-gaming-earphone",
       "name": "Plextone RX3 PLUS  Wired Gaming Earphone",
       "price": 1140,
-      "stock": 237,
+      "stock": 233,
       "inStock": true,
       "variants": []
     },
@@ -339,7 +339,7 @@
       "slug": "5m-waterproof-outdoor-usb-5v-rgb-neon-rope-light",
       "name": "5M Waterproof Outdoor USB 5V ARGB Neon Rope Light",
       "price": 1800,
-      "stock": 222,
+      "stock": 221,
       "inStock": true,
       "variants": []
     },
@@ -409,7 +409,7 @@
       "slug": "apple-airpods-pro-2nd-generation",
       "name": "Apple Airpods pro 2nd generation MasterCopy",
       "price": 650,
-      "stock": 197,
+      "stock": 196,
       "inStock": true,
       "variants": []
     },
