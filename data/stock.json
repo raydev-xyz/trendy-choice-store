@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T15:59:26.043Z",
+  "generatedAt": "2026-12-31T21:48:56.059Z",
   "source": "https://trendy.r4ydevbd.workers.dev/products",
   "total": 41,
   "sellable": 41,
@@ -105,7 +105,7 @@
       "slug": "premium-solid-color-pullover-hoodie-for-men-without-print-solid-colour",
       "name": "Premium Solid Color Pullover Hoodie for Men Without Print Solid Colour",
       "price": 800,
-      "stock": 4,
+      "stock": 3,
       "inStock": true,
       "variants": [
         {
@@ -121,6 +121,12 @@
           "inStock": false
         },
         {
+          "color": "Cofee",
+          "size": "L",
+          "stock": 0,
+          "inStock": false
+        },
+        {
           "color": "Jet Black",
           "size": "L",
           "stock": 0,
@@ -131,12 +137,6 @@
           "size": "XL",
           "stock": 0,
           "inStock": false
-        },
-        {
-          "color": "Cofee",
-          "size": "L",
-          "stock": 1,
-          "inStock": true
         }
       ]
     },
@@ -217,7 +217,7 @@
       "slug": "928-type-heavy-duty-stun-gun-with-led-flashlight",
       "name": "928 Type Heavy Duty Stun Gun with LED Flashlight ",
       "price": 850,
-      "stock": 199,
+      "stock": 198,
       "inStock": true,
       "variants": []
     },
@@ -293,7 +293,7 @@
       "slug": "siren-alarm-lock-for-security",
       "name": "Siren Alarm Lock For Security",
       "price": 700,
-      "stock": 15,
+      "stock": 16,
       "inStock": true,
       "variants": []
     },
@@ -409,7 +409,7 @@
       "slug": "apple-airpods-pro-2nd-generation",
       "name": "Apple Airpods pro 2nd generation MasterCopy",
       "price": 650,
-      "stock": 196,
+      "stock": 193,
       "inStock": true,
       "variants": []
     },
