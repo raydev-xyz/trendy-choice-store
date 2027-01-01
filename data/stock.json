@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T21:48:56.059Z",
+  "generatedAt": "2027-01-01T10:04:54.553Z",
   "source": "https://trendy.r4ydevbd.workers.dev/products",
   "total": 41,
   "sellable": 41,
@@ -10,7 +10,7 @@
       "slug": "portable-mini-room-heater",
       "name": "Portable Mini Room Heater",
       "price": 990,
-      "stock": 254,
+      "stock": 253,
       "inStock": true,
       "variants": [
         {
@@ -28,7 +28,7 @@
         {
           "color": "Mint Green",
           "size": null,
-          "stock": 82,
+          "stock": 81,
           "inStock": true
         }
       ]
@@ -78,7 +78,7 @@
       "slug": "bidya-sagor-intelligence-talking-book-100-educational-contents-rechargeable-interactive-learning-book-for-kids",
       "name": "Bidya Sagor Intelligence Talking Book – 100+ Educational Contents | Rechargeable Interactive Learning Book for Kids",
       "price": 850,
-      "stock": 354,
+      "stock": 351,
       "inStock": true,
       "variants": []
     },
@@ -87,7 +87,7 @@
       "slug": "2-in-1-usb-starry-sky-galaxy-projector-night-light-360-flexible-led-projection-lamp-for-bedroom-home-decoration",
       "name": "2-in-1 USB Starry Sky Galaxy Projector Night Light – 360° Flexible LED Projection Lamp for Bedroom & Home Decoration",
       "price": 1500,
-      "stock": 193,
+      "stock": 192,
       "inStock": true,
       "variants": []
     },
@@ -172,7 +172,7 @@
       "slug": "hoco-m105-sharp-wired-gaming-earphones-with-mic-original-base",
       "name": "Hoco M105 Sharp, wired gaming earphones with mic Original Base",
       "price": 650,
-      "stock": 170,
+      "stock": 167,
       "inStock": true,
       "variants": []
     },
@@ -339,7 +339,7 @@
       "slug": "5m-waterproof-outdoor-usb-5v-rgb-neon-rope-light",
       "name": "5M Waterproof Outdoor USB 5V ARGB Neon Rope Light",
       "price": 1800,
-      "stock": 221,
+      "stock": 220,
       "inStock": true,
       "variants": []
     },
