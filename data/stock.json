@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2027-01-02T05:33:58.087Z",
+  "generatedAt": "2027-01-02T13:03:05.029Z",
   "source": "https://trendy.r4ydevbd.workers.dev/products",
-  "total": 41,
-  "sellable": 41,
+  "total": 40,
+  "sellable": 40,
   "outOfStock": 0,
   "products": [
     {
@@ -38,7 +38,7 @@
       "slug": "frb-n-26-wireless-neckband-600h-playtime-4-voice-changing-modes",
       "name": "FRB N-26 Wireless Neckband – 600H Playtime & 4 Voice Changing Modes",
       "price": 990,
-      "stock": 377,
+      "stock": 376,
       "inStock": true,
       "variants": []
     },
@@ -52,33 +52,11 @@
       "variants": []
     },
     {
-      "id": "f780764e-31e8-4a2a-b43d-5dbb36e0e4e3",
-      "slug": "high-neck",
-      "name": "High neck Black and Off-White",
-      "price": 570,
-      "stock": 4,
-      "inStock": true,
-      "variants": [
-        {
-          "color": "Mint Green",
-          "size": null,
-          "stock": 3,
-          "inStock": true
-        },
-        {
-          "color": "Off-White",
-          "size": "XL",
-          "stock": 1,
-          "inStock": true
-        }
-      ]
-    },
-    {
       "id": "f6052e9f-b676-403b-a9fc-fddc6cd2e610",
       "slug": "bidya-sagor-intelligence-talking-book-100-educational-contents-rechargeable-interactive-learning-book-for-kids",
       "name": "Bidya Sagor Intelligence Talking Book – 100+ Educational Contents | Rechargeable Interactive Learning Book for Kids",
       "price": 850,
-      "stock": 350,
+      "stock": 349,
       "inStock": true,
       "variants": []
     },
@@ -96,7 +74,7 @@
       "slug": "xg88-pro-wireless-bluetooth-smart-sunglasses-with-hands-free-calling-music-playback",
       "name": "XG88 Pro Wireless Bluetooth Smart Sunglasses with Hands-Free Calling & Music Playback",
       "price": 850,
-      "stock": 177,
+      "stock": 175,
       "inStock": true,
       "variants": []
     },
@@ -172,7 +150,7 @@
       "slug": "hoco-m105-sharp-wired-gaming-earphones-with-mic-original-base",
       "name": "Hoco M105 Sharp, wired gaming earphones with mic Original Base",
       "price": 650,
-      "stock": 163,
+      "stock": 159,
       "inStock": true,
       "variants": []
     },
@@ -244,7 +222,7 @@
       "slug": "olax-m100-power-bank-wifi-router",
       "name": "OLAX M100 Power Bank WiFi Router ",
       "price": 3400,
-      "stock": 86,
+      "stock": 85,
       "inStock": true,
       "variants": []
     },
@@ -262,7 +240,7 @@
       "slug": "portable-electric-kettle",
       "name": "Portable Electric Kettle",
       "price": 950,
-      "stock": 43,
+      "stock": 42,
       "inStock": true,
       "variants": [
         {
@@ -274,7 +252,7 @@
         {
           "color": "Pink",
           "size": null,
-          "stock": 34,
+          "stock": 33,
           "inStock": true
         }
       ]
@@ -284,7 +262,7 @@
       "slug": "plextone-rx3-plus-wired-gaming-earphone",
       "name": "Plextone RX3 PLUS  Wired Gaming Earphone",
       "price": 1140,
-      "stock": 232,
+      "stock": 228,
       "inStock": true,
       "variants": []
     },
@@ -311,20 +289,20 @@
       "slug": "3d-led-digital-clock",
       "name": "3D LED Digital Clock",
       "price": 800,
-      "stock": 80,
+      "stock": 79,
       "inStock": true,
       "variants": [
+        {
+          "color": "orange",
+          "size": null,
+          "stock": 42,
+          "inStock": true
+        },
         {
           "color": "Green",
           "size": null,
           "stock": 0,
           "inStock": false
-        },
-        {
-          "color": "orange",
-          "size": null,
-          "stock": 43,
-          "inStock": true
         },
         {
           "color": "Red",
@@ -339,7 +317,7 @@
       "slug": "5m-waterproof-outdoor-usb-5v-rgb-neon-rope-light",
       "name": "5M Waterproof Outdoor USB 5V ARGB Neon Rope Light",
       "price": 1800,
-      "stock": 219,
+      "stock": 218,
       "inStock": true,
       "variants": []
     },
@@ -382,7 +360,7 @@
       "slug": "apple-airpods-black-colour-special-edition-mastercopy",
       "name": "Apple Airpods Black Colour Special Edition MasterCopy",
       "price": 850,
-      "stock": 197,
+      "stock": 196,
       "inStock": true,
       "variants": []
     },
@@ -409,7 +387,7 @@
       "slug": "apple-airpods-pro-2nd-generation",
       "name": "Apple Airpods pro 2nd generation MasterCopy",
       "price": 650,
-      "stock": 193,
+      "stock": 191,
       "inStock": true,
       "variants": []
     },
@@ -418,7 +396,7 @@
       "slug": "wgp-mini-ups-5-9-12v-upgraded-original-10-400mah",
       "name": "wgp Mini UPS 5/9/12V upgraded Original(10,400mAh)",
       "price": 1750,
-      "stock": 54,
+      "stock": 53,
       "inStock": true,
       "variants": []
     },
